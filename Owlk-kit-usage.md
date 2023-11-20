@@ -1,1 +1,1 @@
-TODO pikpik will write this
+The Owlk kit is a tool to help you create and develop Ghost Bird, or better known as Owlk, buildings and houses. The kit includes all types of walls, floors, props, and objects one can interact with like Artifacts, Grapple Totems, Alarm Totems, and Projector Totems not to include the plants and foliage also in the kit. This kit also includes smaller more nesh things like the Owlks themselves and the burning slide reel holders.
