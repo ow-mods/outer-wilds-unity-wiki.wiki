@@ -9,7 +9,9 @@ This kit contains many objects one can interact with most of which require very 
 
 ## **Alarm Totem**
 Is a place down and done. No extra things needed. Distance and angle can be changed but it does not change the Sim angle view as seen in this video.
+
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/a660b8b2-bb04-4fb8-85f3-1350f65e7dca
+
 This will need to be done with a custom model, but it literally won't matter and reusing a base game one will work.
 
 ## **Code Totem**
