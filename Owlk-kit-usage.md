@@ -45,3 +45,4 @@ https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/c47870ea-d57b
 ## Eclips Door
 ![Unity_5zvbYKtM2c](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/c4320198-0725-440a-8fc3-112cfcc25180)
 
+### Starting Position
