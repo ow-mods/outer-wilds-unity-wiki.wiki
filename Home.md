@@ -8,5 +8,5 @@ If you don't have that, go to the [modding Discord](https://discord.gg/9vE5aHxcF
 Have fun!
 
 ## Helpful Links
-[OWML Docs](https://owml.outerwildsmods.com/)
-[NH Docs](https://nh.outerwildsmods.com/)
+- [OWML Docs](https://owml.outerwildsmods.com/)
+- [NH Docs](https://nh.outerwildsmods.com/)
