@@ -8,7 +8,7 @@ This kit contains many objects one can interact with most of which require very 
 **IMPORTANT NOTE:** In the videos and images shown on this page, all of them are inside the prefab. If you are using this kit, you should not directly edit the prefabs and instead place the prefab in some other area, like a different prefab, and edit it there.
 
 ## **Alarm Totem**
-Is a place down and done. No extra things needed. Distance and angle can be changed but it does not change the Sim angle view as seen in this video.
+Simply place down and done. No extra things needed. Distance and angle can be changed but it does not change the Sim angle view as seen in this video.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/a660b8b2-bb04-4fb8-85f3-1350f65e7dca
 
@@ -20,3 +20,9 @@ Code Totems are simple but need a few things set up.
 1: The code, set in Prefab_IP_CodeTotem. This can be any number between 0 and 7 for default configuration. If you set a number higher than 7 it will not work.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/13e48294-0708-4a9a-893e-935f2e81e1e9
+
+If you want to change the amaount 
+
+
+https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/e14cd378-a054-46f1-b7eb-bf7c37bd10e1
+
