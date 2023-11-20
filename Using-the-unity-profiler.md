@@ -9,4 +9,4 @@
 - You have to rebuild and copy `boot.config` every time you open unity editor
 - If the `GPU Usage` profiler module doesn't work, you may have to go into `boot.config` and change `gfx-enable-gfx-jobs` and `gfx-enable-native-gfx-jobs` to 0
 ---
-This will also work for other games. Just make sure to match the Unity versions and `Target Platform` Also, I don't think 32-bit builds have `WinPixEventRuntime.dll`
+This will also work for other games. Just make sure to match the Unity versions and `Target Platform`. Also, I don't think 32-bit builds have `WinPixEventRuntime.dll`
