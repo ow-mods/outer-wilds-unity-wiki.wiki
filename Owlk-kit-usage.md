@@ -30,7 +30,12 @@ If you want more than 5 rings (or less) than simply add (or remove) a game objec
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/19842c98-ca71-406b-95f9-733e185ff289
 
-###Symbols
+### Symbols
 If you do not want your code to depict Lord Foog the 2st you must change the symbol
 
 ![OuterWilds_VYtMN9utSH](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/6b07c620-4d34-45fe-b9e2-a05963f6ec40)
+
+You should first copy the Lord Foog the 2st material and rename it. Then change the 2 images shown in the video below and apply it the game object named Lord Floog the 2st. It is recommended to change this name to be what your symbol is.
+
+https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/c47870ea-d57b-4276-b6ab-f2a9cbb1a976
+
