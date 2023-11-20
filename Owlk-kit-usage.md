@@ -1,3 +1,4 @@
+# Owlk Kit Intro
 The Owlk kit is a tool to help you create and develop Ghost Bird, or better known as Owlk, buildings and houses. The kit includes all types of walls, floors, props, and objects one can interact with like Artifacts, Grapple Totems, Alarm Totems, and Projector Totems not to include the plants and foliage also in the kit. This kit also includes smaller more nesh things like the Owlks themselves and the burning slide reel holders.
 
 # Interactable Objects
@@ -6,12 +7,12 @@ This kit contains many objects one can interact with most of which require very 
 
 **IMPORTANT NOTE:** In the videos and images shown on this page, all of them are inside the prefab. If you are using this kit, you should not directly edit the prefabs and instead place the prefab in some other area, like a different prefab, and edit it there.
 
-**Alarm Totem**
+## **Alarm Totem**
 Is a place down and done. No extra things needed. Distance and angle can be changed but it does not change the Sim angle view as seen in this video.
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/a660b8b2-bb04-4fb8-85f3-1350f65e7dca
 This will need to be done with a custom model, but it literally won't matter and reusing a base game one will work.
 
-**Code Totem**
+## **Code Totem**
 ![Unity_LQqNtbnHUn](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/15b7e602-d210-45b2-be1e-b403154fa68d)
 Code Totems are simple but need a few things set up.
 1: The code, set in Prefab_IP_CodeTotem. This can be any number between 0 and 7 for default configuration. If you set a number higher than 7 it will not work.
