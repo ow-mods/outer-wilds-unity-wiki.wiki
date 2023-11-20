@@ -10,3 +10,5 @@ Have fun!
 ## Helpful Links
 - [OWML Docs](https://owml.outerwildsmods.com/)
 - [NH Docs](https://nh.outerwildsmods.com/)
+---
+- [Reference wiki if you want to make your own pages](https://github.com/BepInEx/HarmonyX/wiki)
