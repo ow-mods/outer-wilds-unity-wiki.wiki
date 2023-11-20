@@ -34,6 +34,3 @@ https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/19842c98-ca71
 If you do not want your code to depict Lord Foog the 2st you must change the symbol
 
 ![OuterWilds_VYtMN9utSH](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/6b07c620-4d34-45fe-b9e2-a05963f6ec40)
-
-
-
