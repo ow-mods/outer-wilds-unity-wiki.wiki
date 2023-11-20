@@ -25,4 +25,3 @@ If you want to change the amaount
 
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/e14cd378-a054-46f1-b7eb-bf7c37bd10e1
-
