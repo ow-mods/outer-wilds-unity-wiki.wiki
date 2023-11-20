@@ -6,3 +6,7 @@ Most of this relates directly to [outer-wilds-unity-assets](https://github.com/o
 If you don't have that, go to the [modding Discord](https://discord.gg/9vE5aHxcF9) and ask JohnCorby, Bird, MegaPiggy, Trifid, or Wyrm for an invite. Give them your GitHub name and what you are going to do with the repository.
 
 Have fun!
+
+## Helpful Links
+[OWML Docs](https://owml.outerwildsmods.com/)
+[NH Docs](https://nh.outerwildsmods.com/)
