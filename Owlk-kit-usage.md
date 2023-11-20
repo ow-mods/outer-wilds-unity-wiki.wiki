@@ -52,6 +52,8 @@ Inside the Eclipse Door Controller script there are 3 things you may want to cha
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/ea08bbcd-2b3c-452c-85f3-531e7b77db33
 
 ### Locking
-To lock a door you need to enable and disable a few objects.
+To lock a door, you need to enable and disable a few objects.
+You need to disable the light sensor and rotating plate and enable the lock. These only locks that face with the other able to be opened.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/7bd45891-f270-4470-a79e-a4f5ad090168
+
