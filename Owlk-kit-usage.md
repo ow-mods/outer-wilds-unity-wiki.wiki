@@ -8,6 +8,9 @@ This kit contains many objects one can interact with most of which require very 
 **IMPORTANT NOTE:** In the videos and images shown on this page, all of them are inside the prefab. If you are using this kit, you should not directly edit the prefabs and instead place the prefab in some other area, like a different prefab, and edit it there.
 
 ## **Alarm Totem**
+
+Cool Alarm Totem Image.png
+
 Simply place down and done. No extra things needed. Distance and angle can be changed but it does not change the Sim angle view as seen in this video.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/a660b8b2-bb04-4fb8-85f3-1350f65e7dca
@@ -38,4 +41,7 @@ If you do not want your code to depict Lord Foog the 2st you must change the sym
 You should first copy the Lord Foog the 2st material and rename it. Then change the 2 images shown in the video below and apply it the game object named Lord Floog the 2st. It is recommended to change this name to be what your symbol is.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/c47870ea-d57b-4276-b6ab-f2a9cbb1a976
+
+## Eclips Door
+![Unity_5zvbYKtM2c](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/c4320198-0725-440a-8fc3-112cfcc25180)
 
