@@ -12,4 +12,4 @@ Have fun!
 - [NH Docs](https://nh.outerwildsmods.com/)
 ---
 - [Reference wiki if you want to make your own pages](https://github.com/BepInEx/HarmonyX/wiki)
-- For those inviting people ot outer-wilds-unity-assets, please update the [invite log](https://github.com/ow-mods/outer-wilds-unity-assets/issues/5)
+- For those inviting people to outer-wilds-unity-assets, please update the [invite log](https://github.com/ow-mods/outer-wilds-unity-assets/issues/5)
