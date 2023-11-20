@@ -1,4 +1,4 @@
-# Welcome to the outer-wilds-unity-wiki!
+# Welcome to outer-wilds-unity-wiki!
 
 This is a knowledge base for all unity related things with Outer Wilds.
 
