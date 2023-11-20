@@ -37,4 +37,3 @@ If you do not want your code to depict Lord Foog the 2st you must change the sym
 
 
 
-https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/73949fa3-eed5-41e9-be01-f316e2dbfd86
