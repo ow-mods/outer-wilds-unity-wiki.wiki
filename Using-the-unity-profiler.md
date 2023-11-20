@@ -1,4 +1,3 @@
-# How to use the unity profiler with Outer Wilds
 1. Create or open any [Unity 2019.4.39f1](https://unity.com/releases/editor/whats-new/2019.4.39) project
 2. Create a PC build with `Development Build`, `Autoconnect Profiler`, and `Deep Profiling Support` turned on
 3. Copy `UnityPlayer.dll` and `WinPixEventRuntime.dll` from your build folder into the Outer Wilds folder
