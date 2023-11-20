@@ -17,11 +17,25 @@ This will need to be done with a custom model, but it literally won't matter and
 ## **Code Totem**
 ![Unity_LQqNtbnHUn](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/15b7e602-d210-45b2-be1e-b403154fa68d)
 Code Totems are simple but need a few things set up.
-1: The code, set in Prefab_IP_CodeTotem. This can be any number between 0 and 7 for default configuration. If you set a number higher than 7 it will not work.
+###The code
+The code is set in Prefab_IP_CodeTotem. This can be any number between 0 and 7 for default configuration. If you set a number higher than 7 it will not work.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/13e48294-0708-4a9a-893e-935f2e81e1e9
 
-If you want to change the amaount 
+If you want to change the amount simply change the NB symbol field on the Rotary Dile Script in the Ring[number] game object.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/4136610a-8540-4d93-a313-b8d6d41d5d4e
+
+If you want more than 5 rings (or less) than simply add (or remove) a game object under the Rings game object. If adding it is recommended to copy it as shown in the video below. Do know that moving it is necessary because the down gear uses the position of the gear above and below to determine if it should play the failure animation. if it is on the same position than it will always fail however the gear will go to the correct ring and rotate it.
+
+https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/19842c98-ca71-406b-95f9-733e185ff289
+
+###Symbols
+If you do not want your code to depict Lord Foog the 2st you must change the symbol
+
+![OuterWilds_VYtMN9utSH](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/6b07c620-4d34-45fe-b9e2-a05963f6ec40)
+
+
+
+https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/73949fa3-eed5-41e9-be01-f316e2dbfd86
 
