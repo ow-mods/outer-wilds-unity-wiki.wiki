@@ -42,7 +42,16 @@ You should first copy the Lord Foog the 2st material and rename it. Then change 
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/c47870ea-d57b-4276-b6ab-f2a9cbb1a976
 
-## Eclips Door
+## Eclipse Door
 ![Unity_5zvbYKtM2c](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/c4320198-0725-440a-8fc3-112cfcc25180)
 
 ### Starting Position
+
+Inside the Eclipse Door Controller script there are 3 things you may want to change. The most common is Starting rotation. This changes the starting position of the door from 0 to 360. anything over will loop back around. Rotation speed changes how fast the Eclipse Door Rotating Ring or "shlobby nobby" as John calls it rotates. Angle accuracy is the angle to which it will open. The higher it is the further away from the sun it can be before opening.
+
+https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/ea08bbcd-2b3c-452c-85f3-531e7b77db33
+
+### Locking
+To lock a door you need to enable and disable a few objects.
+
+https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/7bd45891-f270-4470-a79e-a4f5ad090168
