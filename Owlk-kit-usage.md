@@ -2,13 +2,11 @@
 The Owlk kit is a tool to help you create and develop Ghost Bird, or better known as Owlk, buildings and houses. The kit includes all types of walls, floors, props, and objects one can interact with like Artifacts, Grapple Totems, Alarm Totems, and Projector Totems not to include the plants and foliage also in the kit. This kit also includes smaller more nesh things like the Owlks themselves and the burning slide reel holders.
 
 # Interactable Objects
-
 This kit contains many objects one can interact with most of which require very specific things to be set before they can work. Do know most of these objects have a Light Sensor component on them with for options being Flashlight, Probe, Dream Lantern and Simple Lantern. If a box is checked, it will be able to detect those objects. Flashlight refers specifically to the flashlight the player uses. Probe is the scout with any light it produces. Dream Lantern is the Artifact which can be both the player AND the Owlk's when they focus. The Simple Lantern refers to the lanterns used for the slide projectors.
 
 **IMPORTANT NOTE:** In the videos and images shown on this page, all of them are inside the prefab. If you are using this kit, you should not directly edit the prefabs and instead place the prefab in some other area, like a different prefab, and edit it there.
 
 ## **Alarm Totem**
-
 Cool Alarm Totem Image.png
 
 Simply place down and done. No extra things needed. Distance and angle can be changed but it does not change the Sim angle view as seen in this video.
@@ -20,9 +18,7 @@ To change the vison size you can scale the size of it to make the scale fit your
 ## **Code Totem**
 ![Unity_LQqNtbnHUn](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/15b7e602-d210-45b2-be1e-b403154fa68d)
 Code Totems are simple but need a few things set up.
-
-###The code
-
+### The code
 The code is set in Prefab_IP_CodeTotem. This can be any number between 0 and 7 for default configuration. If you set a number higher than 7 it will not work.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/13e48294-0708-4a9a-893e-935f2e81e1e9
@@ -60,7 +56,6 @@ You need to disable the light sensor and rotating plate and enable the lock. The
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/7bd45891-f270-4470-a79e-a4f5ad090168
 
 ## Candles
-
 ![Unity_O9Ym0TmZHl](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/26d8767d-3cf6-432f-b6ac-79b3e3203cbb)
 
 Candles have 2 thing you'd care to change, the light senser and if it starts lit or not. The light senser is on the base game object of Prefab_IP_DreamCandle_Ground. It can detect Dream Lantern by default and can be changed to detect more. The starting lit is also on the same thing and you need to set Start Illuminated and Start Lit.
@@ -74,7 +69,14 @@ All 3 are the same. You place them and you are done.
 ## Projector Totems
 ![Unity_5uWxuqBAiM](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/63e0df38-75a4-4e82-8a75-8cbc8f9a73bb)
 
-Projector Totems
+### Projector settings
+The first 2 things are for if the totem starts lit or not and if it can only be extinguished. An example of both of these are the "Lights Out" Totems where they are lit at the start and can't be lit up again once blown out.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/8af4e871-db1f-4ccf-aaa1-fb152fa27b11
 
+The next 4 are for what the totem can and cannot activate. The first one is for what objects turns it on or off. The 2ed is for other Projector Totems will turn off. An example of this is for the 3rd Dream Zone the Endless Canyon where the bridge that leads to the Archive will be turned off if it is on when the Lights Out sequence starts. The audio volume controls the audio volume for when the Lights Out sequence is triggers (makes them scream) this is not needed. The last one is what candles and lights are disabled when it is triggered.
+
+https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/95d16b2b-1be9-4bc9-bbf2-1caa6688eae6
+
+### Projected Objects.
+Objects that you want to turn off need the Dream Object Projection script on them. If you want them to fade out, you use the Dithering Animator script. This script is not used on the simulation view objects. For any lights you need the OW Flame Controller script. All of these scripts should be on an empty game object with the objects that get turned off with the children being parented to it.
