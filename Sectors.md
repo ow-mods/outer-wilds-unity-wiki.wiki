@@ -25,4 +25,5 @@ For example, SectorCullGroup is used to cull Renderers
 
 # NH Note
 
-NH automatically assigns sectors to many scripts and sets up groups (unless you use keepLoaded), so most of the time you do not have to create a Sector and assign it, or make groups, unless you were making subsectors for more granular loading/unloading
+NH automatically assigns sectors to many scripts and sets up groups (unless you use keepLoaded), so most of the time you do not have to create a Sector and assign it, or make groups, unless you were making subsectors for more granular loading/unloading.  
+However, this does not work for all scripts (e.g. rafts), so sometimes you may have to create your own sector anyway.
