@@ -88,7 +88,7 @@ All you need to change for the elevator is the starting destination and the posi
 ## Fuel Torch
 ![Unity_dYKs57BaTf](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/3691c72c-dc81-42af-93b5-c57e353cb4a0)
 Very place and done nothing needes to be cahnged but rotating the cords is an option and commonly used on the base game.
-https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/e97d2eb0-e03e-482a-b461-ac8523880dbc
+![Unity_dYKs57BaTf](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/e97d2eb0-e03e-482a-b461-ac8523880dbc)
 
 ## Grapple Totem
 ![Unity_RjPLbHBVTi](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/7ed86c6a-56e7-4252-9972-5018fa6b3cbe)
