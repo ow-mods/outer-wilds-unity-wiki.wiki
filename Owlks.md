@@ -3,6 +3,9 @@ These dumb birds are dumb and you will HATE THEM
 
 # Owlk AI
 
+## Owlk cannot grab bug fix
+In unityproject\Assets\AnimationClip\Ghostbird_Grab_v2.anim look for "attribute: typetree_2086354781" and change it to "attribute: GrabWindow"
+
 ## Need to Know Vocabulary
 
 ### Utility
