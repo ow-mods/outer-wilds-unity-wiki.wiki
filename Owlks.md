@@ -76,6 +76,8 @@ https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/40470989-06bd
 Node Map Renamer
 Not required for Owlks to work but renames the nodes to be in order of the Hierarchy. Good for naming conventions and easy reading/referring t0 nodes.
 
+https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/b41b8509-6ecb-4ed8-a03c-78fe703ed3e0
+
 
 # Actions 
 
