@@ -85,7 +85,18 @@ Utility is 90 if someone is in here (or 60 if reduceGuardUtility is true) and is
 
 ## Identify Intruders
 
-Utility is
+Utility:
+- running
+- OR
+  - player lantern visible
+  - AND
+    - threatAwareness > EverythingIsNormal
+    - OR
+    - player closer than 20 meters
+  - AND
+  - player is in node map bounds
+- OR 
+- illuminated by player
 
 ## Call For Help
 
