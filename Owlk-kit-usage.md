@@ -65,3 +65,7 @@ Candles have 2 thing you'd care to change, the light senser and if it starts lit
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/8842651f-392b-4fc2-bf9e-692b59f09ebc
 
+## Dream Lanterns
+![Unity_NWdauXErCy](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/c8e645cb-1bfd-4fb5-8895-440c21f1ef40)
+All 3 are the same. You place them and you are done.
+
