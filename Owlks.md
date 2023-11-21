@@ -125,7 +125,9 @@ Utility:
 
 ## Search For Intruders
 The Owlk will go to a random search node on the layer the Owlk is set to and do a full 360 spin. After 4 seconds it will pick another node on the same layer and path find to it.  
-Utility is 50 if someone is in here and is -100 otherwise or without search nodes.
+
+Utility:   
+50 if someone is in here and is -100 otherwise or without search nodes.
 
 ## Guard
 The Owlk will go to a random search node on the layer the Owlk is set to and do a full 360 spin. After 4 seconds it will pick another node on the same layer and path find to it. If it at any point sees the player, it will stop and face them until it can no longer see them and the resume moving. If the Owlk ONLY has 1 search node it will not spin and not look at the player if it sees them simply facing the direction of the node.  
