@@ -1,5 +1,3 @@
-# Sectors
-
 Sectors are a special volume that is used in the enabling, disabling, unloading, and loading of:
 - renderers, colliders, and shapes (via groups)
 - lights and audio sources (also via groups)
