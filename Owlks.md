@@ -40,7 +40,7 @@ This is used during the [Party Path](#party-path) Action for the starting node.
 ### Path End
 This is used during the [Party Path](#party-path) Action for ending.
 
-## Is Search Node
+### Is Search Node
 Used during the [Search For Intruders](#search-for-intruders) and [Guard](#guard) Actions. Uses the Node Layer flag for the layer it is on.
 
 ## Creation
@@ -75,6 +75,9 @@ Utility is 99 if it cannot chase the player and 94 if it can.
 Owlk will move to the elevator node. Requires the GhostZone2Director. Does nothing without it. Look it full game rip for GhostZone2Director.
 When it is called to use the elevator, utility is 100 if player location is not known, 70 if it is, and other wise -100
 
+## Sentry
+
+
 ## Search For Intruders
 The Owlk will go to a random search node on the layer the Owlk is set to and do a full 360 spin. After 4 seconds it will pick another node on the same layer and path find to it.
 Utility is 50 if someone is in here and is -100 otherwise or without search nodes.
@@ -84,26 +87,26 @@ The Owlk will go to a random search node on the layer the Owlk is set to and do 
 Utility is 90 if someone is in here (or 60 if reduceGuardUtility is true) and is -100 otherwise or without search nodes.
 
 ## Identify Intruders
-
+idk for later
 Utility:
-- running
-- OR
-  - player lantern visible
-  - AND
-    - threatAwareness > EverythingIsNormal
-    - OR
-    - player closer than 20 meters
-  - AND
-  - player is in node map bounds
-- OR 
-- illuminated by player
+If the Threat Awareness is IntruderConformed than it is -100
+If it is on anything but EverythingIsNormal up or it sees the player or player's light utility is 80. If this is not true than it is -100
 
 ## Call For Help
+Tells the other Owlks that can hear it where the player is. The calling Owlk moves to the player position and to the Choke Point. The ones that hear it get the last known player position and go into InteruderConfirmed.
 
 ## Chase
+This is unused in the base game. Owlk quickly moves directly to the player position. video note (is the lunging looking one
+Utility is 95 if you are in range and it is in IntruderConfirmed and -100 otherwise.
 
 ## Hunt
+Owlk flashes the nodes it thinks you could be at starting at higher probability nodes and going to lower probability nodes. This is the ONLY action to utilize node visualization.
+Utility is 80 if it has seen the player if it has seen the player in the last minute and -100 if it fails. If it is not in IntruderConfirmed than it is -100.
 
 ## Stalk
+Moves to the player. Has a meter that fills up if lit by the player. When it fills it, it goes to fast stalking which is slightly faster. Sometimes focuses the lantern based on player action.
+Utility is -100 without being in IntruderConfirmed and becomes 85 if it has seen the player in the last 4 seconds.
 
 ## Grab
+Player is grabbed and about to die.
+Utility is 100 when used and -100 when not in contact with player.
