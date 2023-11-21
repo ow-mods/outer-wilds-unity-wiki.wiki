@@ -1,4 +1,3 @@
-# Owlks Intro
 These dumb birds are dumb and you will HATE THEM
 
 # Owlk AI
