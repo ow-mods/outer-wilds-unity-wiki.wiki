@@ -20,7 +20,7 @@ The Threat Awareness types are:
 Node maps are a set of points and connections between those points an Owlk will use to navigate the world. The maps are the only thing that governs movement walls mean nothing to them.
 
 ## Node Layers
-Owlks use different colored layers to dictate what search nodes they use during the [Search For Intruders](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Owlks#search-for-intruders) and [Guard](#guard) Actions. An Owlk will ONLY look for search nodes of the same color as them These colors are:
+Owlks use different colored layers to dictate what search nodes they use during the [Search For Intruders](#search-for-intruders) and [Guard](#guard) Actions. An Owlk will ONLY look for search nodes of the same color as them These colors are:
 * Red
 * Yellow
 * Blue
@@ -32,16 +32,16 @@ Owlks use different colored layers to dictate what search nodes they use during 
 The individual nodes you place down.
 
 ### Is Path Node
-This is used during the [Party Path](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Owlks#party-path) Action for in-between nodes.
+This is used during the [Party Path](#party-path) Action for in-between nodes.
 
 ### Path Start
-This is used during the [Party Path](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Owlks#party-path) Action for the starting node.
+This is used during the [Party Path](#party-path) Action for the starting node.
 
 ### Path End
-This is used during the [Party Path](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Owlks#party-path) Action for ending.
+This is used during the [Party Path](#party-path) Action for ending.
 
 ## Is Search Node
-Used during the [Search For Intruders](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Owlks#search-for-intruders) and [Gard](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Owlks/_edit#gard) Actions. Uses the Node Layer flag for the layer it is on.
+Used during the [Search For Intruders](#search-for-intruders) and [Guard](#guard) Actions. Uses the Node Layer flag for the layer it is on.
 
 ## Creation
 
