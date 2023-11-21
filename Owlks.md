@@ -55,41 +55,54 @@ Used during the [Search For Intruders](#search-for-intruders) and [Guard](#guard
 # Actions 
 
 ## Wait
-Makes the Owlk not move. Can still face and grab player if they are in range that being 3 meters.
+Makes the Owlk not move. Can still face and grab player if they are in range that being 3 meters.  
 Utility is always 0
 
 ## Sleep
-Useless and unused.
+Useless and unused.  
+
 Utility is always -100
 
 ## Sleepwalk
-Owlk moves to random Patrol Nodes and then picks another. If it cannot get to a Patrol Node in its node map the Owlk will freeze up and do nothing. If it has no Patrol Nodes it will choose any node at random.
-Utility is 100 if it's not woken up and is -100 if it is woken up.
+Owlk moves to random Patrol Nodes and then picks another. If it cannot get to a Patrol Node in its node map the Owlk will freeze up and do nothing. If it has no Patrol Nodes it will choose any node at random.  
+
+
+Utility:  
+100 if it's not woken up and is -100 if it is woken up.
 
 ## Party Path
-Set the path the Owlk will move on, and it will follow. When it reaches the end, it does nothing and stops. Requires the GhostPartyPathDirector. Does nothing without it. Look it full game rip for GhostPartyPathDirector.
-Utility is 10 with any path nodes and -100 without any path nodes.
+Set the path the Owlk will move on, and it will follow. When it reaches the end, it does nothing and stops. Requires the GhostPartyPathDirector. Does nothing without it. Look it full game rip for GhostPartyPathDirector.  
+
+Utility:  
+10 with any path nodes and -100 without any path nodes.
 
 ## Party House
-Stands around and waits for the player. Looks at the player and chases the player after a delay. Requires the GhostPartyDirector. Does nothing without it. Look it full game rip for GhostPartyDirector.
-Utility is 99 if it cannot chase the player and 94 if it can.
+Stands around and waits for the player. Looks at the player and chases the player after a delay. Requires the GhostPartyDirector. Does nothing without it. Look it full game rip for GhostPartyDirector.  
+
+Utility:  
+99 if it cannot chase the player and 94 if it can.
 
 ## Elevator Walk
-Owlk will move to the elevator node. Requires the GhostZone2Director. Does nothing without it. Look it full game rip for GhostZone2Director.
-When it is called to use the elevator, utility is 100 if player location is not known, 70 if it is, and other wise -100
+Owlk will move to the elevator node. Requires the GhostZone2Director. Does nothing without it. Look it full game rip for GhostZone2Director.  
+
+Utility:
+When it is called to use the elevator, it is 100 if player location is not known, 70 if it is, and other wise -100.
 
 ## Sentry
 Chooses the first search node in the proper layer as the "sentry node". Pathfinds towards it while spotlighting if the player location is known. Faces either the sentry node or the last known player position.
 
-Utility = 50 if threatAwareness > SomeoneIsInHere, else -100
+Utility:  
+50 if threatAwareness > SomeoneIsInHere, else -100
 
 ## Search For Intruders
-The Owlk will go to a random search node on the layer the Owlk is set to and do a full 360 spin. After 4 seconds it will pick another node on the same layer and path find to it.
+The Owlk will go to a random search node on the layer the Owlk is set to and do a full 360 spin. After 4 seconds it will pick another node on the same layer and path find to it.  
 Utility is 50 if someone is in here and is -100 otherwise or without search nodes.
 
 ## Guard
-The Owlk will go to a random search node on the layer the Owlk is set to and do a full 360 spin. After 4 seconds it will pick another node on the same layer and path find to it. If it at any point sees the player, it will stop and face them until it can no longer see them and the resume moving. If the Owlk ONLY has 1 search node it will not spin and not look at the player if it sees them simply facing the direction of the node.
-Utility is 90 if someone is in here (or 60 if reduceGuardUtility is true) and is -100 otherwise or without search nodes.
+The Owlk will go to a random search node on the layer the Owlk is set to and do a full 360 spin. After 4 seconds it will pick another node on the same layer and path find to it. If it at any point sees the player, it will stop and face them until it can no longer see them and the resume moving. If the Owlk ONLY has 1 search node it will not spin and not look at the player if it sees them simply facing the direction of the node.  
+
+Utility:  
+90 if someone is in here (or 60 if reduceGuardUtility is true) and is -100 otherwise or without search nodes.
 
 ## Identify Intruders
 idk for later
@@ -101,21 +114,30 @@ If it is on anything but EverythingIsNormal up or it sees the player or player's
 ## Call For Help
 Tells the other Owlks that can hear it where the player is. The calling Owlk moves to the player position and to the Choke Point. The ones that hear it get the last known player position and go into InteruderConfirmed.
 
-Utility = 94 if illuminated by player for long enough and player is in guard volume (and owlk has a choke point), else -100
+Utility:  
+94 if illuminated by player for long enough and player is in guard volume (and owlk has a choke point), else -100
 
 ## Chase
-This is unused in the base game. Owlk quickly moves directly to the player position. video note (is the lunging looking one
-Utility is 95 if you are in range and it is in IntruderConfirmed and -100 otherwise.
+This is unused in the base game. Owlk quickly moves directly to the player position. video note (is the lunging looking one)
+
+Utility:  
+95 if you are in range and it is in IntruderConfirmed and -100 otherwise.
 
 ## Hunt
 Owlk flashes the nodes it thinks you could be at starting at higher probability nodes and going to lower probability nodes. This is the ONLY action to utilize node visualization.
-Utility is 80 if it has seen the player if it has seen the player in the last minute and -100 if it fails. If it is not in IntruderConfirmed than it is -100.
+
+Utility:  
+80 if it has seen the player if it has seen the player in the last minute and -100 if it fails. If it is not in IntruderConfirmed than it is -100.
 
 ## Stalk
 Moves to the player. Has a meter that fills up if lit by the player. When it fills it, it goes to fast stalking which is slightly faster. Sometimes focuses the lantern based on player action.
-Utility is -100 without being in IntruderConfirmed and becomes 85 if it has seen the player in the last 4 seconds.
+
+Utility:  
+-100 without being in IntruderConfirmed and becomes 85 if it has seen the player in the last 4 seconds.
 
 ## Grab
 Player is grabbed and about to die.
-Utility is 100 when used and -100 when not in contact with player.
+
+Utility:  
+100 when used and -100 when not in contact with player.
 
