@@ -3,7 +3,7 @@ The Owlk kit is a tool to help you create and develop Ghost Bird, or better know
 
 # Interactable Objects
 
-This kit contains many objects one can interact with most of which require very specific things to be set before they can work. Do know most of these objects have a Light Sensor component on them with for options being Flashlight, Probe, Dream Lantern and Simple Lantern. If a box is checked, it will be able to detect those objects. Flashlight refers specifically to the flashlight the player uses. Probe is the scout with any light it produces. Dream Lantern is the Artifact which can be both the player AND the Owlk's when they focus. The Simple Lantern refers to the lanterns used for the slide projectors.
+This kit contains many objects one can interact with, most of which require very specific things to be set before they can work. Do know most of these objects have a Light Sensor component on them with for options being Flashlight, Probe, Dream Lantern and Simple Lantern. If a box is checked, it will be able to detect those objects. Flashlight refers specifically to the flashlight the player uses. Probe is the scout with any light it produces. Dream Lantern is the Artifact which can be both the player AND the Owlk's when they focus. The Simple Lantern refers to the lanterns used for the slide projectors.
 
 **IMPORTANT NOTE:** In the videos and images shown on this page, all of them are inside the prefab. If you are using this kit, you should not directly edit the prefabs and instead place the prefab in some other area, like a different prefab, and edit it there.
 
