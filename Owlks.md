@@ -11,10 +11,10 @@ Is a number that says how much an Owlk wants to be in a given action. It will al
 ### Threat Awareness
 Deals with the currently level of awareness the Owlk is to the player's existence. It is set in Directives or when they have visual on you and used in Actions.
 The Threat Awareness types are:
-* everythingIsNormal.
-* somethingIsAmiss is unused.
-* someoneIsInHere.
-* intruderConformed.
+* EverythingIsNormal = 0
+* SomethingIsAmiss = 10 (unused)
+* SomeoneIsInHere = 20
+* IntruderConformed = 30
 
 # Node Map Basics
 Node maps are a set of points and connections between those points an Owlk will use to navigate the world. The maps are the only thing that governs movement walls mean nothing to them.
@@ -76,7 +76,9 @@ Owlk will move to the elevator node. Requires the GhostZone2Director. Does nothi
 When it is called to use the elevator, utility is 100 if player location is not known, 70 if it is, and other wise -100
 
 ## Sentry
+Chooses the first search node in the proper layer as the "sentry node". Pathfinds towards it while spotlighting if the player location is known. Faces either the sentry node or the last known player position.
 
+Utility = 50 if threatAwareness > SomeoneIsInHere, else -100
 
 ## Search For Intruders
 The Owlk will go to a random search node on the layer the Owlk is set to and do a full 360 spin. After 4 seconds it will pick another node on the same layer and path find to it.
@@ -88,12 +90,15 @@ Utility is 90 if someone is in here (or 60 if reduceGuardUtility is true) and is
 
 ## Identify Intruders
 idk for later
+
 Utility:
 If the Threat Awareness is IntruderConformed than it is -100
 If it is on anything but EverythingIsNormal up or it sees the player or player's light utility is 80. If this is not true than it is -100
 
 ## Call For Help
 Tells the other Owlks that can hear it where the player is. The calling Owlk moves to the player position and to the Choke Point. The ones that hear it get the last known player position and go into InteruderConfirmed.
+
+Utility = 94 if illuminated by player for long enough and player is in guard volume (and owlk has a choke point), else -100
 
 ## Chase
 This is unused in the base game. Owlk quickly moves directly to the player position. video note (is the lunging looking one
