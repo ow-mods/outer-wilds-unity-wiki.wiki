@@ -20,7 +20,7 @@ The Threat Awareness types are:
 Node maps are a set of points and connections between those points an Owlk will use to navigate the world. The maps are the only thing that governs movement walls mean nothing to them.
 
 ## Node Layers
-Owlks use different colored layers to dictate what search nodes they use durring the [Search For Intruders](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Owlks#search-for-intruders) and [Gard](#Gard) Actions. An Owlk will ONLY look for search nodes of the same color as them These colors are:
+Owlks use different colored layers to dictate what search nodes they use during the [Search For Intruders](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Owlks#search-for-intruders) and [Guard](#guard) Actions. An Owlk will ONLY look for search nodes of the same color as them These colors are:
 * Red
 * Yellow
 * Blue
@@ -28,16 +28,20 @@ Owlks use different colored layers to dictate what search nodes they use durring
 * Green
 * Purple
 
-## Path Nodes
-This is used during the [Party Path](#PartyPath) action
+## Ghost Nodes 
+The individual nodes you place down.
 
 ### Is Path Node
+This is used during the [Party Path](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Owlks#party-path) Action for in-between nodes.
 
 ### Path Start
+This is used during the [Party Path](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Owlks#party-path) Action for the starting node.
 
 ### Path End
+This is used during the [Party Path](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Owlks#party-path) Action for ending.
 
 ## Is Search Node
+Used during the [Search For Intruders](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Owlks#search-for-intruders) and [Gard](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Owlks/_edit#gard) Actions. Uses the Node Layer flag for the layer it is on.
 
 ## Creation
 
@@ -75,7 +79,7 @@ When it is called to use the elevator, utility is 100 if player location is not 
 The Owlk will go to a random search node on the layer the Owlk is set to and do a full 360 spin. After 4 seconds it will pick another node on the same layer and path find to it.
 Utility is 50 if someone is in here and is -100 otherwise or without search nodes.
 
-## Gard
+## Guard
 
 
 ## Identify Intruders
