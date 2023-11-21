@@ -1,20 +1,35 @@
 # Owlks Intro
 These dumb birds are dumb and you will HATE THEM
 
+# Owlk AI
+
 ## Need to Know Vocabulary
 
 ### Utility
 Is a number that says how much an Owlk wants to be in a given action. It will always choose the highest number ranging from -100 to 100.
 
-# Owlk AI
-
-## 
+### Threat Awareness
+Deals with the currently level of awareness the Owlk is to the player's existence. It is set in Directives or when they have visual on you and used in Actions.
+The Threat Awareness types are:
+* EverythingIsNormal.
+* SomethingIsAmiss is unused.
+* SomeoneIsInHere.
+* IntruderConformed.
 
 # Node Map Basics
+Node maps are a set of points and connections between those points an Owlk will use to navigate the world. The maps are the only thing that governs movement walls mean nothing to them.
 
 ## Node Layers
+Owlks use different colored layers to dictate what search nodes they use durring the [Search For Intruders](#SearchForIntruders) and [Gard](#Gard) Actions. An Owlk will ONLY look for search nodes of the same color as them These colors are:
+* Red
+* Yellow
+* Blue
+* Orange
+* Green
+* Purple
 
 ## Path Nodes
+This is used during the [Party Path](#PartyPath) action
 
 ### Is Path Node
 
@@ -53,11 +68,15 @@ Stands around and waits for the player. Looks at the player and chases the playe
 Utility is 99 if it cannot chase the player and 94 if it can.
 
 ## Elevator Walk
-
+Owlk will move to the elevator node. Requires the GhostZone2Director. Does nothing without it. Look it full game rip for GhostZone2Director.
+When it is called to use the elevator, utility is 100 if player location is not known, 70 if it is, and other wise -100
 
 ## Search For Intruders
+The Owlk will go to a random search node on the layer the Owlk is set to and do a full 360 spin. After 4 seconds it will pick another node on the same layer and path find to it.
+Utility is 50 if someone is in here and is -100 otherwise or without search nodes.
 
 ## Gard
+
 
 ## Identify Intruders
 
