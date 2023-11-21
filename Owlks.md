@@ -121,7 +121,7 @@ When it is called to use the elevator, it is 100 if player location is not known
 Chooses the first search node in the proper layer as the "sentry node". Pathfinds towards it while spotlighting if the player location is known. Faces either the sentry node or the last known player position.
 
 Utility:  
-50 if threatAwareness > SomeoneIsInHere, else -100
+50 if threatAwareness is SomeoneIsInHere or IntruderConformed and -100 otherwise.
 
 ## Search For Intruders
 The Owlk will go to a random search node on the layer the Owlk is set to and do a full 360 spin. After 4 seconds it will pick another node on the same layer and path find to it.  
