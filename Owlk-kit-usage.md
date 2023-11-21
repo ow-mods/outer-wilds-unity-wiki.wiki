@@ -1,9 +1,9 @@
 # Owlk Kit Intro
-The Owlk kit is a tool to help you create and develop Ghost Bird, or better known as Owlk, buildings and houses. The kit includes all types of walls, floors, props, and objects one can interact with like Artifacts, Grapple Totems, Alarm Totems, and Projector Totems not to include the plants and foliage also in the kit. This kit also includes smaller more nesh things like the Owlks themselves and the burning slide reel holders.
+The Owlk kit is a tool to help you create and develop Ghost Bird, or better known as Owlk, buildings and houses. The kit includes all types of walls, floors, props, and objects one can interact with like Artifacts, Grapple Totems, Alarm Totems, and Projector Totems not to include the plants and foliage also in the kit. This kit also includes smaller, more niche things like the Owlks themselves and the burning slide reel holders.
 
 # Interactable Objects
 
-This kit contains many objects one can interact with, most of which require very specific things to be set before they can work. Do know most of these objects have a Light Sensor component on them with for options being Flashlight, Probe, Dream Lantern and Simple Lantern. If a box is checked, it will be able to detect those objects. Flashlight refers specifically to the flashlight the player uses. Probe is the scout with any light it produces. Dream Lantern is the Artifact which can be both the player AND the Owlk's when they focus. The Simple Lantern refers to the lanterns used for the slide projectors.
+This kit contains many objects one can interact with, most of which require very specific parameters to be set before they can work. Do know most of these objects have a Light Sensor component on them with for options being Flashlight, Probe, Dream Lantern and Simple Lantern. If a box is checked, it will be able to detect those objects. Flashlight refers specifically to the flashlight the player uses. Probe is the scout with any light it produces. Dream Lantern is the Artifact which can be both the player AND the Owlk's when they focus. The Simple Lantern refers to the lanterns used for the slide projectors.
 
 **IMPORTANT NOTE:** In the videos and images shown on this page, all of them are inside the prefab. If you are using this kit, you should not directly edit the prefabs and instead place the prefab in some other area, like a different prefab, and edit it there.
 
@@ -61,7 +61,7 @@ https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/7bd45891-f270
 
 ![Unity_O9Ym0TmZHl](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/26d8767d-3cf6-432f-b6ac-79b3e3203cbb)
 
-Candles have 2 thing you'd care to change, the light senser and if it starts lit or not. The light senser is on the base game object of Prefab_IP_DreamCandle_Ground. It can detect Dream Lantern by default and can be changed to detect more. The starting lit is also on the same thing and you need to set Start Illuminated and Start Lit.
+Candles have 2 thing you'd care to change, the light sensor and if it starts lit or not. The light sensor is on the base game object of Prefab_IP_DreamCandle_Ground. It can detect Dream Lantern by default and can be changed to detect more. The starting lit is also on the same thing and you need to set Start Illuminated and Start Lit.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/8842651f-392b-4fc2-bf9e-692b59f09ebc
 
