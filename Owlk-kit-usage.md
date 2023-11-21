@@ -57,3 +57,11 @@ You need to disable the light sensor and rotating plate and enable the lock. The
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/7bd45891-f270-4470-a79e-a4f5ad090168
 
+## Candles
+
+![Unity_O9Ym0TmZHl](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/26d8767d-3cf6-432f-b6ac-79b3e3203cbb)
+
+Candles have 2 thing you'd care to change, the light senser and if it starts lit or not. The light senser is on the base game object of Prefab_IP_DreamCandle_Ground. It can detect Dream Lantern by default and can be changed to detect more. The starting lit is also on the same thing and you need to set Start Illuminated and Start Lit.
+
+https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/8842651f-392b-4fc2-bf9e-692b59f09ebc
+
