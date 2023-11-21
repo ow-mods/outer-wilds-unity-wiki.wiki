@@ -1,4 +1,4 @@
-Most of the sections [here](https://nh.outerwildsmods.com/Schemas/body_schema.html#Volumes) in the NH docs are one to one the unity components, so you should use those as reference.<br>In fact, you should probably just use NH to make the volumes unless it's more convenient to do it in unity or you need that extra bit of customization.
+Most of the sections [here](https://nh.outerwildsmods.com/Schemas/body_schema.html#Volumes) in the NH docs are one-to-one the unity components, so you should use those as reference.<br>In fact, you should probably just use NH to make the volumes unless it's more convenient to do it in unity or you need that extra bit of customization.
 
 ---
 
