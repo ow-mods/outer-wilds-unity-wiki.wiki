@@ -20,7 +20,7 @@ The Threat Awareness types are:
 Node maps are a set of points and connections between those points an Owlk will use to navigate the world. The maps are the only thing that governs movement walls mean nothing to them.
 
 ## Node Layers
-Owlks use different colored layers to dictate what search nodes they use durring the [Search For Intruders](#SearchForIntruders) and [Gard](#Gard) Actions. An Owlk will ONLY look for search nodes of the same color as them These colors are:
+Owlks use different colored layers to dictate what search nodes they use durring the [Search For Intruders](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Owlks#search-for-intruders) and [Gard](#Gard) Actions. An Owlk will ONLY look for search nodes of the same color as them These colors are:
 * Red
 * Yellow
 * Blue
