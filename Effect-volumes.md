@@ -4,7 +4,7 @@ Most of the sections [here](https://nh.outerwildsmods.com/Schemas/body_schema.ht
 
 # General
 
-EffectVolumes use OWTriggerVolumes so much of the process is the same as [creating that](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Trigger-volumes).
+EffectVolumes use OWTriggerVolumes so much of the process is the same as [creating OWTriggerVolumes](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Trigger-volumes).
 
 You just add the effect volume subclass after the trigger volume.
 
