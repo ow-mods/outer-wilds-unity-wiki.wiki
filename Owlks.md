@@ -115,3 +115,4 @@ Utility is -100 without being in IntruderConfirmed and becomes 85 if it has seen
 ## Grab
 Player is grabbed and about to die.
 Utility is 100 when used and -100 when not in contact with player.
+
