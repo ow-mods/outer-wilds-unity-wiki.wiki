@@ -20,7 +20,9 @@ To change the vison size you can scale the size of it to make the scale fit your
 ## **Code Totem**
 ![Unity_LQqNtbnHUn](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/15b7e602-d210-45b2-be1e-b403154fa68d)
 Code Totems are simple but need a few things set up.
+
 ###The code
+
 The code is set in Prefab_IP_CodeTotem. This can be any number between 0 and 7 for default configuration. If you set a number higher than 7 it will not work.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/13e48294-0708-4a9a-893e-935f2e81e1e9
