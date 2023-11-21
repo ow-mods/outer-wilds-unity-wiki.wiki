@@ -11,10 +11,10 @@ Is a number that says how much an Owlk wants to be in a given action. It will al
 ### Threat Awareness
 Deals with the currently level of awareness the Owlk is to the player's existence. It is set in Directives or when they have visual on you and used in Actions.
 The Threat Awareness types are:
-* EverythingIsNormal.
-* SomethingIsAmiss is unused.
-* SomeoneIsInHere.
-* IntruderConformed.
+* everythingIsNormal.
+* somethingIsAmiss is unused.
+* someoneIsInHere.
+* intruderConformed.
 
 # Node Map Basics
 Node maps are a set of points and connections between those points an Owlk will use to navigate the world. The maps are the only thing that governs movement walls mean nothing to them.
@@ -53,11 +53,11 @@ Used during the [Search For Intruders](#search-for-intruders) and [Guard](#guard
 
 ## Wait
 Makes the Owlk not move. Can still face and grab player if they are in range that being 3 meters.
-Utility = 0
+Utility is always 0
 
 ## Sleep
 Useless and unused.
-Utility = -100
+Utility is always -100
 
 ## Sleepwalk
 Owlk moves to random Patrol Nodes and then picks another. If it cannot get to a Patrol Node in its node map the Owlk will freeze up and do nothing. If it has no Patrol Nodes it will choose any node at random.
@@ -80,9 +80,12 @@ The Owlk will go to a random search node on the layer the Owlk is set to and do 
 Utility is 50 if someone is in here and is -100 otherwise or without search nodes.
 
 ## Guard
-
+The Owlk will go to a random search node on the layer the Owlk is set to and do a full 360 spin. After 4 seconds it will pick another node on the same layer and path find to it. If it at any point sees the player, it will stop and face them until it can no longer see them and the resume moving. If the Owlk ONLY has 1 search node it will not spin and not look at the player if it sees them simply facing the direction of the node.
+Utility is 90 if someone is in here (or 60 if reduceGuardUtility is true) and is -100 otherwise or without search nodes.
 
 ## Identify Intruders
+
+Utility is
 
 ## Call For Help
 
