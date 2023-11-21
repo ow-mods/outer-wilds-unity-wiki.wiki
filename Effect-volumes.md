@@ -41,7 +41,7 @@ See [NH docs](https://nh.outerwildsmods.com/Schemas/body_schema.html#Volumes_flu
 ## Audio
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/d6e46355-bacf-4de2-b711-a576026d0519)
 
-The object image as a trigger volume override, but normally you just put the trigger volume on the same gameobject as the audio volume.
+The above image has a trigger volume override, but normally you just put the trigger volume on the same gameobject as the audio volume.
 
 See [NH docs](https://nh.outerwildsmods.com/Schemas/body_schema.html#Volumes_audioVolumes) for more info.
 
