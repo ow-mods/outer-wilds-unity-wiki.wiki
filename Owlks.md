@@ -47,25 +47,52 @@ This is used during the [Party Path](#party-path) Action for ending.
 Used during the [Search For Intruders](#search-for-intruders) and [Guard](#guard) Actions. Uses the Node Layer flag for the layer it is on.
 
 ## Creation
+Thanks to Streetlights we now have a tool to easily generate node maps. This tool is automatically on the Ghost Node Map Script.
 
-### Node Map Generator
+### Automatic Node Map Generator
+The automatic generator automatically connects all nodes on the map. To use just click the "Generate Node Map" button.  
+
+https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/890063f7-f5f0-4251-b225-33a5ccea76aa
 
 ### Node Connector
+This tool lets you automatically connect 2 selected nodes.  
+
+https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/c61e5021-bba6-41be-8e53-232f12a99a62
+
+
+### Node Disconnector
+This tool lets you automatically disconnect any nodes that are connected to the selected node.  
+
+https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/438ecdcf-4db4-44a5-9154-c5fa1ce2d875
+
+### Base Game Node Map Tools
+There are other tools automatically included in the base script that was not added by Streetlights. These tools are the Node Visualizer Set Builder and the Node Map Rename. 
+
+Node Visualizer Set Builder:
+Automatically build Node Visualizer Set used in the [Hunt](#hunt) Action. This is NESSESARY for your Owlk to work REGARDLESS OF if they do or do not use the [Hunt](#hunt) Action.
+
+https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/40470989-06bd-4d8c-878e-01ba7f6ba48d
+
+Node Map Renamer
+Not required for Owlks to work but renames the nodes to be in order of the Hierarchy. Good for naming conventions and easy reading/referring t0 nodes.
+
 
 # Actions 
 
 ## Wait
 Makes the Owlk not move. Can still face and grab player if they are in range that being 3 meters.  
-Utility is always 0
+
+Utility:
+Always 0.
 
 ## Sleep
 Useless and unused.  
 
-Utility is always -100
+Utility:  
+always -100
 
 ## Sleepwalk
 Owlk moves to random Patrol Nodes and then picks another. If it cannot get to a Patrol Node in its node map the Owlk will freeze up and do nothing. If it has no Patrol Nodes it will choose any node at random.  
-
 
 Utility:  
 100 if it's not woken up and is -100 if it is woken up.
