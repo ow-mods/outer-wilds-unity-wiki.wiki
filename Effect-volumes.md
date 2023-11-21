@@ -1,3 +1,5 @@
+Most of the sections [here](https://nh.outerwildsmods.com/Schemas/body_schema.html#Volumes) in the NH docs are one to one the unity components, so you should use those as reference.<br>In fact, you should probably just use NH to make the volumes unless it's more convenient to do it in unity or you need that extra bit of customization.
+
 # General
 
 Effect volumes use OWTriggerVolume so much of the process is the same as [creating that](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Trigger-volumes).
@@ -26,3 +28,5 @@ Like
 
 ## Audio
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/d6e46355-bacf-4de2-b711-a576026d0519)
+
+The object image as a trigger volume override, but normally you just put the trigger volume on the same gameobject as the audio volume
