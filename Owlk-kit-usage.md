@@ -7,7 +7,7 @@ This kit contains many objects one can interact with most of which require very 
 **IMPORTANT NOTE:** In the videos and images shown on this page, all of them are inside the prefab. If you are using this kit, you should not directly edit the prefabs and instead place the prefab in some other area, like a different prefab, and edit it there.
 
 ## **Alarm Totem**
-Cool Alarm Totem Image.png
+![Unity_MCz8YfmuMu](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/48a36d76-f734-40b0-b400-a146d32d8753)
 
 Simply place down and done. No extra things needed. Distance and angle can be changed but it does not change the Sim angle view as seen in this video.
 
@@ -80,3 +80,7 @@ https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/95d16b2b-1be9
 
 ### Projected Objects.
 Objects that you want to turn off need the Dream Object Projection script on them. If you want them to fade out, you use the Dithering Animator script. This script is not used on the simulation view objects. For any lights you need the OW Flame Controller script. All of these scripts should be on an empty game object with the objects that get turned off with the children being parented to it.
+
+## Elevators
+![Unity_ZPU53LRfVN](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/46d30ee1-f125-428a-a85a-3f2f9f3ddc3c)
+All you need to change for the elevator is the starting destination and the position of LowerDestination or UpperDestination in ElevatorDestinations. The upper changes how heigh it is and the lower changes how low it is. A floor prefab as been added to know where the bottom most destination is. While currently untested in theory you could have more than 2 destinations.
