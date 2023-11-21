@@ -4,7 +4,7 @@ TODO transfer this in text/image form to here
 
 ---
 
-### [Old features video, is age restricted] (https://youtu.be/n9G7rHHhHGk)
+### [Old features video, is age restricted](https://youtu.be/n9G7rHHhHGk)
 Points missed in video:
 - Go to Window > AssetBundle Browser to see the bundle building tool
 - Nomai ruins all have collision now, that note in the video is no longer true
