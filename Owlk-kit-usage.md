@@ -62,7 +62,7 @@ Candles have 2 thing you'd care to change, the light senser and if it starts lit
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/8842651f-392b-4fc2-bf9e-692b59f09ebc
 
-## Dream Lanterns
+## Dream Lanterns/Artifacts 
 ![Unity_NWdauXErCy](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/c8e645cb-1bfd-4fb5-8895-440c21f1ef40)
 All 3 are the same. You place them and you are done.
 
@@ -84,3 +84,67 @@ Objects that you want to turn off need the Dream Object Projection script on the
 ## Elevators
 ![Unity_ZPU53LRfVN](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/46d30ee1-f125-428a-a85a-3f2f9f3ddc3c)
 All you need to change for the elevator is the starting destination and the position of LowerDestination or UpperDestination in ElevatorDestinations. The upper changes how heigh it is and the lower changes how low it is. A floor prefab as been added to know where the bottom most destination is. While currently untested in theory you could have more than 2 destinations.
+
+## Fuel Torch
+![Unity_dYKs57BaTf](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/3691c72c-dc81-42af-93b5-c57e353cb4a0)
+Very place and done nothing needes to be cahnged but rotating the cords is an option and commonly used on the base game.
+https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/e97d2eb0-e03e-482a-b461-ac8523880dbc
+
+## Grapple Totem
+![Unity_RjPLbHBVTi](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/7ed86c6a-56e7-4252-9972-5018fa6b3cbe)
+Currently broken to be fixed when more detailed testing starts.
+
+## Paintings
+![Unity_e50GAr3MPz](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/06762685-c772-42f0-898e-1941555fd42c)
+
+For these simply change the index number
+
+https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/26f0a341-c76f-48b4-8e07-868f2d4a2de8
+
+Here is a chart of each image and there corresponding index number
+
+### Small
+![Decal_DW_GhostPortraits_d](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/792cbed6-ee48-4229-a288-0bf1d55be3eb)
+
+### Large
+![Decal_DW_TallPictures_d](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/675296a6-9ad4-4688-8c30-4d398b6b1b42)
+## Raft Docks
+![Unity_euvnZM72wp](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/122db6ac-d6a9-4827-884d-0201848380bd)
+Place down and done. You can set which raft you want in its fields. Note: this is from my own mod. In the mod object are clean like the Raft and Raft Dock. This does not change the process.
+
+https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/9da27ff7-3161-4cc6-b627-27f1312f42ed
+
+## Secret Alcove
+![Unity_dhoLXEDcR1](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/32a60fec-1400-4436-b0c4-38de5032d811)
+
+Just place it down and using NH set a slide reel to be a child of the Slide Reel Socket
+
+## Simple Lantern
+![Unity_kDaOOwHDTt](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/3a377a91-90e5-4564-b8d6-3b38b55e1230)
+
+## Slide Reel Shelfs
+![Unity_5ajxuKweUA](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/89e7fda4-d0fd-49b4-bd8b-2bd20dc2addc)
+Place one down and use NH to parent the Slide Reel to a Slide Reel Socket
+
+## Vision Torch Holder
+![Unity_aghw9h7m0O](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/73b4aed5-6ba9-41ac-9f34-9a7ec7fc98f3)
+The default vision torch is for decoration. To make a working one, use NH and parent the game object to the staff_attach_point
+
+## Rafts
+![Unity_N5ySPk0Fjy](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/0f572705-f8bc-4534-b00f-1e4cad60892a)
+Rafts are very strange and refuse to work without a sector and an alignment fluid. Do know you can use NH to make rafts and should if you make your water using NH. If you are making Dream World type water in Unity than this is for you.
+### Sector
+Simply set the sector in its box to allow the raft to work
+https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/1d6a6f6f-bac1-4044-a232-e96a12ffd5aa
+What happens WITHOUT sector
+
+https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/d4afd3a9-3adf-4845-9b08-ac1f19f537bb
+
+### Alignment Volume
+Simply set the Alignment Fluid field
+https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/fab0b2a8-2d27-4f5c-8f36-0b6209eabd91
+
+What happens WITHOUT Alignment Fluid
+https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/4a3bb3f2-8913-481c-b359-09c9c016de2f
+
+
