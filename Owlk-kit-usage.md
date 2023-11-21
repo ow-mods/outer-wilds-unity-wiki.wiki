@@ -132,19 +132,27 @@ The default vision torch is for decoration. To make a working one, use NH and pa
 
 ## Rafts
 ![Unity_N5ySPk0Fjy](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/0f572705-f8bc-4534-b00f-1e4cad60892a)
+
 Rafts are very strange and refuse to work without a sector and an alignment fluid. Do know you can use NH to make rafts and should if you make your water using NH. If you are making Dream World type water in Unity than this is for you.
 ### Sector
 Simply set the sector in its box to allow the raft to work
+
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/1d6a6f6f-bac1-4044-a232-e96a12ffd5aa
-What happens WITHOUT sector
+
+What happens WITHOUT the sector.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/d4afd3a9-3adf-4845-9b08-ac1f19f537bb
 
 ### Alignment Volume
 Simply set the Alignment Fluid field
+
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/fab0b2a8-2d27-4f5c-8f36-0b6209eabd91
 
 What happens WITHOUT Alignment Fluid
+
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/4a3bb3f2-8913-481c-b359-09c9c016de2f
 
+## Slide Projector
+![Unity_y7wVILMzkZ](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/a3a0be85-df2d-4f1f-aaaa-969e1e970ca9)
 
+You place it and you are done. You can add lights, but it is not needed.
