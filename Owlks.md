@@ -171,3 +171,5 @@ Player is grabbed and about to die.
 Utility:  
 100 when used and -100 when not in contact with player.
 
+# Creating an Owlk
+The following will show you how to make your own Owlk from scratch. Note: most actions use Threat Awareness and by default this is EverythingIsNormal while most do different things during SomeoneIsInHere. Keep this in mind.
