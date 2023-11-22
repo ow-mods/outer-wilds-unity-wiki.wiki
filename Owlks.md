@@ -157,13 +157,13 @@ Utility:
 Owlk flashes the nodes it thinks you could be at starting at higher probability nodes and going to lower probability nodes. This is the ONLY action to utilize node visualization.
 
 Utility:  
-80 if it has seen the player if it has seen the player in the last minute and -100 if it fails. If it is not in IntruderConfirmed than it is -100.
+-100 if it is not in IntruderConfirmed. 80 if it has seen the player in the last minute or if it is already hunting. -100 if it fails hunting.
 
 ## Stalk
 Moves to the player. Has a meter that fills up if lit by the player. When it fills it, it goes to fast stalking which is slightly faster. Sometimes focuses the lantern based on player action.
 
 Utility:  
--100 without being in IntruderConfirmed and becomes 85 if it has seen the player in the last 4 seconds.
+-100 if it is not in IntruderConfirmed. 85 if it knows player location or if it has seen player within last 4 seconds.
 
 ## Grab
 Player is grabbed and about to die.
