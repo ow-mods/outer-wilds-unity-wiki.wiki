@@ -27,7 +27,8 @@ If you put a VolumeExcluder component next to the sector, then being in that exc
 A group is a component that is tied to a sector to control the enabling/disabling of other components.
 
 Any child component should be affected by the appropriate group on the parent.  
-For example, SectorCullGroup is used to cull Renderers
+For example, SectorCullGroup is used to cull Renderers.
+###### TODO list all the group types and maybe provide images for each
 
 # NH Note
 
