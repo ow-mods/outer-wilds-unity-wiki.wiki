@@ -139,7 +139,7 @@ Utility:
 The first 2 times the owlk is illuminated by player, it will stop and stare at you with spotlight for a bit. If it sees you, GhostBrain will escalate threatAwareness to IntruderConfirmed. Otherwise, utility will be -100 so it will change to some other action.  
 After the first 2 times, it will go to the place it last saw you, and stay there until it sees you again. Escalation can occur as said above.
 
-TODO nebula fill this out
+###### TODO nebula fill this out
 
 Utility:  
 If the threatAwareness is IntruderConformed then it is -100.  
