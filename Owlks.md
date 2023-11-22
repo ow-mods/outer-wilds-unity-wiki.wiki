@@ -87,7 +87,7 @@ Utility:
 Always 0.
 
 ## Sleep
-Useless and unused.  
+Owlk stands still and plays the default animation. cannot be canceled and must be force changed via a director. Code is set to wake it up but dose nothing.
 
 Utility:  
 always -100
