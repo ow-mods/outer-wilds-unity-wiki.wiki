@@ -87,7 +87,7 @@ Utility:
 Always 0.
 
 ## Sleep
-Owlk stands still and plays the default animation. Cannot be canceled and must be force changed via a director. Code is set to wake it up but does nothing.
+Owlk stands still until woken up or illuminated by player, in which it then plays the default animation. Cannot be interrupted by other actions, so you must do the aforementioned thing for it to be able to change actions.
 
 Utility:  
 -100 when woken up and -100 when not woken up.
