@@ -7,6 +7,8 @@ Sectors are a special volume that is used in the enabling, disabling, unloading,
 
 Create an OWTriggerVolume and then add the Sector component.
 
+###### TODO image
+
 ## Subsectors
 
 Sectors can have child sectors, also called subsectors. Usually they are smaller than the parent sector, so being in a child also means being in the parent. (In fact, the base game usually ties a collision group to the parent sector, so it is impossible to be in the child sector if you're not in the parent sector.) This is useful for only loading sections of an area rather than the whole area.
