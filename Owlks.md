@@ -83,8 +83,8 @@ https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/b41b8509-6ecb
 ## Wait
 Makes the Owlk not move. Can still face and grab player if they are in range that being 3 meters.  
 
-Utility:
-Always 0.
+Utility:  
+Almost always 0. 666 if grabbed, not sure why.
 
 ## Sleep
 Owlk stands still until woken up or illuminated by player, in which it then plays the default animation. Cannot be interrupted by other actions, so you must do the aforementioned thing for it to be able to change actions.
@@ -135,9 +135,9 @@ Utility:
 90 if someone is in here (or 60 if reduceGuardUtility is true) and is -100 otherwise or without search nodes.
 
 ## Identify Intruders
-idk for later
+TODO nebula fill this out
 
-Utility:
+Utility:  
 If the Threat Awareness is IntruderConformed than it is -100
 If it is on anything but EverythingIsNormal up or it sees the player or player's light utility is 80. If this is not true than it is -100
 
