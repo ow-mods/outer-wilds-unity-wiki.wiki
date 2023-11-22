@@ -63,7 +63,7 @@ You can see what groups the selected GameObject is a part of at the top right of
 
 The cull group sets the proxy as "controlling proxy" and doesn't set the Sector property. The proxy has lower quality Renderers and Lights in child GameObjects.  
 When the player or probe is in the proxy's Sector, the cull group's Renderers are enabled. Otherwise, the proxy's Renderers/Lights are enabled.  
-If exclusive sector is set, the proxy's Renderers/Lights will also be disabled when the player or probe enters that Sector.
+If exclusive sector is set, the proxy's Renderers/Lights will be disabled when the player or probe enters that Sector.
 
 
 
