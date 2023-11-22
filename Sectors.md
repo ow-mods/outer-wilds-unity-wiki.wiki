@@ -32,9 +32,40 @@ For example, being in the Ember Twin cave sector means that you will not be in t
 
 A group is a component that is tied to a sector to control the enabling/disabling of other components.
 
-Any child component should be affected by the appropriate group on the parent.  
-For example, SectorCullGroup is used to cull Renderers.
-###### TODO list all the group types and maybe provide images for each
+Any child component should be affected by the appropriate group on the parent.
+
+* SectorCullGroup is used to enable/disable Renderers. Only enabled if player or probe is in Sector.
+
+* SectorCollisionGroup is used to enable/disable Colliders and Shapes. Enabled based on the LOD activation mask of the OWCollider next to each Collider.
+
+* SectorLightsCullgroup is used to enable/disable Lights. Only enabled if player or probe is in Sector.
+
+![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/d5bd0157-b4b3-4b1a-8580-d84427a2b83d)
+
+You can see what groups the selected GameObject is a part of at the top right of the Scene window
+
+## Other groups
+
+* SectorAudioGroup is used to enable/disable OWAudioSources. Only enabled if player is in Sector.
+
+* SectorVolumeOcclusionGroup is used to enable/disable VolumeOcclusionRenderers and VolumeOcclusionLights. Only enabled if player or probe is in Sector.
+
+* SectorRendererLODGroup has LOD Sector and Sector where active. Being in the LOD Sector disables the Renderers and being in Sector where active enables the Renderers. Lower quality renderers should be child GameObjects of this.
+
+* SectorLightsLODGroup is the same as above but for Lights.
+
+* MultiSectorCullGroup is the same as SectorCullGroup but also considers a second Sector and works if you're in either of them.
+
+* SectorProxy overrides some SectorCullGroup behavior.
+
+![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/419da13d-25d3-4fd6-b626-accce291a341)
+![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/1245c9c1-f674-4224-b0a6-e1d4c4f7a903)
+
+The cull group sets the proxy as "controlling proxy" and doesn't set the Sector property. The proxy has lower quality Renderers and Lights in child GameObjects.  
+When the player or probe is in the proxy's Sector, the cull group's Renderers are enabled. Otherwise, the proxy's Renderers/Lights are enabled.  
+If exclusive sector is set, the proxy's Renderers/Lights will also be disabled when the player or probe enters that Sector.
+
+
 
 # NH Note
 
