@@ -87,10 +87,10 @@ Utility:
 Always 0.
 
 ## Sleep
-Owlk stands still and plays the default animation. cannot be canceled and must be force changed via a director. Code is set to wake it up but dose nothing.
+Owlk stands still and plays the default animation. Cannot be canceled and must be force changed via a director. Code is set to wake it up but does nothing.
 
 Utility:  
-always -100
+-100 when woken up and -100 when not woken up.
 
 ## Sleepwalk
 Owlk moves to random Patrol Nodes and then picks another. If it cannot get to a Patrol Node in its node map the Owlk will freeze up and do nothing. If it has no Patrol Nodes it will choose any node at random.  
