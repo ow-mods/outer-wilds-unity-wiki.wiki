@@ -8,7 +8,7 @@ EffectVolumes use OWTriggerVolumes so much of the process is the same as [creati
 
 ## Creation
 
-Add the effect volume subclass after the OWTriggerVolume.
+Add the EffectVolume subclass after the OWTriggerVolume.
 
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/cf5aa915-63d9-4117-b508-efd88e1235e6)
 
