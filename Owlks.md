@@ -86,23 +86,17 @@ Makes the Owlk not move. Can still face and grab player if they are in range tha
 Utility:
 Always 0.
 
-https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/34f50701-c414-4268-b30b-51540ff86707
-
 ## Sleep
 Owlk stands still and plays the default animation. Cannot be canceled and must be force changed via a director. Code is set to wake it up but does nothing.
 
 Utility:  
 -100 when woken up and -100 when not woken up.
 
-https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/377960f5-64fd-43ac-8991-1246df0b1492
-
 ## Sleepwalk
 Owlk moves to random Patrol Nodes and then picks another. If it cannot get to a Patrol Node in its node map the Owlk will freeze up and do nothing. If it has no Patrol Nodes it will choose any node at random.  
 
 Utility:  
 100 if it's not woken up and is -100 if it is woken up.
-
-https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/762dff6a-770e-4a08-a43a-14f676a34265
 
 ## Party Path
 Set the path the Owlk will move on, and it will follow. When it reaches the end, it does nothing and stops. Requires the GhostPartyPathDirector. Does nothing without it. Look it full game rip for GhostPartyPathDirector.  
