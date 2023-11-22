@@ -11,7 +11,7 @@ In unityproject\Assets\AnimationClip\Ghostbird_Grab_v2.anim look for "attribute:
 Is a number that says how much an Owlk wants to be in a given action. It will always choose the highest number ranging from -100 to 100.
 
 ### Threat Awareness
-Deals with the currently level of awareness the Owlk is to the player's existence. It is set in Directives or when they have visual on you and used in Actions.
+Deals with the currently level of awareness the Owlk is to the player's existence. It is set in Directors or when they have visual on you and used in Actions.
 The Threat Awareness types are:
 * EverythingIsNormal = 0
 * SomethingIsAmiss = 10 (unused)
