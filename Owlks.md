@@ -142,8 +142,8 @@ After the first 2 times, it will go to the place it last saw you, and stay there
 TODO nebula fill this out
 
 Utility:  
-If the Threat Awareness is IntruderConformed than it is -100
-If it is on anything but EverythingIsNormal up or it sees the player or player's light utility is 80. If this is not true than it is -100
+If the threatAwareness is IntruderConformed then it is -100.  
+If it is on anything but EverythingIsNormal up or it sees the player or player's light utility is 80. If this is not true then it is -100.
 
 ## Call For Help
 Tells the other Owlks that can hear it where the player is. The calling Owlk moves to the player position and to the Choke Point. The ones that hear it get the last known player position and go into InteruderConfirmed.
