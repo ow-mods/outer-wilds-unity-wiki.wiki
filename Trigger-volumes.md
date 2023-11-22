@@ -1,6 +1,6 @@
 OWTriggerVolume is a general volume that is used in various places from [forces and fluids](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Effect-volumes) to [loading and unloading](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Sectors).
 
-###### TODO volume in the inspector
+![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/b597221c-6917-4afd-b1ca-f2bc6ba2e403)
 
 Creating them is easy:
 1. First, add any kind of shape or collider
@@ -13,6 +13,6 @@ Creating them is easy:
 You can also put EntrywayTriggers on child GameObjects of the OWTriggerVolume GameObject.  
 These trigger act as "doorways" that you can use to enter/exit the volume, depending on which way something goes through it
 
-###### TODO show image including red line
+![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/2e0dd133-709f-4feb-b63f-0274b21bd949)
 
 The exit direction is indicated by the red line.
