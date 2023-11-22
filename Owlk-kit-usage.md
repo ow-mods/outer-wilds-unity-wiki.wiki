@@ -74,7 +74,7 @@ The first 2 things are for if the totem starts lit or not and if it can only be 
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/8af4e871-db1f-4ccf-aaa1-fb152fa27b11
 
-The next 4 are for what the totem can and cannot activate. The first one is for what objects turns it on or off. The 2ed is for other Projector Totems will turn off. An example of this is for the 3rd Dream Zone the Endless Canyon where the bridge that leads to the Archive will be turned off if it is on when the Lights Out sequence starts. The audio volume controls the audio volume for when the Lights Out sequence is triggers (makes them scream) this is not needed. The last one is what candles and lights are disabled when it is triggered.
+The next 4 are for what the totem can and cannot activate. The first one is for what objects turns it on or off. The 2ed is for other Projector Totems will turn off. An example of this is for the 3rd Dream Zone the Endless Canyon where the bridge that leads to the Archive will be turned off if it is on when the Lights Out sequence starts. The audio volume controls which new volume to use in the Lights Out sequence to change the music. This is not needed. The last one is what candles and lights are disabled when it is triggered.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/95d16b2b-1be9-4bc9-bbf2-1caa6688eae6
 
