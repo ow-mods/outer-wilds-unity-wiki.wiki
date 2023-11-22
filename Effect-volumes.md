@@ -6,7 +6,9 @@ Most of the sections [here](https://nh.outerwildsmods.com/Schemas/body_schema.ht
 
 EffectVolumes use OWTriggerVolumes so much of the process is the same as [creating OWTriggerVolumes](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Trigger-volumes).
 
-You just add the effect volume subclass after the trigger volume.
+## Creation
+
+Add the effect volume subclass after the OWTriggerVolume.
 
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/cf5aa915-63d9-4117-b508-efd88e1235e6)
 
@@ -41,7 +43,7 @@ See [NH docs](https://nh.outerwildsmods.com/Schemas/body_schema.html#Volumes_flu
 ## Audio
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/d6e46355-bacf-4de2-b711-a576026d0519)
 
-The above image has a trigger volume override, but normally you just put the trigger volume on the same gameobject as the audio volume.
+The above image has a trigger volume override, but normally you just put the OWTriggerVolume on the same gameobject as the audio volume.
 
 See [NH docs](https://nh.outerwildsmods.com/Schemas/body_schema.html#Volumes_audioVolumes) for more info.
 
