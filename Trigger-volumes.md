@@ -2,7 +2,7 @@ OWTriggerVolume is a general volume that is used in various places from [forces 
 
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/b597221c-6917-4afd-b1ca-f2bc6ba2e403)
 
-Creating them is easy:
+# Creation
 1. First, add any kind of shape or collider
 1. Add the OWTriggerVolume
    - If using collider, it should be set as a trigger and the GameObject layer should be set to "BasicEffectVolume".  
