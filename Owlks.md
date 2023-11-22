@@ -82,6 +82,7 @@ https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/b41b8509-6ecb
 
 ## Wait
 Makes the Owlk not move. Can still face and grab player if they are in range that being 3 meters.  
+If none of the actions can apply (i.e. all of them are utility -100), this is a good action to allow because it mean they will do nothing and wait instead of picking to top action in the actions list.
 
 Utility:  
 Almost always 0. 666 if grabbed, not sure why.
@@ -135,6 +136,9 @@ Utility:
 90 if someone is in here (or 60 if reduceGuardUtility is true) and is -100 otherwise or without search nodes.
 
 ## Identify Intruders
+The first 2 times the owlk is illuminated by player, it will stop and stare at you with spotlight for a bit. If it sees you, GhostBrain will escalate threatAwareness to IntruderConfirmed. Otherwise, utility will be -100 so it will change to some other action.  
+After the first 2 times, it will go to the place it last saw you, and stay there until it sees you again. Escalation can occur as said above.
+
 TODO nebula fill this out
 
 Utility:  
