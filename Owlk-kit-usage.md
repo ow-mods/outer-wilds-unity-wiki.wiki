@@ -70,7 +70,7 @@ All 3 are the same. You place them and you are done.
 ![Unity_5uWxuqBAiM](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/63e0df38-75a4-4e82-8a75-8cbc8f9a73bb)
 
 ### Projector settings
-The first 2 things are for if the totem starts lit or not and if it can only be extinguished. An example of both of these are the "Lights Out" Totems where they are lit at the start and can't be lit up again once blown out.
+The first 2 things are for if the totem starts lit or not and if it can only be extinguished. An example of both of these are the "Lights Out" Totems that start the Archive sequences where they are lit at the start and can't be lit up again once blown out.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/8af4e871-db1f-4ccf-aaa1-fb152fa27b11
 
