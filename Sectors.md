@@ -3,6 +3,8 @@ Sectors are a special volume that is used in the enabling, disabling, unloading,
 - lights and audio sources (also via groups)
 - numerous logic scripts, such as rafts and orbs (by setting the sector property)
 
+## Creation
+
 To make one, create a trigger volume and then add the Sector component.
 
 ## Subsectors
