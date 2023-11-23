@@ -80,7 +80,7 @@ https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/b41b8509-6ecb
 
 # Actions 
 
-###### TODO have nebula double check this, especially intruder confirmed
+###### TODO have nebula double check this, especially identify intruder
 
 ## Wait
 Makes the Owlk not move. Can still face and grab player if they are in range that being 3 meters.  
