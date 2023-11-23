@@ -80,6 +80,8 @@ https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/b41b8509-6ecb
 
 # Actions 
 
+###### TODO have nebula double check this, especially intruder confirmed
+
 ## Wait
 Makes the Owlk not move. Can still face and grab player if they are in range that being 3 meters.  
 If none of the actions can apply (i.e. all of them are utility -100), this is a good action to allow because it mean they will do nothing and wait instead of picking to top action in the actions list.
@@ -130,7 +132,7 @@ Utility:
 50 if someone is in here and is -100 otherwise or without search nodes.
 
 ## Guard
-The Owlk will go to a random search node on the layer the Owlk is set to and do a full 360 spin. After 4 seconds it will pick another node on the same layer and path find to it. If it at any point sees the player, it will stop and face them until it can no longer see them and the resume moving. If the Owlk ONLY has 1 search node it will not spin and not look at the player if it sees them simply facing the direction of the node.  
+The Owlk will go to a random search node on the layer the Owlk is set to and do a full 360 spin. After 4 seconds it will pick another node on the same layer and path find to it. If it at any point sees the player, it will stop and face them until it can no longer see them and the resume moving. If the Owlk ONLY has 1 search node it will not spin and not look at the player if it sees them simply facing the direction of the node.
 
 Utility:  
 90 if someone is in here (or 60 if reduceGuardUtility is true) and is -100 otherwise or without search nodes.
@@ -138,8 +140,6 @@ Utility:
 ## Identify Intruders
 The first 2 times the owlk is illuminated by player, it will stop and stare at you with spotlight for a bit. If it sees you, GhostBrain will escalate threatAwareness to IntruderConfirmed. Otherwise, utility will be -100 so it will change to some other action.  
 After the first 2 times, it will go to the place it last saw you, and stay there until it sees you again. Escalation can occur as said above.
-
-###### TODO nebula fill this out
 
 Utility:  
 If the threatAwareness is IntruderConformed then it is -100.  
