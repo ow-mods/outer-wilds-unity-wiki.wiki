@@ -62,7 +62,7 @@ You can see what groups the selected GameObject is a part of at the top right of
 
 * MultiSectorCullGroup is the same as SectorCullGroup but also considers a second Sector and works if you're in either of them.
 
-* SectorProxy overrides some SectorCullGroup behavior.
+* SectorProxy overrides some SectorCullGroup behavior as follows:
 
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/419da13d-25d3-4fd6-b626-accce291a341)
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/1245c9c1-f674-4224-b0a6-e1d4c4f7a903)
