@@ -152,22 +152,22 @@ Utility:
 94 if illuminated by player for long enough and player is in guard volume (and owlk has a choke point), else -100
 
 ## Chase
-Owlk quickly moves directly to the player position. video note (is the lunging looking one)
+Owlk quickly moves directly to the player position. Looks like a lunge towards the player.
 
 Utility:  
-95 if you are in range and it is in IntruderConfirmed and -100 otherwise.
+-100 if threatAwareness is not IntruderConfirmed. 95 if you are in range and visible/touching owlk, or if chasing and seen player within last 5 seconds.
 
 ## Hunt
 Owlk flashes the nodes it thinks you could be at starting at higher probability nodes and going to lower probability nodes. This is the ONLY action to utilize node visualization.
 
 Utility:  
--100 if it is not in IntruderConfirmed. 80 if it has seen the player in the last minute or if it is already hunting. -100 if it fails hunting.
+-100 if threatAwareness is not IntruderConfirmed. 80 if it has seen the player in the last minute or if it is already hunting. -100 if it fails hunting.
 
 ## Stalk
 Moves to the player. Has a meter that fills up if lit by the player. When it fills it, it goes to fast stalking which is slightly faster. Sometimes focuses the lantern based on player action.
 
 Utility:  
--100 if it is not in IntruderConfirmed. 85 if it knows player location or if it has seen player within last 4 seconds.
+-100 if threatAwareness is not IntruderConfirmed. 85 if it knows player location, or if stalking and has seen player within last 4 seconds.
 
 ## Grab
 Player is grabbed and about to die.
