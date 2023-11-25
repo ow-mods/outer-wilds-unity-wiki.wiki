@@ -146,13 +146,13 @@ If the threatAwareness is IntruderConformed then it is -100.
 If it is on anything but EverythingIsNormal up or it sees the player or player's light utility is 80. If this is not true then it is -100.
 
 ## Call For Help
-Tells the other Owlks that can hear it where the player is. The calling Owlk moves to the player position and to the Choke Point. The ones that hear it get the last known player position and go into InteruderConfirmed.
+This is unused in the base game. Tells the other Owlks that can hear it where the player is. The calling Owlk moves to the player position and to the Choke Point. The ones that hear it get the last known player position and go into InteruderConfirmed.
 
 Utility:  
 94 if illuminated by player for long enough and player is in guard volume (and owlk has a choke point), else -100
 
 ## Chase
-This is unused in the base game. Owlk quickly moves directly to the player position. video note (is the lunging looking one)
+Owlk quickly moves directly to the player position. video note (is the lunging looking one)
 
 Utility:  
 95 if you are in range and it is in IntruderConfirmed and -100 otherwise.
