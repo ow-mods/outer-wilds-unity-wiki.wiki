@@ -42,6 +42,9 @@ This is used during the [Party Path](#party-path) Action for the starting node.
 ### Path End
 This is used during the [Party Path](#party-path) Action for ending.
 
+### Is Patrol Node
+Used during [Sleepwalk](#sleepwalk) Action.
+
 ### Is Search Node
 Used during the [Search For Intruder](#search-for-intruder) and [Guard](#guard) Actions. Uses the Node Layer flag for the layer it is on.
 
