@@ -22,7 +22,7 @@ The Threat Awareness types are:
 Node maps are a set of points and connections between those points an Owlk will use to navigate the world. The maps are the only thing that governs movement walls mean nothing to them.
 
 ## Node Layers
-Owlks use different colored layers to dictate what search nodes they use during the [Search For Intruder](#search-for-intruder) and [Guard](#guard) Actions. An Owlk will ONLY look for search nodes of the same color as them These colors are:
+Owlks use different colored layers to dictate what search nodes they use during the [Search For Intruder](#search-for-intruder), [Guard](#guard), and [Sentry](#sentry) Actions. An Owlk will ONLY look for search nodes of the same color as them These colors are:
 * Red
 * Yellow
 * Blue
@@ -46,7 +46,7 @@ This is used during the [Party Path](#party-path) Action for ending.
 Used during [Sleepwalk](#sleepwalk) Action.
 
 ### Is Search Node
-Used during the [Search For Intruder](#search-for-intruder) and [Guard](#guard) Actions. Uses the Node Layer flag for the layer it is on.
+Used during the [Search For Intruder](#search-for-intruder), [Guard](#guard), and [Sentry](#sentry) Actions. Uses the Node Layer flag for the layer it is on.
 
 ## Creation
 Thanks to Streetlights we now have a tool to easily generate node maps. This tool is automatically on the Ghost Node Map Script.
