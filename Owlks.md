@@ -22,7 +22,7 @@ The Threat Awareness types are:
 Node maps are a set of points and connections between those points an Owlk will use to navigate the world. The maps are the only thing that governs movement walls mean nothing to them.
 
 ## Node Layers
-Owlks use different colored layers to dictate what search nodes they use during the [Search For Intruders](#search-for-intruders) and [Guard](#guard) Actions. An Owlk will ONLY look for search nodes of the same color as them These colors are:
+Owlks use different colored layers to dictate what search nodes they use during the [Search For Intruder](#search-for-intruder) and [Guard](#guard) Actions. An Owlk will ONLY look for search nodes of the same color as them These colors are:
 * Red
 * Yellow
 * Blue
@@ -43,7 +43,7 @@ This is used during the [Party Path](#party-path) Action for the starting node.
 This is used during the [Party Path](#party-path) Action for ending.
 
 ### Is Search Node
-Used during the [Search For Intruders](#search-for-intruders) and [Guard](#guard) Actions. Uses the Node Layer flag for the layer it is on.
+Used during the [Search For Intruder](#search-for-intruder) and [Guard](#guard) Actions. Uses the Node Layer flag for the layer it is on.
 
 ## Creation
 Thanks to Streetlights we now have a tool to easily generate node maps. This tool is automatically on the Ghost Node Map Script.
@@ -125,7 +125,7 @@ Chooses the first search node in the proper layer as the "sentry node". Pathfind
 Utility:  
 50 if threatAwareness is SomeoneIsInHere or IntruderConformed and -100 otherwise.
 
-## Search For Intruders
+## Search For Intruder
 The Owlk will go to a random search node on the layer the Owlk is set to and do a full 360 spin. After 4 seconds it will pick another node on the same layer and path find to it.  
 
 Utility:   
@@ -137,7 +137,7 @@ The Owlk will go to a random search node on the layer the Owlk is set to and do 
 Utility:  
 90 if someone is in here (or 60 if reduceGuardUtility is true) and is -100 otherwise or without search nodes.
 
-## Identify Intruders
+## Identify Intruder
 The first 2 times the owlk is illuminated by player, it will stop and stare at you with spotlight for a bit. If it sees you, GhostBrain will escalate threatAwareness to IntruderConfirmed. Otherwise, utility will be -100 so it will change to some other action.  
 After the first 2 times, it will go to the place it last saw you, and stay there until it sees you again. Escalation can occur as said above.
 
