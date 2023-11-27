@@ -119,7 +119,7 @@ Utility:
 ## Elevator Walk
 Owlk will move to the elevator node. Requires the GhostZone2Director. Does nothing without it. Look it full game rip for GhostZone2Director.  
 
-Utility:
+Utility:  
 When it is called to use the elevator, it is 100 if player location is not known, 70 if it is, and other wise -100.
 
 ## Sentry
