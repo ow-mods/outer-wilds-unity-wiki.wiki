@@ -1,1 +1,0 @@
-###### TODO wyrm pls copy this from [this pinned message](https://discord.com/channels/929708786027999262/929787137895854100/1126643608930484355)
