@@ -6,6 +6,7 @@ Creating a custom interactable object in Unity is pretty easy. First of all, cre
 - Your custom interaction script.
 
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/78181444/7099435b-8f93-4631-a4ae-0210a54cf599)
+
 (This image is from the mod Hearth's Neighbor, the Lake Planet Lever script is my custom interaction.)
 
 In your custom interaction script, you'll need to create a function that occurs when an interaction happens and subscribe to an event in the Interact Receiver. Vanilla scripts call this `OnPressInteract`. 
