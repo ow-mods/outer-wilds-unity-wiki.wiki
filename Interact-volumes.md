@@ -1,11 +1,10 @@
 Creating a custom interactable object in Unity is pretty easy. First of all, create a new empty GameObject that's a child of the object you want to be interactable. Give the new object the following components:
 
 - Any base Unity 3D Collider (Box Collider, Sphere Collider, Mesh Collider, etc.)
-- An OWCollider (optional)
 - An Interact Receiver
 - Your custom interaction script.
 
-![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/78181444/7099435b-8f93-4631-a4ae-0210a54cf599)
+![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/586c1f49-a831-466a-bfa0-9c00fdd2842b)
 
 (This image is from the mod Hearth's Neighbor, the Lake Planet Lever script is my custom interaction.)
 
