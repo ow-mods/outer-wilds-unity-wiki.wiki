@@ -67,8 +67,8 @@ You can see what groups the selected GameObject is a part of at the top right of
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/419da13d-25d3-4fd6-b626-accce291a341)
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/1245c9c1-f674-4224-b0a6-e1d4c4f7a903)
 
-The cull group sets the proxy as "controlling proxy" and **doesn't set the Sector property**. The proxy has lower quality Renderers and Lights in child GameObjects.  
-When the player or probe is in the proxy's Sector, the cull group's Renderers are enabled. Otherwise, the proxy's Renderers/Lights are enabled.  
+The cull groups set the proxy as "controlling proxy" and **doesn't set the Sector property**. The proxy has lower quality Renderers and Lights in child GameObjects.  
+When the player or probe is in the proxy's Sector, the cull groups' Renderers are enabled. Otherwise, the proxy's Renderers/Lights are enabled.  
 If exclusive sector is set, the proxy's Renderers/Lights will be disabled when the player or probe enters that Sector.
 
 ---
