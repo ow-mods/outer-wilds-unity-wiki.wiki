@@ -96,7 +96,7 @@ Almost always 0. 666 if grabbed, not sure why.
 Owlk stands still until woken up or illuminated by player, in which it then plays the default animation. Cannot be interrupted by other actions, so you must do the aforementioned thing for it to be able to change actions.
 
 Utility:  
--100 when woken up and -100 when not woken up.
+-100 when woken up and 100 when not woken up.
 
 ## Sleepwalk
 Owlk moves to random Patrol Nodes and then picks another. If it cannot get to a Patrol Node in its node map the Owlk will freeze up and do nothing. If it has no Patrol Nodes it will choose any node at random.  
