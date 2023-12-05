@@ -1,7 +1,7 @@
 Creating a custom interactable object in Unity is pretty easy. First of all, create a new empty GameObject that's a child of the object you want to be interactable. Give the new object the following components:
 
 - Any base Unity 3D Collider (Box Collider, Sphere Collider, Mesh Collider, etc.)
-- An OWCollider (technically optional)
+- An OWCollider (optional)
 - An Interact Receiver
 - Your custom interaction script.
 
