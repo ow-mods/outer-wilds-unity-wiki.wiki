@@ -1,3 +1,7 @@
+Check the [Unity Docs](https://docs.unity3d.com/Manual/AssetPackages.html) for more info.
+
+---
+
 This is how you bring content from unity project to unity project (e.g. from your game rip to your mod project)
 
 ###### TODO rewrite this better and add images
