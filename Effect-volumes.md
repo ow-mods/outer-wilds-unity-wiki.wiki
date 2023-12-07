@@ -1,4 +1,4 @@
-Most of the sections [here](https://nh.outerwildsmods.com/Schemas/body_schema.html#Volumes) in the NH docs are one-to-one with the corresponding unity components, so you should use those as reference.<br>In fact, you should probably just use NH to make the volumes, unless it's more convenient to do it in unity or you need that extra bit of customization.
+Most of the sections [here](https://nh.outerwildsmods.com/schemas/body-schema/defs/volumesmodule/) in the NH docs are one-to-one with the corresponding unity components, so you should use those as reference.<br>In fact, you should probably just use NH to make the volumes, unless it's more convenient to do it in unity or you need that extra bit of customization.
 
 ---
 
@@ -12,7 +12,7 @@ Add the EffectVolume subclass after the OWTriggerVolume.
 
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/cf5aa915-63d9-4117-b508-efd88e1235e6)
 
-For documentation on layer and priority, see the nh docs for [layer](https://nh.outerwildsmods.com/Schemas/body_schema.html#Volumes_audioVolumes_items_layer) and [priority](https://nh.outerwildsmods.com/Schemas/body_schema.html#Volumes_audioVolumes_items_priority)
+For documentation on layer and priority, see the nh docs for [layer](https://nh.outerwildsmods.com/schemas/body-schema/defs/audiovolumeinfo/#layer) and [priority](https://nh.outerwildsmods.com/schemas/body-schema/defs/audiovolumeinfo/#priority)
 
 
 ## Forces
@@ -37,7 +37,7 @@ The screenshot is similar to the force volume screenshot where there is an obvio
 
 Different fluid types have various effects. For example, the AIR type makes audio not muffled and plays a wind sound when you're going fast enough.
 
-See [NH docs](https://nh.outerwildsmods.com/Schemas/body_schema.html#Volumes_fluidVolumes) for more info.
+See [NH docs](https://nh.outerwildsmods.com/schemas/body-schema/defs/fluidvolumeinfo/) for more info.
 
 
 ## Audio
@@ -45,7 +45,7 @@ See [NH docs](https://nh.outerwildsmods.com/Schemas/body_schema.html#Volumes_flu
 
 The above image has a trigger volume override, but normally you just put the OWTriggerVolume on the same gameobject as the audio volume.
 
-See [NH docs](https://nh.outerwildsmods.com/Schemas/body_schema.html#Volumes_audioVolumes) for more info.
+See [NH docs](https://nh.outerwildsmods.com/schemas/body-schema/defs/audiovolumeinfo/) for more info.
 
 
 
