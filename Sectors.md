@@ -48,7 +48,7 @@ Add a group anywhere and set its Sector.
 
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/d5bd0157-b4b3-4b1a-8580-d84427a2b83d)
 
-You can see what groups the selected GameObject is a part of at the top right of the Scene window
+You can see what groups the selected GameObject is a part of at the top left of the Scene window
 
 ## Other groups
 
