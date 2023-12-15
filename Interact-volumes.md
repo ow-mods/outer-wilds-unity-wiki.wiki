@@ -1,14 +1,14 @@
-Creating a custom interactable object in Unity is pretty easy. First of all, create a new empty GameObject that's a child of the object you want to be interactable. Give the new object the following components:
+Creating a custom interactable object in Unity is pretty easy. First of all, create a new empty GameObject as a child of the object you want to be interactable. Give the new object the following components:
 
-- Any base Unity 3D Collider (Box Collider, Sphere Collider, Mesh Collider, etc.)
-- An Interact Receiver
+- Any base Unity 3D Collider (BoxCollider, SphereCollider, MeshCollider, etc.)
+- An InteractReceiver
 - Your custom interaction script.
 
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/586c1f49-a831-466a-bfa0-9c00fdd2842b)
 
 (This image is from the mod Hearth's Neighbor, the Lake Planet Lever script is my custom interaction.)
 
-In your custom interaction script, you'll need to create a function that occurs when an interaction happens and subscribe to an event in the Interact Receiver. Vanilla scripts call this `OnPressInteract`. 
+In your custom interaction script, you'll need to create a function that occurs when an interaction happens and subscribe to an event in the InteractReceiver. Vanilla scripts call this `OnPressInteract`. 
 
 ```cs
 using UnityEngine;
@@ -35,11 +35,11 @@ public class InteractScript : Monobehaviour // Please do not actually name your 
 }
 ```
 
-You'll also need to set your Interaction Text. To do that, set the Text ID of your Interact Receiver either in Unity or via code:
+You'll also need to set your Interaction Text. To do that, set the Text ID of your InteractReceiver either in Unity or via code:
 ```cs
 _interactVolume._textID = UITextType.HoldPrompt;
 ```
-To do it in Unity, change the Text ID in the Interact Receiver component.
+To do it in Unity, change the Text ID in the InteractReceiver component.
 
 If none of the vanilla text prompts fit your needs, you can try using `SingleInteractionVolume.ChangePrompt(string)`
 ```cs
