@@ -4,38 +4,38 @@ Most of the sections [here](https://nh.outerwildsmods.com/schemas/body-schema/de
 
 # General
 
-EffectVolumes use OWTriggerVolumes so much of the process is the same as [creating OWTriggerVolumes](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Trigger-volumes).
+EffectVolumes use OWTriggerVolumes, so much of the process is the same as [creating OWTriggerVolumes](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Trigger-volumes).
 
 ## Creation
 
-Add the EffectVolume subclass after the OWTriggerVolume.
+Add the EffectVolume subclass after adding the OWTriggerVolume.
 
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/cf5aa915-63d9-4117-b508-efd88e1235e6)
 
-For documentation on layer and priority, see the nh docs for [layer](https://nh.outerwildsmods.com/schemas/body-schema/defs/audiovolumeinfo/#layer) and [priority](https://nh.outerwildsmods.com/schemas/body-schema/defs/audiovolumeinfo/#priority)
+For documentation on layer and priority, see the NH docs for [layer](https://nh.outerwildsmods.com/schemas/body-schema/defs/audiovolumeinfo/#layer) and [priority](https://nh.outerwildsmods.com/schemas/body-schema/defs/audiovolumeinfo/#priority)
 
 
 ## Forces
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/07b0c7c6-f0dd-4322-99e0-be9e3ceca837)
 
-Force volumes accelerate things with a ForceDetector (like the player) in a certain direction.
+ForceVolumes accelerate objects with a ForceDetector component (like the player) in a certain direction.
 
-They usually have obvious parameters for changing how the force acts. For example, in the screenshot, directional force volume has property for a direction and a magnitude that the force will push things.
+They usually have obvious parameters for changing how the force acts. For example, in the screenshot, the DirectionalForceVolume has properties for the direction that the force will push things in, and the magnitude that decides how strong the force will be.
 
-Alignment means that the pushed thing will align with force direction. It has its own priority.
+Alignment means that the pushed object will rotate to align with the direction of the force. It has its own priority.
 
-Inheritable means that means that the volume will include the forces applied on the parent body. For example, zero g volumes will have this enabled so that you will still be affected by the planet orbiting instead of being having truly zero force.
+Inheritable makes it so that the volume passes on forces applied to its parent body. For example, the Zero-G Cave volume has this enabled, so the player is still affected by the planet's orbit instead of truly being acted on by zero force.
 
 
 
 ## Fluids
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/60383519-1ca8-49a8-a3c9-0b2aab29d958)
 
-Like forces, fluids accelerate a FluidDetector (like the player) in a certain direction. However, they also exhibit drag in a viscosity-like effect (called "density") and can apply an angular acceleration (spinning).
+Like forces, FluidVolumes accelerate an object with a FluidDetector component (like the player) in a certain direction. However, they also exhibit drag (the strength of which is controlled by the "density" property) and can apply an angular acceleration (making the object spin).
 
-The screenshot is similar to the force volume screenshot where there is an obvious direction vector and magnitude.
+Similar to ForceVolumes, there are properties for direction and magnitude.
 
-Different fluid types have various effects. For example, the AIR type makes audio not muffled and plays a wind sound when you're going fast enough.
+Different fluid types have various effects. For example, the AIR type doesn't muffle audio and plays a wind sound if the player is moving through the volume fast enough.
 
 See [NH docs](https://nh.outerwildsmods.com/schemas/body-schema/defs/fluidvolumeinfo/) for more info.
 
@@ -43,7 +43,7 @@ See [NH docs](https://nh.outerwildsmods.com/schemas/body-schema/defs/fluidvolume
 ## Audio
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/d6e46355-bacf-4de2-b711-a576026d0519)
 
-The above image has a trigger volume override, but normally you just put the OWTriggerVolume on the same gameobject as the audio volume.
+The above image uses trigger volume override to set its associated trigger volume, but normally it's enough to put the OWTriggerVolume component on the same GameObject as the AudioVolume.
 
 See [NH docs](https://nh.outerwildsmods.com/schemas/body-schema/defs/audiovolumeinfo/) for more info.
 
