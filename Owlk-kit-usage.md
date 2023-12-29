@@ -2,7 +2,7 @@
 The Owlk kit is a tool to help you create and develop GhostBird (referred to by the community as Owlk) buildings and houses. The kit includes all types of walls, floors, props, and objects one can interact with, such as Artifacts, Grapple Totems, Alarm Totems, and Projector Totems. It also includes plants and foliage and smaller, more niche things like the burning slide reel holders, and the Owlks themselves.
 
 # Interactable Objects
-This kit contains many objects one can interact with, most of which require very specific things to be set before they can work. Most of these objects have a LightSensor component on them, with separate options to detect the Flashlight, Probe, Dream Lantern and Simple Lantern. Flashlight refers specifically to the flashlight the player uses, while Probe refers to any light produced by the scout. Dream Lantern counts both the player's Artifact as well as the Owlks' when they focus. The Simple Lantern refers to the lanterns used for the slide projectors.
+This kit contains many objects that can be interacted with, most of which require very specific things to be set before they can work. Most of these objects have a LightSensor component on them, with separate options to detect the Flashlight, Probe, Dream Lantern and Simple Lantern. Flashlight refers specifically to the flashlight the player uses, while Probe refers to any light produced by the scout. Dream Lantern counts both the player's Artifact as well as the Owlks' when they focus. The Simple Lantern refers to the lanterns used for the slide projectors.
 
 **IMPORTANT NOTE:** The videos and images on this page all show the prefabs being edited. If you are using this kit, you should not directly edit the prefabs. Use them to place the object in some other area instead, like a scene or as part of a different prefab, and edit it there.
 
@@ -50,14 +50,14 @@ Inside the EclipseDoorController script there are 3 things you may want to chang
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/ea08bbcd-2b3c-452c-85f3-531e7b77db33
 
 ### Locking
-To lock a door you need to disable the Light_Sensor and Rotating_Ring GameObjects, and enable the Lock GameObject. Keep in mind that these only lock one face, the door will still be able to be opened from the other side unless you repeat the process for the GOs on the other side.
+To lock a door you need to disable the Light_Sensor and Rotating_Ring GameObjects, and enable the Lock GameObject. Keep in mind that these only lock one face, the door will still be able to be opened from the other side unless you repeat the process for the Game Objects on the other side.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/7bd45891-f270-4470-a79e-a4f5ad090168
 
 ## Candles
 ![Unity_O9Ym0TmZHl](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/26d8767d-3cf6-432f-b6ac-79b3e3203cbb)
 
-Candles have two thing you might want to change, the LightSensor component, and whether the candle starts lit or not. You can find the LightSensor on the GameObject named Prefab_IP_DreamCandle_Ground. It can detect the Dream Lantern by default, but can be changed to detect other light sources, as stated above. The start lit property is on the DreamCandle component, on the same GameObject. You need to set both it and the start illuminated property on the LightSensor.
+Candles have two things you might want to change: the LightSensor component, and whether the candle starts lit or not. You can find the LightSensor on the GameObject named Prefab_IP_DreamCandle_Ground. It can detect the Dream Lantern by default, but can be changed to detect other light sources, as stated above. The start lit property is on the DreamCandle component, on the same GameObject. You need to set both it and the start illuminated property on the LightSensor.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/8842651f-392b-4fc2-bf9e-692b59f09ebc
 
@@ -69,39 +69,40 @@ All three are the same. You place them and you're done.
 ![Unity_5uWxuqBAiM](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/63e0df38-75a4-4e82-8a75-8cbc8f9a73bb)
 
 ### Projector settings
-The first 2 things are for if the totem starts lit or not and if it can only be extinguished. An example of both of these are the "Lights Out" Totems that start the Archive sequences where they are lit at the start and can't be lit up again once blown out.
+The first two properties on the DreamObjectProjector component control whether the totem starts lit or not, and if it can only be extinguished. An example of both of these are the "lights out" totems that start the archive sequences. They are lit at the start and can't be relit once blown out.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/8af4e871-db1f-4ccf-aaa1-fb152fa27b11
 
-The next 4 are for what the totem can and cannot activate. The first one is for what objects turns it on or off. The 2ed is for other Projector Totems will turn off. An example of this is for the 3rd Dream Zone the Endless Canyon where the bridge that leads to the Archive will be turned off if it is on when the Lights Out sequence starts. The audio volume controls which audio volumes to enable for the Lights Out sequence. This is not needed. The last one is what candles and lights are disabled when it is triggered.
+The next four arrays are for what the totem can activate and deactivate. The first one of them is for objects it turns on and off, such as bridges. The second is for any other Projector Totems that will turn off with it. An example of this is in the Endless Canyon, where the bridge inside the building will be turned off along with the lights if it is on when the lights out sequence is started. The AudioVolume array controls which AudioVolumes to enable for the lights out sequence. This part is optional. The last array controls specifically what candles and lights are toggled when the totem is used.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/95d16b2b-1be9-4bc9-bbf2-1caa6688eae6
 
 ### Projected Objects.
-Objects that you want to turn off need the Dream Object Projection script on them. If you want them to fade out, you use the Dithering Animator script. This script is not used on the simulation view objects. For any lights you need the OW Flame Controller script. All of these scripts should be on an empty game object with the objects that get turned off with the children being parented to it.
+Objects that you want to be able to turn on and off need the DreamObjectProjection component on them. Additionally, if you want them to smoothly fade out, you can put a DitheringAnimator component on them. This script is not used on simulation view objects. For candles and lights you need to add an OWFlameController component. All of these components should be on an empty GameObject, with the objects that get toggled on and off being children to it.
 
 ## Elevators
 ![Unity_ZPU53LRfVN](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/46d30ee1-f125-428a-a85a-3f2f9f3ddc3c)
-All you need to change for the elevator is the starting destination and the position of LowerDestination or UpperDestination in ElevatorDestinations. The upper changes how heigh it is and the lower changes how low it is. A floor prefab as been added to know where the bottom most destination is. While currently untested in theory you could have more than 2 destinations.
+For the elevator, you can change the position of the LowerDestination and UpperDestination GameObjects, under ElevatorDestinations in the hierarchy. A floor has been added to make it easier to visualise where the bottom destination is. While currently untested, in theory you could have more than 2 destinations by expanding the destinations array. Just keep in mind they have to be in order from bottom to top.  
+You can also change the start destination of the elevator by setting that property to the associated index of the array.
 
 ## Fuel Torch
 ![Unity_dYKs57BaTf](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/3691c72c-dc81-42af-93b5-c57e353cb4a0)
-Very place and done nothing needs to be changed but rotating the cords is an option and commonly used on the base game.
+Another one that can just be placed and be done, but rotating some parts is an option and commonly done in the base game.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/e97d2eb0-e03e-482a-b461-ac8523880dbc
 
 ## Grapple Totem
 ![Unity_RjPLbHBVTi](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/7ed86c6a-56e7-4252-9972-5018fa6b3cbe)
-Place down and done no editing needed.
+Place and done.
 
 ## Paintings
 ![Unity_e50GAr3MPz](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/06762685-c772-42f0-898e-1941555fd42c)
 
-For these simply change the index number
+You can change the image by changing the index property on the QuadUVMapper component.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/26f0a341-c76f-48b4-8e07-868f2d4a2de8
 
-Here is a chart of each image and there corresponding index number
+Here is a chart of each image and its corresponding index.
 
 ### Small
 ![Decal_DW_GhostPortraits_d](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/792cbed6-ee48-4229-a288-0bf1d55be3eb)
@@ -110,49 +111,49 @@ Here is a chart of each image and there corresponding index number
 ![Decal_DW_TallPictures_d](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/675296a6-9ad4-4688-8c30-4d398b6b1b42)
 ## Raft Docks
 ![Unity_euvnZM72wp](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/122db6ac-d6a9-4827-884d-0201848380bd)
-Place down and done. You can set which raft you want in its fields. Note: this is from my own mod. In the mod object are clean like the Raft and Raft Dock. This does not change the process.
+Place and done, though you can set which raft, if any, you want in it to start with.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/9da27ff7-3161-4cc6-b627-27f1312f42ed
 
 ## Secret Alcove
 ![Unity_dhoLXEDcR1](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/32a60fec-1400-4436-b0c4-38de5032d811)
 
-Just place it down and using NH set a slide reel to be a child of the Slide Reel Socket
+Place it and use NH to set a slide reel as child of the SlideReelSocket GameObject.
 
 ## Simple Lantern
 ![Unity_kDaOOwHDTt](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/3a377a91-90e5-4564-b8d6-3b38b55e1230)
 
-## Slide Reel Shelfs
+## Slide Reel Shelves
 ![Unity_5ajxuKweUA](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/89e7fda4-d0fd-49b4-bd8b-2bd20dc2addc)
-Place one down and use NH to parent the Slide Reel to a Slide Reel Socket
+Again, use NH to parent a reel to one of the socket GameObjects.
 
 ## Vision Torch Holder
 ![Unity_aghw9h7m0O](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/73b4aed5-6ba9-41ac-9f34-9a7ec7fc98f3)
-The default vision torch is for decoration. To make a working one, use NH and parent the game object to the staff_attach_point
+The default vision torch is for decoration. To make a working one, use NH to parent a staff to the staff_attach_point.
 
 ## Rafts
 ![Unity_N5ySPk0Fjy](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/0f572705-f8bc-4534-b00f-1e4cad60892a)
 
-Rafts are very strange and refuse to work without a sector and an alignment fluid. Do know you can use NH to make rafts and should if you make your water using NH. If you are making Dream World type water in Unity than this is for you.
+Rafts are strange and refuse to work without a sector and an alignment fluid. You can use NH to make rafts, and should, especially if you make your water using NH as well. If, however, you are making water in Unity, this is for you.
 ### Sector
-Simply set the sector in its box to allow the raft to work
+Set the sector on the RaftController component to allow the raft to work.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/1d6a6f6f-bac1-4044-a232-e96a12ffd5aa
 
-What happens WITHOUT the sector.
+Here's what happens without a sector set:
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/d4afd3a9-3adf-4845-9b08-ac1f19f537bb
 
 ### Alignment Volume
-Simply set the Alignment Fluid field
+Set the alignment fluid on the RaftFluidDetector component.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/fab0b2a8-2d27-4f5c-8f36-0b6209eabd91
 
-What happens WITHOUT Alignment Fluid
+Here's what happens without an alignment fluid set:
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/4a3bb3f2-8913-481c-b359-09c9c016de2f
 
 ## Slide Projector
 ![Unity_y7wVILMzkZ](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/a3a0be85-df2d-4f1f-aaaa-969e1e970ca9)
 
-You place it and you are done. You can add lights, but it is not needed.
+You place it and you're done. You can add lights, but they are not needed.
