@@ -157,3 +157,5 @@ https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/4a3bb3f2-8913
 ![Unity_y7wVILMzkZ](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/a3a0be85-df2d-4f1f-aaaa-969e1e970ca9)
 
 You place it and you're done. You can add lights, but they are not needed.
+
+# Tips for making houses
