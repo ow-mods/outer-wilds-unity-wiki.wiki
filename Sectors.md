@@ -74,7 +74,7 @@ The cull groups set the proxy as "controlling proxy" and **doesn't set the Secto
 When the player or probe is in the proxy's Sector, the cull groups' Renderers are enabled. Otherwise, the proxy's Renderers/Lights are enabled.\
 If Exclusive Sector is set, the proxy's Renderers/Lights will only be enabled when the player or probe is in that Sector.
 
-SectorProxy basically acts the same as SectorRendererLODGroup and SectorLightsLODGroup combined. It is the preferred option and used much more often in base game.
+SectorProxy basically acts the same as SectorRendererLODGroup and SectorLightsLODGroup combined. It is used much more often in base game and therefore is the preferred option.
 
 ---
 
