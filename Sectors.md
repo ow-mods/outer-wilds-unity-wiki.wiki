@@ -72,7 +72,7 @@ Lower quality renderers should be child GameObjects of this.
 
 The cull groups set the proxy as "controlling proxy" and **doesn't set the Sector property**. The proxy has lower quality Renderers and Lights in child GameObjects.  
 When the player or probe is in the proxy's Sector, the cull groups' Renderers are enabled. Otherwise, the proxy's Renderers/Lights are enabled.\
-If exclusive sector is set, the proxy's Renderers/Lights will be disabled when the player or probe enters that Sector.
+If exclusive sector is set, the proxy's Renderers/Lights will only be enabled when the player or probe is in that Sector.
 
 ---
 
