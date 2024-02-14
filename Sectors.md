@@ -56,7 +56,7 @@ You can see what groups the selected GameObject is a part of at the top left of 
 
 * SectorVolumeOcclusionGroup is used to enable/disable VolumeOcclusionRenderers and VolumeOcclusionLights. Only enabled if player or probe is in Sector.
 
-* SectorRendererLODGroup has LOD Sector and Sector where active. Being in the LOD Sector disables the Renderers and being in Sector Where Active enables the Renderers. No LOD Sector means only Sector Where Active will be considered and vice versa. Lower quality renderers should be child GameObjects of this.
+* SectorRendererLODGroup has LOD Sector and Sector where active. Being in the LOD Sector disables the Renderers and being in Sector Where Active enables the Renderers. No Sector Where Active means only LOD Sector will be considered (this is the most common scenario) and vice versa. Lower quality renderers should be child GameObjects of this.
 
 * SectorLightsLODGroup is the same as above but for Lights.
 
