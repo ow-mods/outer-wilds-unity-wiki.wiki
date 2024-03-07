@@ -3,7 +3,7 @@
 This is a knowledge base for all Unity-related Outer Wilds things. It uses GitHub wikis instead of its own site to make it as low-maintenance and easy to contribute to as possible.
 
 ## [outer-wilds-unity-assets](https://github.com/ow-mods/outer-wilds-unity-assets)
-Most of these pages assume you have access to this repository.
+Most of these pages assume you have access to the repository linked above.
 If you do not:
 1. Go to the [modding Discord](https://discord.gg/9vE5aHxcF9)
 1. Ask JohnCorby, Bird, MegaPiggy, Trifid, or Wyrm for an invite.
