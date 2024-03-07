@@ -1,4 +1,4 @@
-OWTriggerVolume is a general volume that is used in various places from [forces and fluids](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Effect-volumes) to [loading and unloading](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Sectors).
+OWTriggerVolume is a general volume that is used in various places from [forces and fluids](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Volumes-%E2%80%90-Effect-volumes) to [loading and unloading](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Volumes-%E2%80%90-Sectors).
 
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/b597221c-6917-4afd-b1ca-f2bc6ba2e403)
 
