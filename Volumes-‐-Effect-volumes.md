@@ -4,7 +4,7 @@ Most of the sections [here](https://nh.outerwildsmods.com/schemas/body-schema/de
 
 # General
 
-EffectVolumes use OWTriggerVolumes, so much of the process is the same as [creating OWTriggerVolumes](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Trigger-volumes).
+EffectVolumes use OWTriggerVolumes, so much of the process is the same as [creating OWTriggerVolumes](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Volumes-%E2%80%90-Trigger-volumes).
 
 ## Creation
 
