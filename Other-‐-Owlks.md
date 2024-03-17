@@ -105,7 +105,7 @@ Utility:\
 100 if it's not woken up and is -100 if it is woken up.
 
 ## Party Path
-Set the path the Owlk will move on, and it will follow. When it reaches the end, it does nothing and stops. Requires the GhostPartyPathDirector. Does nothing without it. Look it full game rip for GhostPartyPathDirector.
+Set the path the Owlk will move on, and it will follow. When it reaches the end, it does nothing and stops. Requires the GhostPartyPathDirector. Does nothing without it. Look in your full game rip for GhostPartyPathDirector.
 
 Utility:\
 10 with any path nodes and -100 without any path nodes.
