@@ -20,7 +20,9 @@ Go to Edit > Project Settings > Graphics and change `Deferred` from `Custom shad
 There are 2 causes of this.
 1. You are not in a scene with a PlayerReference. Use Test Scene or make a copy of it instead of making a new blank scene so other things are also set up properly.
 2. The post processing script also happens to modify the post processing profile. Make sure it looks like this in the prefab (under the PlayerCamera gameobject):\
-![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/de3b1362-786c-4160-91eb-70fb311c6ef9)
+![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/de3b1362-786c-4160-91eb-70fb311c6ef9)\
+Also make sure you have no overrides to that profile:\
+![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/66ea27ed-2092-4c44-a94f-b9889dba0fef)
 
 # BRDF looks broken
 Same idea as before, you aren't in a scene with a BRDFManager. Any scene you make should be duplicated and modified from Test Scene to make sure everything is set up properly.\
