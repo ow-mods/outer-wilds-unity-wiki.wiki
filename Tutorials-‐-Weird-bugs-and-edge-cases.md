@@ -21,7 +21,7 @@ There are 2 causes of this.
 1. You are not in a scene with a PlayerReference. Use Test Scene or make a copy of it instead of making a new blank scene so other things are also set up properly.
 2. The post processing script also happens to modify the post processing profile. Make sure it looks like this in the prefab (under the PlayerCamera gameobject):\
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/de3b1362-786c-4160-91eb-70fb311c6ef9)\
-Also make sure you have no overrides to that profile:\
+Also make sure you have no overrides to that profile when you're using the prefab:\
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/3a2fe8ae-3c2f-4b29-94e0-d580766ea6f1)
 
 # BRDF looks broken
