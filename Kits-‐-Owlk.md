@@ -159,3 +159,12 @@ https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/4a3bb3f2-8913
 You place it and you're done. You can add lights, but they are not needed.
 
 # Tips for making houses
+The best tip for making a house is to study DLC. I often look at DLC for inspiration on how to make more interesting and detailed shapes. I even use real life homes as inspiration because there's a lot of similarities between the Owlk buildings and our own. But if you still need more tips outside of that here are some for you to use!
+
+1. Make it REAL. These are homes not set pieces. Add clutter, boxes, paintings, tables, etc. If it's meant to be broken make the decay have form AND function. The decay needs to look believable. if a celling falls where does the rest of it go?
+
+2. Don't be afraid to tilt objects like boxes or paintings. Adding some imperfection is done everywhere in the DLC and makes a space seem alive.
+
+3. Location. A house isn't lowered via helicopter. Try and make your homes work around the terrain, not on top of it.
+
+4. Add DEPTH. A box is not fun no matter how much you detail it. The front door can be pushed in, or out and other parts can be added to the sides above and below. Different roof sizes add a lot of variety and spice to a normally bland house.
