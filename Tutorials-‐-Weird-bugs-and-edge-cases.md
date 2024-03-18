@@ -18,7 +18,7 @@ Go to Edit > Project Settings > Graphics and change `Deferred` form `Custom shad
 
 # I don't see post processing things anymore!
 There are 2 causes of this.
-1. You are not in a scene with a PlayerReference.
+1. You are not in a scene with a PlayerReference. Use Test Scene or make a copy of it instead of making a new blank scene so other things are also set up properly.
 
 # BRDF looks broken
 Same idea as before, you aren't in a scene with a BRDFManager. Any scene you make should be duplicated and modified from Test Scene to make sure everything is set up properly.\
