@@ -22,4 +22,4 @@ There are 2 causes of this.
 
 # BRDF looks broken
 Same idea as before, you aren't in a scene with a BRDFManager. Any scene you make should be duplicated and modified from Test Scene to make sure everything is set up properly.\
-Alternatively, changing using `Built-in shader` in the above section will also break this. Oh well.
+Alternatively, using `Built-in shader` in the above section will also break this. Oh well.
