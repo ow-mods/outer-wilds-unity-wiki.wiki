@@ -1,0 +1,25 @@
+Modding is a fickle thing, so sometimes [outer-wilds-unity-assets](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki#outer-wilds-unity-assets) likes to be silly and break a little bit. This page is for documenting those bugs and how to fix them.
+
+# Bad lighting
+Sometimes the YAML shaders we use to make the game look accurate in editor break when in unlit mode (the lightbulb icon in the top left of the Scene tab).\
+There are a few ways this can happen.
+
+## Everything is black unless I am close to an object
+Go to Visuals > Edit Scene View.\
+This is supposed to run automatically, but every so often it doesn't.
+
+## Everything is grey/white, and I see no textures other than ambient occlusion and other post processing effects
+I have no idea why this happens, and it seems to happen for everyone but myself (JohnCorby).\
+Simply open any scene (including the scene you're already in) and it will go away. Thank pikpik_carrot for finding that solution.
+
+## Everything is still black
+I have seen 1 person who has had this problem. Fixing it meant sacrificing accurate visuals.\
+Go to Edit > Project Settings > Graphics and change `Deferred` form `Custom shader` to `Built-in shader`. It will make me sad but should fix that problem.
+
+# I don't see post processing things anymore!
+There are 2 causes of this.
+1. You are not in a scene with a PlayerReference.
+
+# BRDF looks broken
+Same idea as before, you aren't in a scene with a BRDFManager. Any scene you make should be duplicated and modified from Test Scene to make sure everything is set up properly.\
+Alternatively, changing using `Built-in shader` in the above section will also break this. Oh well.
