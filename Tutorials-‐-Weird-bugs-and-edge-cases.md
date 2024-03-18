@@ -22,7 +22,7 @@ There are 2 causes of this.
 2. The post processing script also happens to modify the post processing profile. Make sure it looks like this in the prefab (under the PlayerCamera gameobject):\
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/de3b1362-786c-4160-91eb-70fb311c6ef9)\
 Also make sure you have no overrides to that profile:\
-![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/66ea27ed-2092-4c44-a94f-b9889dba0fef)
+![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/3a2fe8ae-3c2f-4b29-94e0-d580766ea6f1)
 
 # BRDF looks broken
 Same idea as before, you aren't in a scene with a BRDFManager. Any scene you make should be duplicated and modified from Test Scene to make sure everything is set up properly.\
