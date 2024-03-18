@@ -14,7 +14,7 @@ Simply open any scene (including the scene you're already in) and it will go awa
 
 ## Everything is still black
 I have seen 1 person who has had this problem. Fixing it meant sacrificing accurate visuals.\
-Go to Edit > Project Settings > Graphics and change `Deferred` form `Custom shader` to `Built-in shader`. It will make me sad but should fix that problem.
+Go to Edit > Project Settings > Graphics and change `Deferred` from `Custom shader` to `Built-in shader`. It will make me sad but should fix that problem.
 
 # I don't see post processing things anymore!
 There are 2 causes of this.
