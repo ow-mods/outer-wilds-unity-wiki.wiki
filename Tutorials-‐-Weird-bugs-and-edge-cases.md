@@ -26,4 +26,5 @@ Also make sure you have no overrides to that profile when you're using the prefa
 
 # BRDF looks broken
 Same idea as before, you aren't in a scene with a BRDFManager. Any scene you make should be duplicated and modified from Test Scene to make sure everything is set up properly.\
+Once you have a BRDFManager with its registry property set, go to Visuals > Reload BRDFs and that should fix it.\
 Alternatively, using `Built-in shader` in the above section will also break this. Oh well.
