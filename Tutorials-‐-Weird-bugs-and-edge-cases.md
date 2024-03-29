@@ -18,13 +18,15 @@ Go to Edit > Project Settings > Graphics and change `Deferred` from `Custom shad
 
 # I don't see post processing things anymore!
 There are 2 causes of this.
-1. You are not in a scene with a PlayerReference. Use Test Scene or make a copy of it instead of making a new blank scene so other things are also set up properly.
+1. You are not in a scene with a PlayerReference.\
+Open Test Scene and modify or duplicate it instead of making another scene from scratch. This will ensure things are set up properly.
 2. The post processing script also happens to modify the post processing profile. Make sure it looks like this in the prefab (under the PlayerCamera gameobject):\
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/de3b1362-786c-4160-91eb-70fb311c6ef9)\
 Also make sure you have no overrides to that profile when you're using the prefab:\
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/3a2fe8ae-3c2f-4b29-94e0-d580766ea6f1)
 
 # BRDF looks broken
-Same idea as before, you aren't in a scene with a BRDFManager. Any scene you make should be duplicated and modified from Test Scene to make sure everything is set up properly.\
+Same idea as above, you aren't in a scene with a BRDFManager.\
+Open Test Scene and modify or duplicate it instead of making another scene from scratch. This will ensure things are set up properly.\
 Once you have a BRDFManager with its registry property set, go to Visuals > Reload BRDFs and that should fix it.\
 Alternatively, using `Built-in shader` in the above section will also break this. Oh well.
