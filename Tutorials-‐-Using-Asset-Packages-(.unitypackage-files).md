@@ -6,8 +6,8 @@ This is how you bring content from unity project to unity project (e.g. from you
 
 ###### TODO rewrite this better and add images
 
-### Unstreamifying
-At some point I will make tool to select an object and unstreamify all of its meshes, but for now you have to do it manually.
+### Unstreaming
+###### TODO to be replaced by the automatic unstreamer
 
 #### Meshes
 remove streaming components
