@@ -20,7 +20,7 @@ Go to Edit > Project Settings > Graphics and change `Deferred` from `Custom shad
 There are 2 causes of this.
 1. You are not in a scene with a PlayerReference.\
 Open Test Scene and modify or duplicate it instead of making another scene from scratch. This will ensure things are set up properly.
-2. The post processing script also happens to modify the post processing profile. Make sure it looks like this in the prefab (under the PlayerCamera gameobject):\
+2. **(should not happen anymore)** The post processing script also happens to modify the post processing profile. Make sure it looks like this in the prefab (under the PlayerCamera gameobject):\
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/de3b1362-786c-4160-91eb-70fb311c6ef9)\
 Also make sure you have no overrides to that profile when you're using the prefab:\
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/3a2fe8ae-3c2f-4b29-94e0-d580766ea6f1)
