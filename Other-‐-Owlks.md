@@ -34,13 +34,13 @@ Owlks use different colored layers to dictate what search nodes they use during 
 The individual nodes you place down.
 
 ### Is Path Node
-This is used during the [Party Path](#party-path) Action for in-between nodes.
+This is used during the [Party Path](#party-path) Action for in-between nodes. Also used for [Elevator Walk](#elevator-walk) to walk to the elevator.
 
 ### Path Start
-This is used during the [Party Path](#party-path) Action for the starting node.
+This is used during the [Party Path](#party-path) Action for the start of the path.
 
 ### Path End
-This is used during the [Party Path](#party-path) Action for ending.
+This is used during the [Party Path](#party-path) Action for the end of the path.
 
 ### Is Patrol Node
 Used during [Sleepwalk](#sleepwalk) Action.
@@ -117,7 +117,7 @@ Utility:\
 99 if it cannot chase the player and 94 if it can.
 
 ## Elevator Walk
-Owlk will move to the elevator node. Requires the GhostZone2Director. Does nothing without it. Look it full game rip for GhostZone2Director.
+Owlk will move to the elevator node (path node #2). Requires the GhostZone2Director. Does nothing without it. Look it full game rip for GhostZone2Director.
 
 Utility:\
 When it is called to use the elevator, it is 100 if player location is not known, 70 if it is, and other wise -100.
