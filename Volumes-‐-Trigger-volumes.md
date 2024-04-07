@@ -8,7 +8,7 @@ OWTriggerVolume is a general volume that is used in various places from [forces 
    - If using Collider, it should be set as a trigger and the GameObject layer should be set to "BasicEffectVolume".
    - If using Shape, its collision mode should be set as volume.
    - This should be all done automatically upon adding the OWTriggerVolume component, **if you add the Shape or Collider first**.\
-You can right click on the OWTriggerVolume and click Reset to call the same function that does this stuff automatically when you add the component.
+You can right click on the OWTriggerVolume and click `Reset` to call the same function that does this stuff automatically when you add the component.
 1. Edit the Shape/Collider as you see fit
 
 You can also put EntrywayTriggers on child GameObjects of the OWTriggerVolume GameObject.  
