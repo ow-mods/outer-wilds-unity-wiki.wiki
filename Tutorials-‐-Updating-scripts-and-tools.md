@@ -4,4 +4,4 @@
 
 # In a forked repository
 
-## (old) In a copied version of unity-assets
+## **(old)** In a copied version of outer-wilds-unity-assets
