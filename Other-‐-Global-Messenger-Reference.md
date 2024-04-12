@@ -74,6 +74,12 @@ Fired when you press a specific key code (E + U) while debug input is enabled.
 ## DetachPlayerFromPoint
 Fired when the player is no longer locked in place by a PlayerAttachPoint.
 
+## DialogueConditionChanged (string, bool)
+Fired when a temporary condition is changed from a value it did not already have.
+
+* string: name of the condition that was changed
+* bool: the value of the condition
+
 ## DialogueConditionsReset
 Fired at the beginning of the time loop when all non-persistent dialogue conditions are reset.
 
@@ -259,6 +265,12 @@ Fired when a Repair Volume is fully repaired.
 
 ## FlashbackStart
 Fired when the end of loop flashback begins.
+
+## FlickerOffAndOn (float, float)
+Fired when the flashlight plays the flickering animation during the end sequence.
+
+* float: Flicker off duration
+* float: Flicker on duration
 
 ## ForceRetriveProbe (SurveyorProbe)
 Fired when the Scout is forcefully recalled and is set to not be retrieved silently (a notification and sound plays)
