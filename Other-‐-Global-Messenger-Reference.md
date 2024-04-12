@@ -8,7 +8,7 @@ GlobalMessenger.AddListener("EnterConversation", () => {
 });
 ```
 
-Sometimes a callback will have variables associated with them that you'll need to add for the callback to work, and you'll want to plug them into your callback.
+Sometimes an event call will have arguments associated with them that you'll need to add for your callback to work, and you'll want to plug them into your callback method.
 
 ```cs
 GlobalMessenger<string, bool>.AddListener("DialogueConditionChanged", OnDialogueConditionChanged);
@@ -20,6 +20,11 @@ private void OnDialogueConditionChanged(string condition, bool state)
 ```
 
 You can also fire your own events by using `GlobalMessenger.FireEvent("SomeString")` but keep in mind that since events are all strings and not references, you should make sure your event has a unique name that won't accidentally be used by other mods.
+
+For more on how events work in C#, check out the official MSDN documentation:
+
+* [Events (C# Programming Guide)](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/)
+* [How to subscribe to and unsubscribe from events (C# Programming Guide)](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/how-to-subscribe-to-and-unsubscribe-from-events)
 
 The following is a list of known GlobalMessenger callbacks, when they're actually called, and the types associated with the callbacks.
 
@@ -72,6 +77,11 @@ Fired when the player is no longer locked in place by a PlayerAttachPoint.
 ## DialogueConditionsReset
 Fired at the beginning of the time loop when all non-persistent dialogue conditions are reset.
 
+## EatMarshmallow (float)
+Fired when the player eats a marshmallow.
+
+* float: The amount that the marshmallow has been toasted. 0 is raw, and 0.2 is needed to be able to eat it. 0.7 is a perfectly toasted marshmallow, and 1 or higher is a burnt marshmallow.
+
 ## EnableBigHeadMode
 Fired when the player eats an expired marshmallow, or teleports to the Eye of the Universe on the same cycle that they had eaten one.
 
@@ -104,6 +114,11 @@ Fired when the player enters the Dreamworld by any means.
 ## EnterFlashlightPromptTrigger
 Fired whenever the player enters a trigger that causes the Flashlight prompt to appear in the center of the screen.
 
+## EnterFlightConsole (OWRigidbody)
+Fired when the player enters their ship's pilot seat.
+
+* OWRigidbody: Reference to the ship
+
 ## EnterLandingMode (ReferenceFrame)
 Fired when the player enters Landing View.
 
@@ -121,13 +136,23 @@ Fired when the map is opened.
 ## EnterProbePromptTrigger
 Fired when the "Launch Scout" prompt should appear.
 
+## EnterRemoteFlightConsole (OWRigidbody)
+Fired when the player starts controlling Mica's model rocket.
+
+* OWRigidbody: Reference to the model rocket
+
+## EnterRoastingMode (Campfire)
+Fired when the player starts taking damage from a fire.
+
+* Campfire: The Campfire component on the gameobject which is roasting the player.
+
 ## EnterSatelliteCameraMode
 Fired when the satellitecam input mode is enabled. A ton of different things listen to this, even interactables that have nothing to do with the satellite.
 
 ## EnterSignalscopePromptTrigger (bool)
-Fired when the player starts hide and seek.
+Fired when the Signalscope prompt appears on the screen.
 
-* bool: Returns false.
+* bool: Returns false when called during Hide and Seek, true otherwise.
 
 ## EnterSignalscopeZoom (Signalscope)
 Fired when the Signalscope's zoom feature is used.
@@ -143,11 +168,21 @@ Fired when the Ship Computer is activated.
 ## EnterShuttle
 Fired when the player enters a Nomai shuttle.
 
+## EnterTimeLoopCentral (OWRigidbody)
+Fired when something enters the Ash Twin Project.
+
+* OWRigidBody: Reference to the object that used the warp platform
+
 ## EnterZeroGTraining
 Fired when the player gets close enough to the Zero G Cave Mining satellite to trigger the repair notification.
 
 ## EquipTranslator
 Fired when the player pulls up the Translator Tool.
+
+## EquipSignalscope (Signalscope)
+Fired when the player pulls out their Signalscope.
+
+* Signalscope: Reference to the player's Signalscope tool object
 
 ## ExitConversation
 Fired when the player stops talking to an NPC or sign.
@@ -200,8 +235,18 @@ Fired when the player leaves the ship computer and regains control.
 ## ExitShuttle
 Fired when the player exits a Nomai shuttle.
 
+## ExitTimeLoopCentral (OWRigidbody)
+Fired when either the player or the Scout leaves the ATP and thus should now be pushed to the outside of Ash Twin's ash.
+
+* OWRigidbody: Reference to either the player or the scout, depending on what triggered the event
+
 ## ExitZeroGTraining
 Fired when the player leaves the Zero G Cave Mining Satellite area.
+
+## EyeStateChanged (EyeState)
+Fired when the Eye of the Universe changes state, which it does multiple times during the ending sequence.
+
+* EyeState: An enum representing which state the Eye is in
 
 ## FakePlayerMeditationDeath
 Fired when the player tries to meditate near a Stranger campfire while holding an artifact and they wake up in the Dreamworld.
@@ -214,6 +259,16 @@ Fired when a Repair Volume is fully repaired.
 
 ## FlashbackStart
 Fired when the end of loop flashback begins.
+
+## ForceRetriveProbe (SurveyorProbe)
+Fired when the Scout is forcefully recalled and is set to not be retrieved silently (a notification and sound plays)
+
+* SurveyorProbe: Reference to the Scout object
+
+## ForceRetriveProbeSilent (SurveyorProbe)
+Fired when the Scout is forcefully recalled and is set to be retrieved silently (no notification or sound)
+
+* SurveyorProbe: Reference to the Scout object
 
 ## GamePaused
 Fired when the game is paused.
@@ -230,17 +285,37 @@ Fired when a set of Ghost Birds have their AI activated.
 ## GhostKillPlayer
 Fired when the player's neck is being snapped by a Ghost Bird.
 
+## GraphicSettingsUpdated (GraphicSettings)
+Fired whenever the Graphics Settings are adjusted and saved, and when the gamma slider shown on initial startup is changed.
+
+* GraphicSettings: The GraphicSettings object which includes all the relevant settings that have changed.
+
 ## HelmetHUDActivated
 Fired when the HUD appears after putting on your helmet.
 
 ## IdentifySignal
-Fires when the player learns a signal with their Signalscope. (todo only the first time?)
+Fired when the player learns a signal with their Signalscope.
+
+## IgnoreMarshmallowCollider (Collider)
+Fired when a MarshmallowCollider is created, which tells certain other colliders to not bother to collide with it.
+
+* Collider: The collider used by the MarshmallowCollider
+
+## IgnoreProbeCollider
+Fired when the Scout's anchor collider is enabled, used to tell certain other colliders to not bother to collide with it.
+
+* Collider: The Scout Anchor collider
 
 ## InitPlayerForceAlignment
 Fired when the player first starts to be aligned by a force volume.
 
 ## LaunchCodesEntered
 Fired when the player enters the Launch Codes into the Timber Hearth Landing Pad elevator.
+
+## LaunchProbe (SurveyorProbe)
+Fired when the player shoots their Scout out of its launcher.
+
+* SurveyorProbe: Reference to the Scout's object
 
 ## LearnLaunchCodes
 Fired when the player learns the Launch Codes from Hornfels at the end of dialogue.
@@ -266,11 +341,21 @@ Fired whenever the player closes their eyes.
 ## PlayerCameraBreakLock
 Fired when the player is no longer locking onto a celestial object.
 
+## PlayerCameraEnterWater (float)
+Fired when the player's head enters water
+
+* float: The speed at which the player enters the water
+
 ## PlayerCameraExitWater
 Fired when the player's head leaves water.
 
 ## PlayerCameraLockOn
 Fired when the player starts locking onto a celestial object.
+
+## PlayerDeath (DeathType)
+Fired when the player dies.
+
+* DeathType: An enum representing how the player died
 
 ## PlayerDreamWarp
 Fired when the player enters a different area in the Dreamworld via a DreamWarpVolume.
@@ -324,12 +409,33 @@ Fired when the player death is prevented, except when meditation fails at a Stra
 Fired when the player shoots the scout into the Quantum Moon.
 
 ## ProbeExitQuantumMoon
+Fired when the Scout leaves the Quantum Moon.
+
+## ProbeLauncherEquipped (ProbeLauncher)
+Fired when the player takes out their Scout.
+
+* ProbeLancher: Reference to the Scout tool object
+
+## ProbeLauncherUnequipped (ProbeLauncher)
+Fired when the player puts their Scout away.
+
+* ProbeLancher: Reference to the Scout tool object
+
+## ProbeSnapshot (ProbeCamera)
+Fired when the player takes a snapshot.
+
+* ProbeCamera: Reference to the Scout's camera object
 
 ## Probe Snapshot Removed
 Fired when the Scout's HUD is hidden. Yes, this one has spaces in it.
 
 ## PutOnHelmet
 Fired when the player's helmet is put on.
+
+## QuantumMoonChangeState (OWRigidbody)
+Fired when the Quantum Moon successfully changes states between one of its six locations.
+
+* OWRigidbody: The Quantum Moon's OWRigidbody
 
 ## RemoveHelmet
 Fired whenever the player's helmet is removed.
@@ -346,6 +452,11 @@ Fired when a new loop is started.
 ## ResumeSimulation
 Fired when a new loop is started, if the Time Loop itself hasn't already been activated.
 
+## ShipCockpitDetached (OWRigidbody)
+Fired when the player's ship has its cockpit detached from the main ship, either through ejection or damage.
+
+* OWRigidbody: Reference to the cockpit object
+
 ## ShipDestroyed
 Fired when the player's ship is destroyed in a destruction volume.
 
@@ -354,6 +465,11 @@ Fired when the player's ship enters the Quantum Moon.
 
 ## ShipEnterSpeedLimiiter
 Fired when the player's ship is starting to have its speed dampened by a speed limiter volume.
+
+## ShipEnterWater (float)
+Fired when the ship collides with water.
+
+* float: Relative speed of the ship when it enters the water
 
 ## ShipExitQuantumMoon
 Fired when the player's ship exits the Quantum Moon.
@@ -379,13 +495,28 @@ Fired when the player starts to doze off at a campfire.
 ## StartHideAndSeek
 Fired when the player starts Hide and Seek with Tephra and Galena.
 
+## StartOfTimeLoop (int)
+Fired when a new loop starts.
+
+* int: The number of loops since the start of the game
+
+## StartPeeping (Peephole)
+Fired when the player starts to use a Peephole (the windows on the sides of the surface prison in the Dreamworld, or the windows on the sides of the lantern testing chambers in the Hidden Gorge lab).
+
+* Peephole: The Peephole component that the player is using
+
 ## StartRepairing
 Fired when the player starts interacting with a Repair volume.
 
 ## StartShipIgnition
 Fired when the player attempts to start taking off while the ship has landed.
 
-## StartTravelerConversaion
+## StartSleepingAtCampfire (bool)
+Fired when the player begins dozing off at a campfire
+
+* bool: Whether the campfire is a Stranger campfire
+
+## StartTravelerConversation
 Fired when the player begins talking to specifically a traveler.
 
 ## StartVesselWarp
@@ -393,6 +524,11 @@ Fired when the player warps the Vessel to the Eye of the Universe.
 
 ## StartViewingProjector
 Fired when the player starts looking at a projector.
+
+## StopPeeping (Peephole)
+Fired when the player stops using a Peephole (the windows on the sides of the surface prison in the Dreamworld, or the windows on the sides of the lantern testing chambers in the Hidden Gorge lab).
+
+* Peephole: The Peephole component that the player is using
 
 ## StopRepairing
 Fired when the player is no longer repairing a broken component (a Repair Volume has lost focus, or the interact button has been released).
@@ -413,6 +549,11 @@ Fired when the sun goes supernova.
 Fired when the camera used for rendering is changed (such as when switching to the map)
 
 * OWCamera: The camera to switch to
+
+## TargetReferenceFrame (ReferenceFrame)
+Fired when the player locks onto a celestial body.
+
+* ReferenceFrame: The body that is being locked onto
 
 ## TakeFirstFlashbackSnapshot
 Fired at the start of the loop, when the game takes a picture for the end of loop flashback sequence right after the Hatchling opens their eyes.
@@ -437,6 +578,11 @@ Fired when the player ends the game by causing a time paradox, getting the "You 
 
 ## TriggerFlashback
 Fired when the end-of-loop flashback is told to run.
+
+## TriggerMapPromptReminder (bool)
+Fired when the "Open Map" prompt appears on screen.
+
+* bool: Whether the condition `MAP_PROMPT_ATTENTION` is true (not entirely sure what this means)
 
 ## TriggerMemoryUplinkAssetDump
 Fired at the start of the museum Nomai statue sequence, one second before TriggerMemoryUplink is fired.
