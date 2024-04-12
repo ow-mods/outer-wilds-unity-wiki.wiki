@@ -388,7 +388,7 @@ Fired when the player successfully enters the Quantum Moon.
 Fired when the player enters an Undertow Volume (the underwater currents in the whitewaters on the Stranger).
 
 ## PlayerEscapedTimeLoop
-Fired when the player has escaped the Time Loop. (todo what does this mean, looks like pulling the AWC out of the ATP?)
+Fired when the loop ends while the time loop is inactive.
 
 ## PlayerExitBrambleDimension
 Fired when the player is not within any Dark Bramble node.
