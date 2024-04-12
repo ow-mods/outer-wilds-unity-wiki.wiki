@@ -28,7 +28,7 @@ For more on how events work in C#, check out the official MSDN documentation:
 
 The following is a list of known GlobalMessenger callbacks, when they're actually called, and the types associated with the callbacks.
 
-(WIP - this information is incomplete, and may be missing situations where these events are called)
+(Note: while I believe this information is complete, I may have potentially missed an event, or have misunderstood when an event is called. If you discover an inaccuracy, please bring it to our attention.)
 
 ## AlarmTotemTriggered
 Fired every FixedUpdate step that the player is within a Dreamworld Alarm Totem's line of sight and is visible to the Totem.
