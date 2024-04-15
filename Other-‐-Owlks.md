@@ -3,15 +3,15 @@ These dumb birds are dumb and you will HATE THEM
 # Owlk AI
 
 ## Owlk cannot grab bug fix
-In unityproject\Assets\AnimationClip\Ghostbird_Grab_v2.anim look for "attribute: typetree_2086354781" and change it to "attribute: GrabWindow"
+If you encounter a bug where an Owlk trying to grab you can't go into the death animation, you can fix it by going into unityproject\Assets\AnimationClip\Ghostbird_Grab_v2.anim to look for "attribute: typetree_2086354781" and changing it to "attribute: GrabWindow".
 
 ## Need to Know Vocabulary
 
 ### Utility
-Is a number that says how much an Owlk wants to be in a given action. It will always choose the highest number ranging from -100 to 100.
+A number that represents how much an Owlk wants to be in a given action. It will always choose the GhostAction associated with the highest number ranging from -100 to 100, from a personal array of GhostActions.
 
 ### Threat Awareness
-Deals with the currently level of awareness the Owlk is to the player's existence. It is set in Directors or when they have visual on you and used in Actions.
+The currently level of awareness the Owlk has of the player's existence. In base game, it is set by the GhostDirectors of each area, or when an Owlk has visual on you, and affects the Utility of some GhostActions.
 The Threat Awareness types are:
 * EverythingIsNormal = 0
 * SomethingIsAmiss = 10 (unused)
@@ -19,10 +19,10 @@ The Threat Awareness types are:
 * IntruderConformed = 30
 
 # Node Map Basics
-Node maps are a set of points and connections between those points an Owlk will use to navigate the world. The maps are the only thing that governs movement walls mean nothing to them.
+Node maps are a set of points and connections between them that an Owlk will use to navigate the world. These maps are the only thing that governs movement, and as such, walls by default mean nothing to them.
 
 ## Node Layers
-Owlks use different colored layers to dictate what search nodes they use during the [Search For Intruder](#search-for-intruder), [Guard](#guard), and [Sentry](#sentry) Actions. An Owlk will ONLY look for search nodes of the same color as them These colors are:
+The nodes are grouped in different colored layers that dictate what search nodes an Owlk uses during the [Search For Intruder](#search-for-intruder), [Guard](#guard), and [Sentry](#sentry) actions. An Owlk will ONLY search nodes of the same color as the layer assigned to their GhostController. These colors are:
 * Red
 * Yellow
 * Blue
@@ -31,28 +31,28 @@ Owlks use different colored layers to dictate what search nodes they use during 
 * Purple
 
 ## Ghost Nodes 
-The individual nodes you place down.
+The individual nodes you place down. The following types exist, and are identified by their associated property being set to true:
 
 ### Is Path Node
-This is used during the [Party Path](#party-path) Action for in-between nodes. Also used for [Elevator Walk](#elevator-walk) to walk to the elevator.
+This is used during the [Party Path](#party-path) action for in-between nodes. Also used for [Elevator Walk](#elevator-walk).
 
 ### Path Start
-This is used during the [Party Path](#party-path) Action for the start of the path.
+This is used during the [Party Path](#party-path) action to mark the start of the path.
 
 ### Path End
-This is used during the [Party Path](#party-path) Action for the end of the path.
+This is used during the [Party Path](#party-path) action to mark the end of the path.
 
 ### Is Patrol Node
-Used during [Sleepwalk](#sleepwalk) Action.
+Used during [Sleepwalk](#sleepwalk) action.
 
 ### Is Search Node
-Used during the [Search For Intruder](#search-for-intruder), [Guard](#guard), and [Sentry](#sentry) Actions. Uses the Node Layer flag for the layer it is on.
+Used during the [Search For Intruder](#search-for-intruder), [Guard](#guard), and [Sentry](#sentry) actions.
 
 ## Creation
-Thanks to Streetlights we now have a tool to easily generate node maps. This tool is automatically on the Ghost Node Map Script.
+Thanks to Streetlights we now have a tool to easily generate node maps. This tool is automatically on the GhostNodeMap script.
 
 ### Automatic Node Map Generator
-The automatic generator automatically connects all nodes on the map. To use just click the "Generate Node Map" button.
+The generator automatically connects all nodes on the map. To use it, place your nodes and then click the "Generate Node Map" button.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/890063f7-f5f0-4251-b225-33a5ccea76aa
 
@@ -63,30 +63,30 @@ https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/c61e5021-bba6
 
 
 ### Node Disconnector
-This tool lets you automatically disconnect any nodes that are connected to the selected node.
+This tool lets you automatically disconnect the selected node from any nodes it is connected to.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/438ecdcf-4db4-44a5-9154-c5fa1ce2d875
 
 ### Base Game Node Map Tools
-There are other tools automatically included in the base script that was not added by Streetlights. These tools are the Node Visualizer Set Builder and the Node Map Rename. 
+There are other tools automatically included in the base game scripts that were not added by Streetlights. These tools are the Node Visualizer Set Builder and the Node Map Rename. 
 
 Node Visualizer Set Builder:
-Automatically build Node Visualizer Set used in the [Hunt](#hunt) Action. This is NESSESARY for your Owlk to work REGARDLESS OF if they do or do not use the [Hunt](#hunt) Action.
+Automatically build the Node Visualizer Set used in the [Hunt](#hunt) Action. This is neccesary for your Owlk to work regardless of whether they use the [Hunt](#hunt) action or not.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/40470989-06bd-4d8c-878e-01ba7f6ba48d
 
-Node Map Renamer
-Not required for Owlks to work but renames the nodes to be in order of the Hierarchy. Good for naming conventions and easy reading/referring t0 nodes.
+Node Map Renamer:
+This isn't required for Owlk to work, but it renames the nodes, numbering them in order of the hierarchy. It's a good naming convention for ease of reading and referring to nodes.
 
 https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/b41b8509-6ecb-4ed8-a03c-78fe703ed3e0
 
 
-# Actions 
+# GhostActions 
 
 ###### TODO have nebula double check this, especially identify intruder
 
 ## Wait
-Makes the Owlk not move. Can still face and grab player if they are in range that being 3 meters.\
+Owlk won't move. They can still face and grab the player if they are in range (that being 3 meters).\
 If none of the actions can apply (i.e. all of them are utility -100), this is a good action to allow because it mean they will do nothing and wait instead of picking to top action in the actions list.
 
 Utility:\
