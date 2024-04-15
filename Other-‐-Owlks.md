@@ -16,7 +16,7 @@ The Threat Awareness types are:
 * EverythingIsNormal = 0
 * SomethingIsAmiss = 10 (unused)
 * SomeoneIsInHere = 20
-* IntruderConformed = 30
+* IntruderConfirmed = 30
 
 # Node Map Basics
 Node maps are a set of points and connections between them that an Owlk will use to navigate the world. These maps are the only thing that governs movement, and as such, walls by default mean nothing to them.
@@ -126,7 +126,7 @@ When it is called to use the elevator, it is 100 if player location is not known
 Chooses the first search node in the proper layer as the "sentry node". Pathfinds towards it while spotlighting if the player location is known. Faces either the sentry node or the last known player position.
 
 Utility:\
-50 if threatAwareness is SomeoneIsInHere or IntruderConformed and -100 otherwise.
+50 if threatAwareness is SomeoneIsInHere or IntruderConfirmed and -100 otherwise.
 
 ## Search For Intruder
 The Owlk will go to a random search node on the layer the Owlk is set to and do a full 360 spin. After 4 seconds it will pick another node on the same layer and path find to it.
@@ -145,7 +145,7 @@ The first 2 times the owlk is illuminated by player, it will stop and stare at y
 After the first 2 times, it will go to the place it last saw you, and stay there until it sees you again. Escalation can occur as said above.
 
 Utility:\
-If the threatAwareness is IntruderConformed then it is -100.\
+If the threatAwareness is IntruderConfirmed then it is -100.\
 If it is on anything but EverythingIsNormal up or it sees the player or player's light utility is 80. If this is not true then it is -100.
 
 ## Call For Help
