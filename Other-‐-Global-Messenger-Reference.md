@@ -54,7 +54,7 @@ Fired when the player stops trying to lift off while the ship is landed.
 Fired when the GUI Render Mode is changed.
 
 ## ConcealFromAlarmTotem
-Fired every FixedUpdate step when the player is holding an artifact in the dream world and has their artifact concealed while in the line of sight of an Alarm Totem.
+Fired the first time in a loop that the player conceals themselves from a given alarm totem for longer than one second.
 
 ## CometDestroyed
 Fired when the Interloper is destroyed near the end of the loop.
@@ -148,17 +148,17 @@ Fired when the player starts controlling Mica's model rocket.
 * OWRigidbody: Reference to the model rocket
 
 ## EnterRoastingMode (Campfire)
-Fired when the player starts taking damage from a fire.
+Fired when the player starts roasting a marshmallow over the campfire
 
-* Campfire: The Campfire component on the gameobject which is roasting the player.
+* Campfire: The Campfire component where the player is roasting the marshmallow.
 
 ## EnterSatelliteCameraMode
-Fired when the satellitecam input mode is enabled. A ton of different things listen to this, even interactables that have nothing to do with the satellite.
+Fired when the `SatelliteCam1 input mode is enabled. A ton of different things listen to this, even interactables that have nothing to do with the satellite (like some DLC components).
 
 ## EnterSignalscopePromptTrigger (bool)
 Fired when the Signalscope prompt appears on the screen.
 
-* bool: Returns false when called during Hide and Seek, true otherwise.
+* bool: Show the "zoom" prompt on screen if the player has not already used the zoom feature. Only the HideAndSeek frequency returns false here, true otherwise.
 
 ## EnterSignalscopeZoom (Signalscope)
 Fired when the Signalscope's zoom feature is used.
@@ -221,7 +221,7 @@ Fired when the "Launch Scout" prompt should disappear.
 Fired when the player is no longer controlling Mica's model rocket.
 
 ## ExitRoastingMode
-Fired when the player steps out of a campfire or dies, to stop them from playing the roasting animation and sound effects.
+Fired when the player stops roasting a marshmallow over a campfire.
 
 ## ExitSatelliteCameraMode
 Fired when the satellitecam input mode is disabled and normal input is re-enabled.
@@ -391,7 +391,7 @@ Fired when the player enters an Undertow Volume (the underwater currents in the 
 Fired when the loop ends while the time loop is inactive.
 
 ## PlayerExitBrambleDimension
-Fired when the player is not within any Dark Bramble node.
+Fired when the player leaves a Bramble Dimension and returns to regular space (not when leaving a dimension to go to another dimension)
 
 ## PlayerExitGiantsDeep
 Fired when the player exits the `GDInterior` sector.
@@ -403,7 +403,7 @@ Fired when the player leaves the Quantum Moon.
 Fired when the player is no longer in an Undertow Volume.
 
 ## PlayerFogWarp
-Fired when the player enters a Dark Bramble Fog Warp volume to transition between nodes while in their ship.
+Fired when the player enters a Dark Bramble Fog Warp volume to transition between nodes. This happens regardless of if the player is flying the ship or not.
 
 ## PlayerGrabbedByGhost
 Fired when the player is grabbed by a Ghost Bird, before they are woken up.
@@ -415,7 +415,7 @@ Fired when a Ghost Bird is no longer holding the player.
 Fired when the player is manually moved, but their rotation does not need to change (use WarpPlayer for that).
 
 ## PlayerResurrection
-Fired when the player death is prevented, except when meditation fails at a Stranger campfire.
+Fired when the player death reroutes them into the Dreamworld. Does not count when the player uses meditation at a Stranger campfire.
 
 ## ProbeEnterQuantumMoon
 Fired when the player shoots the scout into the Quantum Moon.
