@@ -1,7 +1,7 @@
 Requires [outer-wilds-unity-assets](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki#outer-wilds-unity-assets) and 27.4 GB of free disk space
 
 1. Download [this specific version of AssetRipper](https://github.com/AssetRipper/AssetRipper/releases/0.3.4.0).
-1. Change `Shader Export Format` to `Yaml Asset` and check `Ignore Engine Assets` if you want nicer looking shaders. All other settings can be left at defaults.
+1. Change `Shader Export Format` to `Yaml Asset` and check `Ignore Engine Assets`. All other settings can be left at defaults.
 1. Open and export the entire game.
 1. Delete `Scripts`, `Plugins`, and `Editor` in `Assets`. Delete `Packages` in `ExportedProject`.
 1. From outer-wilds-unity-assets, put `Assembly-CSharp`, `Dlls`, `Plugins`, and `Editor` into `Assets`. Put `Packages` into `ExportedProject`.
