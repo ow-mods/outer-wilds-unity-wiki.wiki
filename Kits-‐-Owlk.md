@@ -168,3 +168,6 @@ The best tip for making a house is to study DLC. I often look at DLC for inspira
 3. Location. A house isn't lowered via helicopter. Try and make your homes work around the terrain, not on top of it.
 
 4. Add DEPTH. A box is not fun no matter how much you detail it. The front door can be pushed in, or out and other parts can be added to the sides above and below. Different roof sizes add a lot of variety and spice to a normally bland house.
+
+5. This tip is more so for object hierarchy, but you want to keep your stuff separate and clean for easy access. Like the image shows below, objects are split into building (walls, floors, roofs, and lattices), props (tables, chairs, cups, dividers, etc), interactable (Slide projectors, code totems, projector totems, etc), lights, and cables. This is how Mobius split up their houses and it is generally recommended you do too but make sure the game objects you use for organization are at 0, 0, 0.
+![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/c940a7c3-47b4-439b-8981-f016a49cc14f)
