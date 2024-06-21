@@ -21,7 +21,7 @@ This is useful for only loading sections of an area rather than the whole area.
 
 ## Sector excluding
 
-If you put a VolumeExcluder component next to the sector, then being in that excluder's OWTriggerVolume will mean that you are no longer in the sector.\
+If you put a VolumeExcluder component next to the sector, then being in that excluder's OWTriggerVolume will mean that you are no longer in the sector. (It **excludes** the given **volume** from being considered "in the sector")\
 For example, being in the Ember Twin cave sector means that you will not be in the Ember Twin outside sector, even though the outside sector encompasses the cave sector.
 
 ![image](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/26337121/7155fa3b-d778-407d-89de-dad1e900f7bb)
