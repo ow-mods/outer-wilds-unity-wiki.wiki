@@ -7,7 +7,7 @@ OWTriggerVolume is a general volume that is used in various places from [forces 
 1. Add the OWTriggerVolume
    - If using Collider, it should be set as a trigger and the GameObject layer should be set to "BasicEffectVolume".
    - If using Shape, its collision mode should be set as volume.
-     - Depending on the shape of the detector (assuming you are adding a volume shape) you might have to turn on "point checks only", which will make it only test for collisions at the center of the detector shape.\
+     - Depending on the shape of the detector (assuming you are adding a volume shape) you might have to turn on "point checks only", which will make it only test for overlap with the center of the detector shape.\
 For example, the player has a capsule shape, which only works with capsules, boxes, and spheres, so there's a good chance you'll need to turn this on.\
 Check for `Collision test between _ and _ not handled.` in the logs if your volumes aren't working. This is a sign you need to turn this on.
    - This should be all done automatically upon adding the OWTriggerVolume component, **if you add the Shape or Collider first**.\
