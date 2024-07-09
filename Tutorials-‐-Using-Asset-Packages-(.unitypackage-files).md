@@ -4,17 +4,31 @@ Check the [Unity Docs](https://docs.unity3d.com/Manual/AssetPackages.html) for m
 
 This is how you bring content from unity project to unity project (e.g. from your game rip to your mod project)
 
+You should prefer this over manually copying files because it'll automatically include dependencies (
+
 ###### TODO rewrite this better and add images
 
-### Unstreaming
-###### TODO to be replaced by the automatic unstreamer
+### Exporting from one project (presumably your game rip)
 
-#### Meshes
-remove streaming components
+#### Preparation
+You'll probably want to [unstream](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Unstreamer), as well as doing `Streetlights/Enable Colliders Under Selected` because many things in the rip have disabled colliders for some reason.\
+You may also want to move the stuff in your rip to another folder (so the structure will be e.g. `Assets/whatever/Materials` instead of `Assets/Materials`. This way you won't conflict as much with other peoples' rips (since they'll have the same assets with different IDs, which can be overwritten and break things)
 
-replace meshes with ones from the folder
+As a side note, unstreaming can help with modelling software, because then you can [export to an fbx file](https://docs.unity3d.com/Packages/com.unity.formats.fbx@5.1/manual/export-gameobjects.html) straight from the game.\
+![fbx export settings](https://docs.unity3d.com/Packages/com.unity.formats.fbx@5.1/manual/images/FBXExporter_ExportOptionsWindow.png)\
+I'm not sure what the best settings are here for something like blender. Someone more knowledgeable will have to update this page for those.
 
-#### Textures
-in each material,
-look at each property. for the texture properties, replace each material starting with "LOD_" with the same texture name without "LOD_".
-some textures are just blank instead of having a "LOD_" version, such as the dream world reflection/refraction maps.
+#### Go time
+[unity docs reference](https://docs.unity3d.com/Manual/AssetPackagesCreate.html)
+
+![export package settings](https://docs.unity3d.com/uploads/Main/ExportPackageDialog.png)
+
+I don't think you have to do this, but you should look through all the dropdowns here. If any of them contain only .cs or .dll files then you don't need to include them.
+
+### Importing into another project (presumably your mod project)
+[unity docs reference](https://docs.unity3d.com/Manual/AssetPackagesImport.html)
+
+![import package settings](https://docs.unity3d.com/uploads/Main/CustomPackageInstallDialog.png)
+
+Just drag the .unitypackage file into your project and click `Import`.
+
