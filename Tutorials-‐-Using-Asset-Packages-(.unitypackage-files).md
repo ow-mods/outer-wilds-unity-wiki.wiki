@@ -4,9 +4,7 @@ Check the [Unity Docs](https://docs.unity3d.com/Manual/AssetPackages.html) for m
 
 This is how you bring content from unity project to unity project (e.g. from your game rip to your mod project)
 
-You should prefer this over manually copying files because it'll automatically include dependencies (
-
-###### TODO rewrite this better and add images
+You should prefer this over manually copying files because it'll automatically include dependencies (e.g. exporting a Material will include any textures used).
 
 ### Exporting from one project (presumably your game rip)
 
