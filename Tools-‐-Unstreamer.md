@@ -12,7 +12,7 @@ Select the object you want to unstream, and then go to `Tools > Unstream > All F
 
 ## For whole planets
 
-the `All`/`Textures For Handles Under Selected` buttons can miss a few textures, leaving them low-quality, which may be undesireable. The only way around this is to unstream textures for the entire planet.\
+The `All`/`Textures For Handles Under Selected` buttons can miss a few textures, leaving them low-quality, which may be undesireable. The only way around this is to unstream textures for the entire planet.\
 You can do this by selecting the desired planet body (or `SolarSystemRoot` for all planets) and clicking `Tools > Unstream > Textures For Groups Under Selected`. This may take some time, as it unstreams every texture for the planet/all planets.\
 You can then use the `All`/`Meshes For Handles Under Selected` buttons as normal.
 
