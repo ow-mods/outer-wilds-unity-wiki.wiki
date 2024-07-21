@@ -8,7 +8,7 @@ There are a few ways this can happen.
 Go to Visuals > Edit Scene View.\
 This is supposed to run automatically, but every so often it doesn't.
 
-## Everything is grey/white, and I see no textures other than ambient occlusion and other post processing effects
+## Everything is black/grey/white, and/or I see no textures other than ambient occlusion and other post processing effects
 I have no idea why this happens, and it seems to happen for everyone but myself (JohnCorby).\
 Simply open any scene (including the scene you're already in) and it will go away. Thank pikpik_carrot for finding that solution.
 
