@@ -26,8 +26,8 @@ For more on how events work in C#, check out the official MSDN documentation:
 * [Events (C# Programming Guide)](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/)
 * [How to subscribe to and unsubscribe from events (C# Programming Guide)](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/how-to-subscribe-to-and-unsubscribe-from-events)
 
-> [!WARNING]
-> Prefer using C# events, OWEvent, or UnityEvent over this.\
+> [!CAUTION]
+> Prefer using C# events, OWEvent, or UnityEvent over GlobalMessenger.\
 > It's very easy to have a typo in the message name, or have the wrong number/type of arguments.\
 > These will cause your messages to **fail silently and do nothing** instead of throwing an error on build.
 
