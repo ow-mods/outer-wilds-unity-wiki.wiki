@@ -1,5 +1,7 @@
 [unity docs reference](https://docs.unity3d.com/Packages/com.unity.assetbundlebrowser@1.7/manual/index.html)
 
+[silly tutorial video reference](https://www.youtube.com/watch?v=n9G7rHHhHGk&t=1176s)
+
 # How to export into a bundle
 
 1. Drag your prefab into the left side of the Configure window and create a bundle with it.\
