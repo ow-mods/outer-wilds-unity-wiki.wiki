@@ -2,7 +2,7 @@ The game uses a dynamic loading system to save memory and performance. This mean
 
 This tool undoes this dynamic process, permanently baking the assets into the scenes/prefabs/materials. This is useful for when you want these assets in your own projects.
 
-All of these processes are fully undo-able with ctrl-z.
+Everything in this tool is fully undo-able with ctrl-z.
 
 # The tool
 
