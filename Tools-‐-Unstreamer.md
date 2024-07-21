@@ -14,6 +14,6 @@ Select the top-level object in the prefab, and then go to `Tools > Unstream > Al
 
 the `All/Textures For Handles Under Selected` buttons can miss a few textures, leaving them low-quality, which may be undesireable. The only way around this is to unstream textures for the entire planet.\
 You can do this by selecting the desired planet body (or `SolarSystemRoot` for all planets) and clicking `Tools > Unstream >Textures For Groups Under Selected`. This may take some time, as it unstreams every texture for the planet/all planets.\
-You can then use the `All For Handles Under Selected` button as normal.
+You can then use the `All/Meshes For Handles Under Selected` buttons as normal.
 
 This only fixes a few textures (e.g. the murals in the campfire houses in the Stranger), so it's not the end of the world if you don't do this.
