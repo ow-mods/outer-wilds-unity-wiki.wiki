@@ -1,1 +1,1 @@
-###### TODO write
+###### etherpod, please write docs for this at some point, since you made the tool
