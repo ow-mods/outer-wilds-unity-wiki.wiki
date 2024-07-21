@@ -6,7 +6,7 @@ All of these processes are fully undo-able with ctrl-z.
 
 # The tool
 
-## For prefabs
+## For individual props (like in prefabs)
 
 Select the top-level object in the prefab, and then go to `Tools > Unstream > All For Handles Under Selected`. If you only want meshes or textures (instead of both) to be unstreamed, use the buttons for those instead.
 
