@@ -8,7 +8,7 @@ All of these processes are fully undo-able with ctrl-z.
 
 ## For individual objects
 
-Select the object you want to unstream, and then go to `Tools > Unstream > All For Handles Under Selected`. If you only want meshes or textures (instead of both) to be unstreamed, use the buttons for those instead.
+Select the object you want to unstream, and then go to `Tools > Unstream > All For Handles Under Selected`. If you only want meshes or textures (instead of both) to be unstreamed (e.g. to save memory and loading time), use the buttons for those instead.
 
 ## For whole planets
 
