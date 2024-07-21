@@ -6,9 +6,9 @@ All of these processes are fully undo-able with ctrl-z.
 
 # The tool
 
-## For individual props (like in prefabs)
+## For individual objects
 
-Select the top-level object in the prefab, and then go to `Tools > Unstream > All For Handles Under Selected`. If you only want meshes or textures (instead of both) to be unstreamed, use the buttons for those instead.
+Select the object you want to unstream, and then go to `Tools > Unstream > All For Handles Under Selected`. If you only want meshes or textures (instead of both) to be unstreamed, use the buttons for those instead.
 
 ## For whole planets
 
