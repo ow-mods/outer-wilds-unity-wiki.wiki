@@ -1,4 +1,4 @@
-The game uses a dynamic loading system to save memory and performance. This means assets (specifically, high-quality meshes and textures) do not exist in the scene are have to be loaded through this separate mechanism.
+The game uses a dynamic loading system to save memory and performance. This means assets (specifically, high-quality meshes and textures) do not exist in scenes/prefabs/materials are have to be loaded through this separate mechanism.
 
 This tool undoes this dynamic process, permanently baking the assets into the scenes/prefabs/materials. This is useful for when you want these assets in your own projects.
 
