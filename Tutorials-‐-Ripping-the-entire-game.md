@@ -8,4 +8,4 @@ Requires [outer-wilds-unity-assets](https://github.com/ow-mods/outer-wilds-unity
 1. Create a backup of `Assets/Shader` and `Assets/Resources/shaders`, as script errors can lead to corruption of shaders.
 1. Open `ExportedProject` in [Unity 2019.4.39f1](https://unity.com/releases/editor/whats-new/2019.4.39).
 1. If you want to see streamed things, go to `Window > Outer Wilds > Streaming Mesh Manager` or `Tools > Load All Streaming Bundles`.\
-See also the [more permanent unstreamer](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Unstreamer)
+See also the [more permanent unstreamer](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Unstreamer).
