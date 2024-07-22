@@ -14,7 +14,7 @@ Simply open any scene (including the scene you're already in) and it will go awa
 
 ## Everything is white or multi-colored.
 ![image](https://github.com/user-attachments/assets/1f5e7c6a-3b7d-4d51-8528-dd012f6d7f49)\
-Check that this says Shaded instead of Vertex Color.
+Check that this says `Shaded` instead of `Vertex Color`.
 
 ## Everything is still black
 I have seen 1 person who has had this problem. Fixing it meant sacrificing accurate visuals.\
