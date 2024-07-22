@@ -12,6 +12,10 @@ This is supposed to run automatically, but every so often it doesn't.
 I have no idea why this happens, and it seems to happen for everyone but myself (JohnCorby).\
 Simply open any scene (including the scene you're already in) and it will go away. Thank pikpik_carrot for finding that solution.
 
+## Everything is white or multi-colored.
+![image](https://github.com/user-attachments/assets/1f5e7c6a-3b7d-4d51-8528-dd012f6d7f49)
+Check that this says Shaded instead of Vertex Color.
+
 ## Everything is still black
 I have seen 1 person who has had this problem. Fixing it meant sacrificing accurate visuals.\
 Go to Edit > Project Settings > Graphics and change `Deferred` from `Custom shader` to `Built-in shader`. It will make me sad but should fix that problem.
