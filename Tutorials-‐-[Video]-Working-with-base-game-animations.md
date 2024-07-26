@@ -1,0 +1,1 @@
+This video works with owlks/inhabitants, but also applies to any other base game character, or even your own animations.
