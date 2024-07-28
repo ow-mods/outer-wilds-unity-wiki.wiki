@@ -41,7 +41,7 @@ Removes any prefabs that may be floating after generation.
    <img src="https://github.com/user-attachments/assets/18c3c467-ba11-4c67-8a8b-ec39d9937a17" width=300>
 </kbd>
 
-_Left: Disabled - Right: Enabled_
+_Image 1: Disabled - Image 2: Enabled_
 
 When generating, the tool will attempt to snap the prefabs down to the nearest collider (this can be disabled by giving the spawn area no height). If any prefabs are unable to snap to a collider, they will be left floating, which may be an undesired outcome.
 
@@ -56,7 +56,7 @@ Specifies whether the tool should try to avoid overlapping prefabs on top of eac
    <img src="https://github.com/user-attachments/assets/686e4970-b35a-4995-9888-90aed2056265" width=300>
 </kbd>
 
-_Left: Disabled - Right: Enabled_
+_Image 1: Disabled - Image 2: Enabled_
 
 This works by moving each prefab away from other prefabs that are close to it, resulting in a more spread-out generation. This is not 100% effective, as it may not help or make many changes.
 
