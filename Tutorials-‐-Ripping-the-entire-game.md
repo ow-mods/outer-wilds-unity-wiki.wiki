@@ -8,7 +8,7 @@ Requires [outer-wilds-unity-assets](https://github.com/ow-mods/outer-wilds-unity
 1. Create a backup of `Assets/Shader` and `Assets/Resources/shaders`, as script errors can lead to corruption of shaders.
 1. Open `ExportedProject` in [Unity 2019.4.39f1](https://unity.com/releases/editor/whats-new/2019.4.39). The `Scenes` folder has all the levels of the game. You'll probably want `SolarSystem`.
 1. If you want to see planets, you have 2 options:
-    1. Go to `Window > Outer Wilds > Streaming Mesh Manager` or `Tools > Load All Streaming Bundles`.\
+    1. Go to `Tools/Unstreamer/(Non-Persistent) Load All Streaming Bundles` or `Tools > Unstreamer > (Non-Persistent) Streaming Mesh Manager`.\
 This will show high-quality meshes but not high-quality textures, and does not persist when reloading the scene.
     1. Use the [unstreamer](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Unstreamer).\
 This will persist when reloading the scene, and can also (optionally) show high-quality textures, at the cost of taking more time.
