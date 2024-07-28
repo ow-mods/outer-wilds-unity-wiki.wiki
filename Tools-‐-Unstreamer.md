@@ -1,6 +1,6 @@
 The game uses a dynamic loading system to save memory and performance. This means assets (specifically, high-quality meshes and textures) do not exist in scenes/prefabs/materials are have to be loaded through this separate mechanism.
 
-This tool undoes this dynamic process, permanently baking the assets into the scenes/prefabs/materials. This is useful for when you want these assets in your own projects.
+This tool undoes this dynamic process, permanently baking the assets into the scenes/prefabs/materials. This is useful for when you want these assets in your own projects, or in [modelling software](https://docs.unity3d.com/Packages/com.unity.formats.fbx@5.1/manual/export-gameobjects.html).
 
 Everything in this tool is fully undo-able with ctrl-z.
 
