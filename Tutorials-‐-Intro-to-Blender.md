@@ -1,6 +1,6 @@
 # Background Info
 
-### This is my first tutorial, it will be most likely missing out on info you want since I'm not sure of your skill level (https://xkcd.com/2501/) A more reliable option would just be the donut tutorial. Also this tutorial is based on 4.2 but 4.0 or above is fine
+Note : This is my first tutorial, it will be most likely missing out on info you want since I'm not sure of your skill level (https://xkcd.com/2501/) A more reliable option would just be the donut tutorial. Also this tutorial is based on 4.2 but 4.0 or above is fine
 
 While the majority of projects won't require anything custom since New Horizons or the Kits in the Unity-Assets repo, Sometimes you'll be needing planets with caves, custom items, etc. This will lead to needing a modeler to assist you, but if Etherpod finally snaps, you wish to work alone, or whatever reason you will need to learn any sort of 3D software, while stuff like Houdini, Maya, and ZBrush exist they are better suited for different purposes and also cost money yuck!!!
 
