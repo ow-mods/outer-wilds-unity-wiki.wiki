@@ -2,7 +2,7 @@
 
 Note : This is my first tutorial, it will be most likely missing out on info you want since I'm not sure of your skill level ([xkcd 2501](https://xkcd.com/2501/)) A more reliable option would just be the [donut tutorial](https://www.youtube.com/watch?v=B0J27sf9N1Y&list=PLjEaoINr3zgEPv5y--4MKpciLaoQYZB1Z). Also this tutorial is based on 4.2 but 4.0 or above is fine
 
-# Terminology
+## Terminology
 - Vertex/Vertices - A point in space
 - Edge - A line connecting two Vertices
 - Face - A polygon connecting two or more Edges
@@ -43,3 +43,6 @@ The Layout workspace functions as a homepage for Blender. You can select objects
 
 ## Modeling
 The Modeling workspace is used when you wish to directly modify the shape and topology of your model. Your toolbar contains an array of tools which you can hover your mouse over to read their descriptions. You can select them by _Left-clicking_ them, selecting the _Vertices_, _Edges_, or _Faces_ you wish to edit, and then holding _Left-Click_ on the gizmo shown. You can hold _Left-Click_ on any tool selection that has a small gray arrow in the bottom-right of their box allowing you to select different versions of their tool like Extrude Along Normals on the Extrude Tool. Each Tool also contain their own settings which can be modified in the top-left of your screen to have your settings persist, or if you wish to apply it once, you can use the tool on your selection and modify your actions in a menu in the bottom-left
+
+## Sculpting
+The Sculpting workspace
