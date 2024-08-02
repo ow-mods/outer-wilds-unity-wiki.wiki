@@ -2,6 +2,12 @@
 
 Note : This is my first tutorial, it will be most likely missing out on info you want since I'm not sure of your skill level ([xkcd 2501](https://xkcd.com/2501/)) A more reliable option would just be the [donut tutorial](https://www.youtube.com/watch?v=B0J27sf9N1Y&list=PLjEaoINr3zgEPv5y--4MKpciLaoQYZB1Z). Also this tutorial is based on 4.2 but 4.0 or above is fine
 
+# Terminology
+- Vertex/Vertices - A point in space
+- Edge - A line connecting two Vertices
+- Face - A polygon connecting two or more Edges
+- Normal - A Vector pointing perpendicular outwards from its associated geometry
+
 While the majority of projects won't require anything custom since New Horizons or the Kits in the Unity-Assets repo, Sometimes you'll be needing planets with caves, custom items, etc. This will lead to needing a modeler to assist you, but if Etherpod finally snaps, you wish to work alone, or whatever reason you will need to learn any sort of 3D software, while stuff like Houdini, Maya, and ZBrush exist they are better suited for different purposes and also cost money yuck!!!
 
 A great option however is Blender, it's free, easy to learn, and has everything possible that you would want, neatly sorted into its own sections. While it looks scary at first to everyone who looks at it, its much more intuitive compared to other software. You can imagine it like Python compared to C#
@@ -22,9 +28,18 @@ Don't Worry about Add-ons for now they won't be needed and can confuse you at th
 ![blender ui](https://github.com/user-attachments/assets/e8726540-1f0f-440d-80a0-b0fdcab9bd0d)
 
 A Few things not mentioned in the image are
-- Clicking the points on the Orbit makes you view from that axis in Orthographic Mod
-- Holding Middle-click allows you to orbit the camera without having to hold the Orbit
+- _Left-Clicking_ the points on the Orbit makes you view from that axis in Orthographic Mod
+- Holding _Middle-click_ allows you to orbit the camera without having to hold the Orbit
 - You can hide objects from View by clicking the Eye besides them in the hierarchy menu and hide them in the render by clicking the camera
-- Right-clicking in the Viewport brings up the Context Panel 
-- Pressing N or clicking on the Arrow on the left of the hierarchy menu brings up yet another menu
+- _Right-clicking_ in the Viewport brings up the Context Panel 
+- Pressing _N_ or _Left-Clicking_ on the Arrow on the left of the hierarchy menu brings up yet another menu
 - The small middle panel on the top allows you the edit the reference frame of your transforms, toggle Proportional Editing, or Vertex snapping
+
+# Workspace Explanations
+This section is to introduce the different sections of Blender, although this won't go over every part such as Compositing or Animation
+
+## Layout
+The Layout workspace functions as a homepage for Blender. You can select objects to move, rotate, or scale them by using the tools on the left or changing your selected object's values in the Properties menu in the Object tab. Other tabs in this menu allow you to add modifiers, physics, constraints, etc.
+
+## Modeling
+The Modeling workspace is used when you wish to directly modify the shape and topology of your model. Your toolbar contains an array of tools which you can hover your mouse over to read their descriptions. You can select them by _Left-clicking_ them, selecting the _Vertices_, _Edges_, or _Faces_ you wish to edit, and then holding _Left-Click_ on the gizmo shown. You can hold _Left-Click_ on any tool selection that has a small gray arrow in the bottom-right of their box allowing you to select different versions of their tool like Extrude Along Normals on the Extrude Tool. Each Tool also contain their own settings which can be modified in the top-left of your screen to have your settings persist, or if you wish to apply it once, you can use the tool on your selection and modify your actions in a menu in the bottom-left
