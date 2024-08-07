@@ -6,7 +6,7 @@ Note : This is my first tutorial, it will be most likely missing out on info you
 - Vertex/Vertices - A point in space
 - Edge - A line connecting two Vertices
 - Face - A polygon connecting two or more Edges
-- Normal - A Vector pointing perpendicular outwards from its associated geometry
+- Normal - A vector pointing perpendicular outwards from its associated geometry
 
 While the majority of projects won't require anything custom since New Horizons or the Kits in the Unity-Assets repo, Sometimes you'll be needing planets with caves, custom items, etc. This will lead to needing a modeler to assist you, but if Etherpod finally snaps, you wish to work alone, or whatever reason you will need to learn any sort of 3D software, while stuff like Houdini, Maya, and ZBrush exist they are better suited for different purposes and also cost money yuck!!!
 
@@ -42,7 +42,7 @@ This section is to introduce the different sections of Blender, although this wo
 The Layout workspace functions as a homepage for Blender. You can select objects to move, rotate, or scale them by using the tools on the left or changing your selected object's values in the Properties menu in the Object tab. Other tabs in this menu allow you to add modifiers, physics, constraints, etc.
 
 ## Modeling
-The Modeling workspace is used when you wish to directly modify the shape and topology of your model. Your toolbar contains an array of tools which you can hover your mouse over to read their descriptions. You can select them by _Left-clicking_ them, selecting the _Vertices_, _Edges_, or _Faces_ you wish to edit, and then holding _Left-Click_ on the gizmo shown. You can hold _Left-Click_ on any tool selection that has a small gray arrow in the bottom-right of their box allowing you to select different versions of their tool like Extrude Along Normals on the Extrude Tool. Each Tool also contain their own settings which can be modified in the top-left of your screen to have your settings persist, or if you wish to apply it once, you can use the tool on your selection and modify your actions in a menu in the bottom-left
+The Modeling workspace is used when you wish to directly modify the shape and topology of your model. Your Toolbar contains an array of tools which you can hover your mouse over to read their descriptions. You can select them by _Left-clicking_ them, selecting the _Vertices_, _Edges_, or _Faces_ you wish to edit, and then holding _Left-Click_ on the gizmo shown. You can hold _Left-Click_ on any tool selection that has a small gray arrow in the bottom-right of their box allowing you to select different versions of their tool like Extrude Along Normals on the Extrude Tool. Each Tool also contain their own settings which can be modified in the top-left of your screen to have your settings persist, or if you wish to apply it once, you can use the tool on your selection and modify your actions in a menu in the bottom-left
 
 ## Sculpting
-The Sculpting workspace
+The Sculpting workspace is used similar to the Modeling tab, however sculpting is used more for non rigid models such as a person's face or to make the shape of something like the volume a mountain range would take up. Other differences include being able to switch between the brush adding or subtracting volume, a massive variety of options in your Toolbar, Brush settings can be found in the top-left or in the Properties menu in the Tool tab. Another thing to mention is you need a lot of geometry or Dynatop which automatically subdivides your model in order to properly sculpt your model
