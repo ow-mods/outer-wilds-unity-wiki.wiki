@@ -15,6 +15,8 @@ A great option however is Blender, it's free, easy to learn, and has everything 
 ## Installation
 You can either download any version of Blender on their official website here ([Blender Website](https://www.blender.org/download/)) or if you wish to have it automatically update for you can install it on steam ([Steam Download](https://store.steampowered.com/app/365670/Blender/)) however on updating it will uninstall all your addons and reset your preferences.
 
+If you installed it through Steam, you may find it annoying that Blender opens Steam before running. To disable this, find Blender in your Steam library and click the gear icon on the right, then under "Manage" there should be an option to "Browse local files". Click that and find the file called `blender-launcher.exe`, then right click it and either pin it to your taskbar or pin it to Start. You can use this to open Blender now, which will skip opening Steam and still auto-update, but doing it this way won't count towards your playtime on Steam.
+
 ## Startup
 Upon opening blender you will be greeted with a slash screen which you can click off to remove and your default starting file, before you start freaking out at all the possible choices you can make, click on _Edit_ on the top left of your screen, click _Preferences_ > _System_, If you have a powerful GPU then it should be the only one selected, if your CPU can keep up though have both selected, selecting your render option should go as below
 - Cuda: Non RTX Nvida GPUs
