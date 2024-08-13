@@ -5,7 +5,7 @@
 5. In editor, open the profiler (Window > Analysis > Profiler, or the keyboard shortcut Ctrl + 7). When you start the game, the profiler should automatically connect
 ### Notes
 - Having `Deep Profile` enabled will reduce performance but show all scripts timings rather than just some of them
-- If you replaced `mono-2.0-bdwgc.dll` to get line numbers, you'll have to undo that (by replacing it with the original or verifying game files if you don't have the original) or else your game will not launch
+- If you replaced `mono-2.0-bdwgc.dll` to get line numbers, you'll have to undo that (by replacing it with the original or verifying game files if you don't have the original) or else **your game will not launch**
 - To reconnect after closing the Unity Editor, you'll need to manually select your player in the Profiler. On the top left of the Profiler, to the right of the Profiler Modules drop-down, is another drop-down for the source. When your game is running, you should have Play Mode, Editor Mode, and a third source that is your game, which you'll want to select. If it's not there, you have to rebuild and copy `boot.config` into your game files.
 - If the `GPU Usage` profiler module doesn't work, you may have to go into `boot.config` and change `gfx-enable-gfx-jobs` and `gfx-enable-native-gfx-jobs` to 0
 ---
