@@ -3,11 +3,11 @@ Requires [outer-wilds-unity-assets](https://github.com/ow-mods/outer-wilds-unity
 1. Download [the latest version of AssetRipper](https://github.com/AssetRipper/AssetRipper/releases/latest).\
 Scroll down on that page a bit to see the zip files under Assets. You probably want the win_x64, assuming you're using Windows.
 1. In `View > Settings`, change `Shader Export Format` to `Yaml Asset`. Leave all other settings at defaults.\
-Click `Save` at the bottom to save the settings. You can Save Settings to Disk if you don't want to have to change this every time you open AssetRipper.
+Click `Save` at the bottom to save the settings. You can save the settings to disk if you don't want to have to change this every time you open AssetRipper.
 1. In `View > Configuration Files`, go to `EngineResourceData` and load a file that only has `{}` in it.\
 You can just create this file yourself in notepad or something, the file name does not matter.
 1. Go to `File > Open Folder` and select the game folder (e.g. `C:\Program Files (x86)\Steam\steamapps\common\Outer Wilds`)
-1. Go to `Export > Export All Files`.
+1. Go to `View > Commands`, select a folder, and click `Export Unity Project`.
 1. Delete `Scripts`, `Plugins`, and `Editor` in `Assets`. Delete `Packages` in `ExportedProject`.
 1. From outer-wilds-unity-assets, put `Assembly-CSharp`, `Dlls`, `Plugins`, and `Editor` into `Assets`. Put `Packages` into `ExportedProject`.
 1. Create a backup of `Assets/Shader` and `Assets/Resources/shaders`, as script errors can lead to corruption of shaders.
