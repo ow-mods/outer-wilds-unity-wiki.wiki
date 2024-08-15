@@ -1,7 +1,9 @@
 Requires [outer-wilds-unity-assets](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki#outer-wilds-unity-assets) and 27.4 GB of free disk space
 
-1. Download [this specific version of AssetRipper](https://github.com/AssetRipper/AssetRipper/releases/0.3.4.0).
-1. Change `Shader Export Format` to `Yaml Asset` and check `Ignore Engine Assets`. Leave all other settings at defaults.
+1. Download [the latest version of AssetRipper](https://github.com/AssetRipper/AssetRipper/releases/latest).
+1. In `View > Settings`, change `Shader Export Format` to `Yaml Asset`. Leave all other settings at defaults.
+1. In `View > Configuration Files`, go to `EngineResourceData` and load a file that only has `{}` in it. You can just create this file yourself in notepad or something.
+1. Go to `File > Open Folder` and select the game folder (e.g. `C:\Program Files (x86)\Steam\steamapps\common\Outer Wilds`)
 1. Open and export the entire game.
 1. Delete `Scripts`, `Plugins`, and `Editor` in `Assets`. Delete `Packages` in `ExportedProject`.
 1. From outer-wilds-unity-assets, put `Assembly-CSharp`, `Dlls`, `Plugins`, and `Editor` into `Assets`. Put `Packages` into `ExportedProject`.
