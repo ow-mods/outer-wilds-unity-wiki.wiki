@@ -7,7 +7,7 @@ Click `Save` at the bottom to save the settings. You can Save Settings to Disk i
 1. In `View > Configuration Files`, go to `EngineResourceData` and load a file that only has `{}` in it.\
 You can just create this file yourself in notepad or something, the file name does not matter.
 1. Go to `File > Open Folder` and select the game folder (e.g. `C:\Program Files (x86)\Steam\steamapps\common\Outer Wilds`)
-1. Open and export the entire game.
+1. Go to `Export > Export All Files`.
 1. Delete `Scripts`, `Plugins`, and `Editor` in `Assets`. Delete `Packages` in `ExportedProject`.
 1. From outer-wilds-unity-assets, put `Assembly-CSharp`, `Dlls`, `Plugins`, and `Editor` into `Assets`. Put `Packages` into `ExportedProject`.
 1. Create a backup of `Assets/Shader` and `Assets/Resources/shaders`, as script errors can lead to corruption of shaders.
