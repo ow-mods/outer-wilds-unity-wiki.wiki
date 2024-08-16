@@ -3,7 +3,7 @@ These dumb birds are dumb and you will HATE THEM
 # Owlk AI
 
 ## Owlk cannot grab bug fix
-If you encounter a bug where an Owlk trying to grab you can't go into the death animation, you can fix it by going into unityproject\Assets\AnimationClip\Ghostbird_Grab_v2.anim to look for "attribute: typetree_0x7C5B3F5D_htUIriJ" and changing it to "attribute: GrabWindow".
+If you encounter a bug where an Owlk trying to grab you can't go into the death animation, you can fix it by opening the text file `ExportProject\Assets\AnimationClip\Ghostbird_Grab_v2.anim` to look for "attribute: typetree_0x7C5B3F5D_htUIriJ" and changing it to "attribute: GrabWindow".
 
 ## Need to Know Vocabulary
 
