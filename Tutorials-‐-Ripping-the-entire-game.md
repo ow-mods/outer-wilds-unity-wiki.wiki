@@ -1,7 +1,7 @@
 Requires [outer-wilds-unity-assets](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki#outer-wilds-unity-assets) and 27.4 GB of free disk space
 
 1. Download [the latest version of AssetRipper](https://github.com/AssetRipper/AssetRipper/releases/latest).\
-Scroll down on that page a bit to see the zip files under Assets. You probably want the win_x64, assuming you're using Windows.
+Scroll down on that page a bit to see the zip files under Assets. You probably want the `win_x64` one, assuming you're using Windows.
 1. In `View > Settings`, change `Shader Export Format` to `Yaml Asset`. Leave all other settings at defaults.\
 Click `Save` at the bottom to save the settings. You can save the settings to disk if you don't want to have to change this every time you open AssetRipper.
 1. In `View > Configuration Files`, go to `EngineResourceData` and select a file with `{"DefaultResources":{},"ExtraResources":{}}` in it.\
