@@ -4,7 +4,7 @@ Requires [outer-wilds-unity-assets](https://github.com/ow-mods/outer-wilds-unity
 Scroll down on that page a bit to see the zip files under Assets. You probably want the win_x64, assuming you're using Windows.
 1. In `View > Settings`, change `Shader Export Format` to `Yaml Asset`. Leave all other settings at defaults.\
 Click `Save` at the bottom to save the settings. You can save the settings to disk if you don't want to have to change this every time you open AssetRipper.
-1. In `View > Configuration Files`, go to `EngineResourceData` and an empty text file into it.
+1. In `View > Configuration Files`, go to `EngineResourceData` and select a file with `{"DefaultResources":{},"ExtraResources":{}` in it.
 You can just create this file yourself in notepad or something, the file name does not matter.
 1. Go to `File > Open Folder` and select the game folder (e.g. `C:\Program Files (x86)\Steam\steamapps\common\Outer Wilds`)
 1. Go to `View > Commands`, select a folder, and click `Export Unity Project`.
