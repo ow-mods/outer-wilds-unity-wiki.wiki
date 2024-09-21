@@ -54,7 +54,7 @@ Switch to the Layers tab and click the Cog by the Base Layer. Turn on IK Pass, w
 
 ## Making Head Tracking Work
 
-Create a shape in front of the character. Mobius typically uses a Box Shape rotated 45 degrees. It should intersect the character. Give it an OW Trigger Volume.
+Create a shape in front of the character. Mobius typically uses a Box Shape rotated 45 degrees. It should intersect the character. Give it an [OW Trigger Volume](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Volumes-%E2%80%90-Trigger-volumes).
 
 ![image](https://github.com/user-attachments/assets/0c7fcdcd-ec2d-4478-abfe-6a7cdcdf5f4a)
 
@@ -79,6 +79,6 @@ The most likely reason it's not working is that a step was missed. Make sure:
 * The Avatar is assigned to the Animator component
 * The Animator Controller has IK Pass turned on for its Base Layer
 * The Character Anim Controller component is on the same GameObject as the Animator component, and has its settings properly set
-* The Character Anim Controller has its Player Tracking Zone to a GameObject that both has a shape and an OW Trigger Volume
+* The Character Anim Controller has its Player Tracking Zone to a GameObject that both has a shape and an [OW Trigger Volume](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Volumes-%E2%80%90-Trigger-volumes)
 
 If these are all set, try putting a base game Hearthian animation in your Animator Controller (and set it as the Base Layer default animation). If the animation doesn't play, then your rig is likely corrupt and you'll have to remake it. If you're using Blender, you should use Rigify to generate your rig.
