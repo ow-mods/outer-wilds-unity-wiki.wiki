@@ -78,7 +78,7 @@ The most likely reason it's not working is that a step was missed. Make sure:
 * The rig is set as Humanoid
 * The Avatar is assigned to the Animator component
 * The Animator Controller has IK Pass turned on for its Base Layer
-* The Character Anim Controller component is not on the same GameObject as the Animator component, or it doesn't have its settings set
-* The Character Anim Controller does not have its Player Tracking Zone to a GameObject that both has a shape and an OW Trigger Volume
+* The Character Anim Controller component is on the same GameObject as the Animator component, and has its settings properly set
+* The Character Anim Controller has its Player Tracking Zone to a GameObject that both has a shape and an OW Trigger Volume
 
 If these are all set, try putting a base game Hearthian animation in your Animator Controller (and set it as the Base Layer default animation). If the animation doesn't play, then your rig is likely corrupt and you'll have to remake it. If you're using Blender, you should use Rigify to generate your rig.
