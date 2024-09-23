@@ -1,6 +1,6 @@
 # TL;DR
 
-Your shadows don't appear when far away. Put a ProxyShadowCaster on each renderer or a ProxyShadowCasterGroup on a parent GameObject. Your shadows now appear when far away.
+Your shadows don't appear when far away. Put a `ProxyShadowCaster` on each Renderer or a `ProxyShadowCasterGroup` on a parent GameObject. Your shadows now appear when far away.
 
 # Details and thorough usage
 
