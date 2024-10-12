@@ -87,7 +87,92 @@ For example, I could do `G` and then  `Z` to move my object up or down, or I cou
 
 To delete an object, first select it, then press `X` or `Delete` (`Backspace` will not work).
 
-To create a new object, press `Shift + A`, then expand the _Mesh_ section and click one of the options. Clicking _Cube_ will create another default cube.
+To create a new object, press `Shift + A`, then expand the _Mesh_ section and click one of the options. Clicking _Cube_ will create another default cube. You can also choose any of the other options, which will add different types of objects to the scene.
+
+To duplicate an object, press `Shift + D`. The duplicated object will automatically enter Move mode, but if you want it in the same place as the last object you can just press `Right Click`.
+
+# Want some practice?
+If you're new to Blender and are just now learning all of these controls, try messing around with them. Add some new cubes to the scene, maybe some spheres as well. Maybe move them around a bit, make them super big or something. Try and make something that resembles a real-world object. And make sure you know the camera movement controls.
+
+## Object Mode vs. Edit Mode
+Sure, you know how to make big cubes and cylinders and such. But how in the world do those become such complex objects?
+
+Object Mode lets you select entire objects and make changes to them. Edit Mode, however, lets you change the actual shape of the objects. This is done by manipulating the geometry of the objects, which consists of Vertices, Edges, and Faces (these are all defined at the top of the page).
+
+To open Edit Mode, select an object and press `Tab`, or select an object and open the Modeling tab at the top of the Blender screen.
+
+## Edit Mode
+When in Edit Mode, you have 3 ways of changing the geometry of the object; manipulating the Vertices, Edges, or Faces of the object. You can filter the selection to each of these by pressing `1` (Vertices), `2` (Edges), and `3` (Faces).
+
+Edges and Faces can be moved, rotated, or scaled. Vertices can only be moved as a point in space has no rotation or scale.
+
+When you're done making your changes, you can press `Tab` again to re-enter Object mode, or- if you're in the Modeling tab- you can open the Layout tab at the top of the Blender window.
+
+## Adding Geometry
+If you want your default cube to have a little more complexity, you can add more geometry to it. Here are the simplest ways of doing so:
+
+- `Shift + D` - Duplicates the selected geometry
+- `E` - Extrudes the selected geometry
+  - Extruding a Vertex will duplicate it and create an Edge between them
+  - Extruding an Edge will duplicate it and create a Face between them
+  - Extruding a Face will duplicate it and create new Faces on all of the sides
+- `I` - Inset the selected Face
+  - Only works on Faces
+  - Creates a smaller Face inside that is connected to the outside Face
+
+Here are some more complex ways of creating new geometry:
+
+- `Right Click > Subdivide` - Subdivides the selected geometry
+  - This can only be done on Edges or Faces
+  - Subdividing an Edge will split the Edge in half
+  - Subdividing a Face will split it into four parts
+- `J` _(two Vertices)_ - Joins the two Vertices if there is a path across a face between them
+- `F` - Creates a new piece of geometry
+  - Vertices _(2 selected)_ - Creates a new edge between the Vertices. This is not the same as using `J`, as the new edge will not be connected to any faces.
+  - Edges _(2 or more adjacent selected)_ - Creates a new face between the Edges. Useful if you have a hole in your geometry
+  - Faces - I don't really know how this one works, but it messes up your mesh
+- `K` - Enables the Knife tool
+  - Works by creating Edges on Faces like a connect-the-dots puzzle
+  - `Left Click` on a face to create a new point
+  - `Right Click` to get rid of the connection to the last point
+  - `Escape` to cancel
+  - `Space` to confirm and apply the changes
+  - Hold `Ctrl` to turn off snapping, as it normally snaps to nearby Edges or Vertices
+- `Ctrl + R` - Create a loop cut
+  - Works best on geometry made of square Faces
+  - Splits a ring of Faces by adding a loop of Edges
+  - Use the `Scroll Wheel` to increase the number of Edges added
+  - `Right Click` to cancel
+  - `Left Click` to confirm, then `Right Click` to leave it where it is or `Left Click` after moving it around to confirm its position
+- `B` - Bevel
+  - Sort of rounds out an Edge or the Edges of a Face
+  - Increase the number of bevels with `Scroll Wheel`
+  - `Right Click` to cancel
+
+90% of the time you will only need to inset Faces with `I` and extrude Faces with `E`.
+
+## Tips for Extruding
+- If you want to cancel, don't just press `Right Click`, as this will create overlapping geometry. Press `Right Click` or `Escape` to cancel the movement, then press `Ctrl + Z` to undo the extrusion.
+- You can extrude faces inwards as well as outwards. Extruding a face inwards will create a sort of hole.
+- Extrude a Face, cancel it, then scale up the Face and extrude again to create a cool outcrop sort of thing.
+- Press one of the axis keys (`X`, `Y`, `Z`) to override the default extrusion direction.
+- If you're trying to extrude multiple faces at once, try doing `Alt + E` then _Extrude Individual Faces_ to extrude each of them individually.
+- Use `Ctrl + Right Click` to extrude a piece of geometry to your cursor.
+
+## Removing Geometry
+Unlike Object Mode which just lets you delete objects, Edit Mode makes you pick from several forms of deletion.
+
+- Delete
+  - Vertex - Removes the selected Vertex and all connected Edges.
+  - Edge - Removes the selected Edge and all adjacent Faces.
+  - Face - Removes only the selected Face.
+- Dissolve
+  - Vertex - Removes the selected Vertex and all connected Edges, then attempts to join the affected faces.
+  - Edge - Removes the selected Edge and attempts to join the adjacent faces.
+  - Face _(multiple selected)_ - Attempts to join all of the selected faces at the edges where they meet.
+
+# More practice
+Try making a tower out of a default cube by insetting faces (`I`) and then extruding the smaller faces (`E`).
 
 ## UI Layout
 ![blender ui](https://github.com/user-attachments/assets/e8726540-1f0f-440d-80a0-b0fdcab9bd0d)
