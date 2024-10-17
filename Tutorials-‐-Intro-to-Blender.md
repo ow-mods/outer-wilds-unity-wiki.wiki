@@ -4,6 +4,7 @@ Note : This is my first tutorial, it will be most likely missing out on info you
 
 ## Terminology
 - Scene - The main big window that shows the large gray grid and all of your models.
+- `Ctrl` - A Windows key, this is `Command` on Mac.
 - Vertex/Vertices - A point in space. These are the most basic components of a mesh.
 - Edge - A line connecting two Vertices.
 - Face - A polygon connecting three or more Edges.
@@ -120,8 +121,15 @@ If you want your default cube to have a little more complexity, you can add more
   - Only works on Faces
   - Creates a smaller Face inside that is connected to the outside Face
 
-Here are some more complex ways of creating new geometry:
+## Tips for Extruding
+- If you want to cancel, don't just press `Right Click`, as this will create overlapping geometry. Press `Right Click` or `Escape` to cancel the movement, then press `Ctrl + Z` to undo the extrusion.
+- You can extrude faces inwards as well as outwards. Extruding a face inwards will create a sort of hole.
+- Extrude a Face, cancel it, then scale up the Face and extrude again to create a cool outcrop sort of thing.
+- Press one of the axis keys (`X`, `Y`, `Z`) to override the default extrusion direction.
+- If you're trying to extrude multiple faces at once, try doing `Alt + E` then _Extrude Individual Faces_ to extrude each of them individually.
+- Use `Ctrl + Right Click` to extrude a piece of geometry to your cursor.
 
+## Other Edit Mode Functions
 - `Right Click > Subdivide` - Subdivides the selected geometry
   - This can only be done on Edges or Faces
   - Subdividing an Edge will split the Edge in half
@@ -148,16 +156,12 @@ Here are some more complex ways of creating new geometry:
   - Sort of rounds out an Edge or the Edges of a Face
   - Increase the number of bevels with `Scroll Wheel`
   - `Right Click` to cancel
-
-90% of the time you will only need to inset Faces with `I` and extrude Faces with `E`.
-
-## Tips for Extruding
-- If you want to cancel, don't just press `Right Click`, as this will create overlapping geometry. Press `Right Click` or `Escape` to cancel the movement, then press `Ctrl + Z` to undo the extrusion.
-- You can extrude faces inwards as well as outwards. Extruding a face inwards will create a sort of hole.
-- Extrude a Face, cancel it, then scale up the Face and extrude again to create a cool outcrop sort of thing.
-- Press one of the axis keys (`X`, `Y`, `Z`) to override the default extrusion direction.
-- If you're trying to extrude multiple faces at once, try doing `Alt + E` then _Extrude Individual Faces_ to extrude each of them individually.
-- Use `Ctrl + Right Click` to extrude a piece of geometry to your cursor.
+- `O` - Enables Proportional Editing
+  - Any geometry that you move, scale, or rotate will apply the same transformation to the surrounding geometry
+  - Use `Scroll Wheel` while moving/rotating/scaling to increase or decrease the area of effect
+  - The button on-screen for this is on the top of the scene window next to the magnet button and looks like a target
+  - You can change the curve for the area of effect by clicking the dropdown next to the on-screen button
+    - The curve changes how much the surrounding geometry is affected
 
 ## Removing Geometry
 Unlike Object Mode which just lets you delete objects, Edit Mode makes you pick from several forms of deletion.
@@ -174,34 +178,70 @@ Unlike Object Mode which just lets you delete objects, Edit Mode makes you pick 
 # More practice
 Try making a tower out of a default cube by insetting faces (`I`) and then extruding the smaller faces (`E`).
 
-## UI Layout
-![blender ui](https://github.com/user-attachments/assets/e8726540-1f0f-440d-80a0-b0fdcab9bd0d)
+## Sculpt Mode
+Sculpt Mode is the primary way of making more detailed or organically shaped models. It lets you move the geometry of a model more easily with different brushes.
 
-A Few things not mentioned in the image are
-- _Left-Clicking_ the points on the Orbit makes you view from that axis in Orthographic Mod
-- Holding _Middle-click_ allows you to orbit the camera without having to hold the Orbit
-- You can hide objects from View by clicking the Eye besides them in the hierarchy menu and hide them in the render by clicking the camera
-- _Right-clicking_ in the Viewport brings up the Context Panel 
-- Pressing _N_ or _Left-Clicking_ on the Arrow on the left of the hierarchy menu brings up yet another menu
-- The small middle panel on the top allows you the edit the reference frame of your transforms, toggle Proportional Editing, or Vertex snapping
+To enable Sculpt Mode, select an object and click the Sculpting tab at the top.
 
-# Workspace Explanations
-This section is to introduce the different sections of Blender, although this won't go over every part such as Compositing or Animation
+**WARNING: Before sculpting an object, make sure you have reset the scale of the object** with `Ctrl + A > Scale`, and if you have any modifiers on the object, make sure you apply them.
 
-## Layout
-The Layout workspace functions as a homepage for Blender. You can select objects to move, rotate, or scale them by using the tools on the left or changing your selected object's values in the Properties menu in the Object tab. Other tabs in this menu allow you to add modifiers, physics, constraints, etc.
+## Sculpting Your Model
+Before sculpting your model, you need to make sure it has enough geometry. You can add geometry by going into Edit Mode, switching to Face mode (`3`), selecting all of the Faces with `A`, then using `Right Click > Subdivide` to add more geometry. If you know how to use modifiers, you can also just add a Subdivision Surface modifier to the object.
 
-## Modeling
-The Modeling workspace is used when you wish to directly modify the shape and topology of your model. Your Toolbar contains an array of tools which you can hover your mouse over to read their descriptions. You can select them by _Left-clicking_ them, selecting the _Vertices_, _Edges_, or _Faces_ you wish to edit, and then holding _Left-Click_ on the gizmo shown. You can hold _Left-Click_ on any tool selection that has a small gray arrow in the bottom-right of their box allowing you to select different versions of their tool like Extrude Along Normals on the Extrude Tool. Each Tool also contain their own settings which can be modified in the top-left of your screen to have your settings persist, or if you wish to apply it once, you can use the tool on your selection and modify your actions in a menu in the bottom-left
+Once your model has enough geometry (enough Faces), you can switch to Sculpt Mode.
 
-## Sculpting
-The Sculpting workspace is used similar to the Modeling tab, however sculpting is used more for non rigid models such as a person's face or to make the shape of something like the volume a mountain range would take up. Other differences include being able to switch between the brush adding or subtracting volume, a massive variety of options in your Toolbar, Brush settings can be found in the top-left or in the Properties menu in the Tool tab. Another thing to mention is you need a lot of geometry or Dynatop which automatically subdivides your model in order to properly sculpt your model
+Sculpting works by moving around the Vertices of your model with different brushes, which are all listed on the left. The default brush is the Draw brush, which- if you hold `Left Click` and drag it around on your model- will simply bring up the vertices within the blue circle, like you're clumping more geometry onto it.
 
-## Rendering
-Upon opening Blender, you will be greeted with a splash screen which you can click off to remove and your default starting file, before you start freaking out at all the possible choices you can make, click on _Edit_ on the top left of your screen, click _Preferences_ > _System_, If you have a powerful GPU then it should be the only one selected, if your CPU can keep up though have both selected, selecting your render option should go as below
-- Cuda: Non RTX Nvida GPUs
-- OpitX: RTX Nvida GPUs
-- HIP: AMD GPUs
-- OneAPI: Intel GPUs
+If you hold `Ctrl`, it will invert the brush. Usually this means that instead of making a mountain it will make a hole instead.
 
-Don't Worry about Add-ons for now they won't be needed and can confuse you at this moment. However you can still get them in _Get Extensions_, the ones I use is LoopTools and F2, you can also get Node Wrangler but I've never needed it. Go back to your default screen and select the Cube by clicking on it and then deleting it with _X_ or _Delete_
+To change the size of the brush, press `F` and move your mouse to the desired size. You can use `Left Click` to accept and `Right Click` to cancel the change.
+
+To change the strength of the brush (how much the geometry is affected), press `Shift + F` and follow the same process as with changing the size.
+
+## Common Brushes
+Along with whichever brush you currently have selected, you can quickly switch to the Smooth brush by holding `Shift` and dragging your mouse around. The Smooth brush will smooth out the geometry and usually shrinks it in the process.
+
+If the names of the brushes on the sidebar aren't visible, you can expand the sidebar by dragging from the right side of the sidebar.
+
+Some other brushes that I use in Sculpt Mode:
+- Blob
+  - Sort of a weaker version of Draw
+  - I prefer this over Draw for terrain modeling
+- Pinch
+  - Useful for creating sharp edges
+- Snake Hook
+  - Lets you drag around the geometry, similar to Proportional Editing
+  - Best used with a larger size and smaller movements
+- Flatten
+  - Self-explanatory
+- Multi-plane Scrape
+  - Can create some wacky geometry if you move it in circles
+
+## Dyntopo
+Instead of subdividing your cube 5 times before sculpting, you can enable Dyntopo on the top right of the scene, which will automatically create more geometry when you sculpt.
+
+**Make sure you have reset the scale and applied any modifiers before enabling Dyntopo!**
+
+If you expand the title, it will show you the settings.
+
+Detail Size controls how detailed you want the new geometry to be. Higher numbers will add more Faces when you sculpt.
+
+Refine Method is best kept as it is on Subdivide Collapse.
+
+"Detailing" is how it should change the amount of detail it adds. I only use two of these options:
+- Relative Detail
+  - This will increase the detail of the new geometry as you zoom in
+  - Can lead to some sections of the model having a ton of geometry while others are mostly empty, but this can be solved with a Decimate modifier
+- Constant Detail
+  - This will add the same amount of geometry regardless of how zoomed in you are
+  - Can lead to overall cleaner models but also makes it harder to add small details
+  - You can click the eye dropper next to the Detail Size setting and click somewhere on the model to set the Detail Size to the average of where you clicked
+
+# Sculpting Practice
+Make a cube and subdivide it so it has more geometry. Then, go into sculpt mode and try turning it into a mushroom. It's okay if you can't get a photorealistic impression of one; a blob with a stud sticking out on the bottom will do.
+
+Now, make another cube, but don't subdivide it this time. Instead, enable Dyntopo in the Sculpting tab. Make sure the Detail Size isn't too high, otherwise you might crash Blender. Then, try giving the cube a pair of horns (Snake Hook will be very helpful for this).
+
+Don't forget: you can invert the brush with `Ctrl` and you can switch to the Smooth brush by holding `Shift`.
+
+`// TODO - Add sculpting tips like affecting the other side of geometry`
