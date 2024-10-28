@@ -13,6 +13,9 @@ First, drag the desired GameObject from the `Hierarchy` tab to the `Project` tab
 
 You'll probably want to [unstream](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Unstreamer), as well as doing `Streetlights/Enable Colliders Under Selected` because many things in the rip have disabled colliders for some reason.\
 You may also want to move the stuff in your rip to a **uniquely named folder**. So the structure will be e.g. `Assets/JohnCorbyGameRip/Materials` instead of `Assets/Materials`. This way you won't conflict as much with other peoples' rips (since they'll have the same assets with different IDs, which can be overwritten and break things)
+> [!WARNING]
+> Move the stuff to a uniquely named folder AFTER unstreaming, and move it back when you're done.\
+> The unstreamer currently breaks if the assets are not in the location it expects. I'm planning on fixing this eventually.
 
 As a side note, unstreaming can help with modelling software, because then you can [export to an fbx file](https://docs.unity3d.com/Packages/com.unity.formats.fbx@5.1/manual/export-gameobjects.html) straight from the game.\
 ![fbx export settings](https://docs.unity3d.com/Packages/com.unity.formats.fbx@5.1/manual/images/FBXExporter_ExportOptionsWindow.png)\
