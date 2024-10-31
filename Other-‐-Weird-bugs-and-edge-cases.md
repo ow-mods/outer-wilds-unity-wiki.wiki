@@ -16,10 +16,6 @@ Simply open any scene (including the scene you're already in) and it will go awa
 ![image](https://github.com/user-attachments/assets/1f5e7c6a-3b7d-4d51-8528-dd012f6d7f49)\
 Check that this says `Shaded` instead of `Vertex Color`.
 
-## Everything is still black
-I have seen 1 person who has had this problem. Fixing it meant sacrificing accurate visuals.\
-Go to Edit > Project Settings > Graphics and change `Deferred` from `Custom shader` to `Built-in shader`. It will make me sad but should fix that problem.
-
 # I don't see post processing things anymore!
 There are 2 causes of this.
 1. You are not in a scene with a PlayerReference.\
@@ -32,5 +28,4 @@ Also make sure you have no overrides to that profile when you're using the prefa
 # BRDF looks broken
 Same idea as above, you aren't in a scene with a BRDFManager.\
 Open Test Scene and modify or duplicate it instead of making another scene from scratch. This will ensure things are set up properly.\
-Once you have a BRDFManager with its registry property set, go to Visuals > Reload BRDFs and that should fix it.\
-Alternatively, using `Built-in shader` in the above section will also break this. Oh well.
+Once you have a BRDFManager with its registry property set, go to Visuals > Reload BRDFs and that should fix it.
