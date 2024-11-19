@@ -1,4 +1,4 @@
-This tool allows you to have the camera match the gravity of a planet or other volume.
+This tool allows you to have the editor camera match the gravity of a planet or other volume.
 
 It uses the same align direction as the one assigned in the [stick and align tool](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Stick-and-align). Set up radius/gravity align there properly and the camera will work.\
 ![image](https://github.com/user-attachments/assets/4eee3efc-75b0-468d-9dc4-178a27bf14f0)
