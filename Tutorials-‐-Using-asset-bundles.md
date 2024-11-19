@@ -4,6 +4,8 @@
 
 # Exporting prefab into bundle
 
+![image](https://github.com/user-attachments/assets/3fff2305-9946-4af6-af75-2b4259dd577e)
+
 1. Go to `Window > AssetBundle Browser`
 1. Drag your prefab into the left side of the Configure window and create a bundle with it.\
 If there's already a bundle there, you can also click on the bundle and then drag the prefab into the right side to add the prefab to the bundle.\
