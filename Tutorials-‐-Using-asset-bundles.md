@@ -11,6 +11,6 @@ It's up to you how you want to organize your bundles, but all you really need to
 2. Go to Build tab, and change the Output Path to the desired location (this will either be a folder in your code project (the one with the .csproj file in it) or a folder in your mod folder (the one in OuterWildsModManager/OWML/Mods)
 3. Click Build! That's it! It's easy.
 
-# Importing into NH
+# Importing prefab into NH
 
 See the examples [here](https://nh.outerwildsmods.com/guides/details/#examples)
