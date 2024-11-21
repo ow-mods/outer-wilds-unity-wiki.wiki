@@ -1,4 +1,4 @@
-The Detail Creator is a tool that lets you spawn a large number of prefabs randomly in an area quickly and easily. It is intended to be used for things such as grass, but it can really be used for anything.
+The Detail Creator is a tool that lets you spawn a large number of prefabs randomly in an area quickly and easily. It is intended to be used for things like grass, but it can really be used for anything.
 
 # Setup
 To open the Detail Creator, navigate to the dropdown labeled `Tools` at the top of your Unity project, then click the option called `Detail Creator`. This should bring up a window that you can drag around and attach to any existing windows.
@@ -256,8 +256,14 @@ The seed used for any random results when generating. You can click the "Randomi
 ### - Auto Randomize -
 Automatically randomizes the seed when generating. Disable this to get the same result every time you generate with the same settings.
 
+## Target Parent
+The object in the scene that generated prefabs will be moved under when Confirm Prefabs is clicked.
+
 ## Generate Prefabs
 Generates the prefabs.
 
 ## Clear Prefabs
 Destroys all children of the target transform.
+
+## Confirm Prefabs
+Moves all the children of the target transform to be children of the target parent. These prefabs will no longer be affected.
