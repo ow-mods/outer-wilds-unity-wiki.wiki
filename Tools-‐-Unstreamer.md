@@ -1,4 +1,4 @@
-The game uses a dynamic loading system to save memory and performance. This means assets (specifically, high-quality meshes and textures) do not exist in scenes/prefabs/materials are have to be loaded through this separate mechanism.
+The game uses a dynamic loading system to save memory and increase performance. This means assets (specifically, high-quality meshes and textures) do not exist in scenes/prefabs/materials and have to be loaded through this separate mechanism.
 
 This tool undoes this dynamic process, permanently baking the assets into the scenes/prefabs/materials. This is useful for when you want these assets [in your own projects](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Taking-prefabs-from-your-game-rip), or [in modelling software](https://docs.unity3d.com/Packages/com.unity.formats.fbx@5.1/manual/export-gameobjects.html).
 
