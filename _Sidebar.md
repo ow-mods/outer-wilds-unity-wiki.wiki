@@ -1,1 +1,1 @@
-Use the Pages sidebar above and click "Show x more pages..." at the bottom of the sidebar to navigate all pages.
+# Use the Pages sidebar above and click "Show x more pages..." at the bottom of the sidebar to navigate all pages.
