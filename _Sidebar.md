@@ -1,1 +1,1 @@
-# Use the Pages sidebar above and click "show more pages"
+Use the Pages sidebar above and click "Show x more pages..."
