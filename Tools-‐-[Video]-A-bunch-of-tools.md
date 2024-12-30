@@ -1,13 +1,13 @@
 Requires [outer-wilds-unity-assets](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki#outer-wilds-unity-assets)
 
-# [Old-ish features video, is age restricted so Shoe cannot watch it](https://youtu.be/n9G7rHHhHGk)
-## Points missed/outdated in video:
+# [Old-ish features video, is age restricted so Shoe cannot watch it](https://www.youtube.com/watch?v=n9G7rHHhHGk)
+## Points missed in video:
 - Go to Window > AssetBundle Browser to see the bundle building tool
 - Nomai ruins all have collision now, that note in the video is no longer true
 - For custom BRDF in ur prefabs, put a BRDFManager with the registry on your prefab, and it'll show up properly in game
 - For custom ambient lights, you make a 2d image and then do cylindrical projection to cubemap (setting in texture importer). X axis is time of day and y axis is floor at top to wall at middle to ceiling at bottom
 
-## Chapters copy-pasted from the video so you can see it in the Pages dropdown
+## Chapters
 ### [0:00](https://www.youtube.com/watch?v=n9G7rHHhHGk&t=0s) - Intro
 ### [0:18](https://www.youtube.com/watch?v=n9G7rHHhHGk&t=18s) - Scripts and gizmos
 ### [0:45](https://www.youtube.com/watch?v=n9G7rHHhHGk&t=45s) - Nomai Ruins
