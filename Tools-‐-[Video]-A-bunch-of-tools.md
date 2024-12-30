@@ -1,6 +1,6 @@
 Requires [outer-wilds-unity-assets](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki#outer-wilds-unity-assets)
 
-# [Old-ish features video, is age restricted so Shoe cannot watch it](https://www.youtube.com/watch?v=n9G7rHHhHGk)
+# [Old-ish features video](https://www.youtube.com/watch?v=n9G7rHHhHGk)
 ## Points missed in video:
 - See [this page](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Using-asset-bundles) for more info about asset bundles
 - Nomai ruins all have collision now, that note in the video is no longer true
