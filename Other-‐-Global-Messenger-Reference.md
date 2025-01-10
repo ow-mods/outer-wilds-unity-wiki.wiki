@@ -36,7 +36,7 @@ The following is a list of known GlobalMessenger callbacks, when they're actuall
 (Note: while I believe this information is complete, I may have potentially missed an event, or have misunderstood when an event is called. If you discover an inaccuracy, please bring it to our attention.)
 
 ## AlarmTotemTriggered
-Fired every FixedUpdate step that the player is within a Dreamworld Alarm Totem's line of sight and is visible to the Totem.
+Fired the first subsequent FixedUpdate step that the player is within a Dreamworld Alarm Totem's line of sight and is visible to the Totem.
 
 ## AttachPlayerToPoint (OWRigidbody)
 Fired when a PlayerAttachPoint tries to keep the player in place.
