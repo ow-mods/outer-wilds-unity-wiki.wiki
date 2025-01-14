@@ -6,7 +6,7 @@ This is a knowledge base for all Unity-related Outer Wilds things. It uses GitHu
 Most of these pages assume you have access to the repository linked above.
 If you do not:
 1. Go to the [modding Discord](https://discord.gg/9vE5aHxcF9)
-1. Ask Pikpik, Wyrm, JohnCorby, MegaPiggy, or Bird for an invite.
+1. Ask Pikpik, Wyrm, MegaPiggy, JohnCorby, or Bird for an invite.
 1. Give them your GitHub username and what you are going to do with the repository.
 
 Have fun!
