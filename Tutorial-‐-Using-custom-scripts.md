@@ -4,13 +4,13 @@
 3. If it loads without errors, you should be able to add your scripts in editor!
 
 # Automatically updating on build
-1. In your .csproj.user file, add this property in the <PropertyGroup> block:
+1. In your .csproj.user file, add this property in the `<PropertyGroup>` block:
 ```xml
 <UnityDllsDir>[path to folder in unity project]</UnityDllsDir>
 ```
 This defines the folder you want to copy the dll to.
 
-2. In your .csproj file, add this in the <Project> block:
+2. In your .csproj file, add this in the `<Project>` block:
 ```xml
 <Target Name="PostBuild" AfterTargets="PostBuildEvent" Condition="Exists('$(UnityDllsDir)')">
     <Exec Command="xcopy /y &quot;$(TargetPath)&quot; &quot;$(UnityDllsDir)&quot;" />
