@@ -17,3 +17,10 @@ Have fun!
 ---
 - [Reference wiki if you want to make your own pages](https://github.com/BepInEx/HarmonyX/wiki)
 - For those inviting people to outer-wilds-unity-assets, please update the [invite log](https://github.com/ow-mods/outer-wilds-unity-assets/issues/5)
+
+# Getting Started
+I would start by reading the pages starting with "Tutorials". More specifically:
+- [Ripping the game](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Ripping-the-entire-game)
+- [Taking assets from your rip](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Taking-prefabs-from-your-game-rip)
+- [Getting scripts from your mod](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorial-%E2%80%90-Using-custom-scripts)
+- [Packaging your assets into bundles](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Using-asset-bundles)
