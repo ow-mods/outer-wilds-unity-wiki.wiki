@@ -1,6 +1,6 @@
-[unity docs reference](https://docs.unity3d.com/Packages/com.unity.assetbundlebrowser@1.7/manual/index.html)
-
 [tutorial video reference](https://www.youtube.com/watch?v=n9G7rHHhHGk&t=1176s)
+
+[unity docs reference](https://docs.unity3d.com/Packages/com.unity.assetbundlebrowser@1.7/manual/index.html)
 
 # Exporting prefab into bundle
 
