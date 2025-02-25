@@ -11,7 +11,7 @@
 This defines the folder you want to copy the dll to.
 
 2. In your .csproj file, add this in the <Project> block:
-```
+```xml
 <Target Name="PostBuild" AfterTargets="PostBuildEvent" Condition="Exists('$(UnityDllsDir)')">
     <Exec Command="xcopy /y &quot;$(TargetPath)&quot; &quot;$(UnityDllsDir)&quot;" />
 </Target>
