@@ -1,7 +1,7 @@
 # Getting your mod scripts
 1. Build your mod
 2. Take the .dll file from your mod (in `%APPDATA%\OuterWildsModManager\OWML\Mods\[your mod name]`) and copy/drag it into your unity project (anywhere will do, as long as it's somewhere in `Assets`. I like putting mine in `Assets/Dlls`.)
-3. If your mod dll depends on other dlls (e.g. if your mod uses code from New Horizons), you also need to copy the other dll into your unity project.
+3. If your mod dll references other dlls (e.g. if your mod uses code from New Horizons), you also need to copy the other dll into your unity project.
 4. If it loads without errors, you should be able to add your scripts to GameObjects in editor!
 
 # Automatically updating on build
