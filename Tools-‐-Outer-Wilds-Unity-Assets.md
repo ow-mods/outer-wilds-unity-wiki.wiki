@@ -1,5 +1,5 @@
 # What this is
-[Outer Wilds Unity Assets](https://github.com/ow-mods/outer-wilds-unity-assets) is a version of [the Outer Wilds Unity Template](https://github.com/ow-mods/outer-wilds-unity-template) that has a more features (e.g. full decompiled scripts).
+[Outer Wilds Unity Assets](https://github.com/ow-mods/outer-wilds-unity-assets) is a version of [the Outer Wilds Unity Template](https://github.com/ow-mods/outer-wilds-unity-template) that has a more game assets (e.g. full decompiled scripts) and more tools (e.g. asset unstreamer).
 
 The goal of this repo is to contain harder-to-rip assets from base game, such as Trifid's nomai ruins kit, as well as tools that you can put in your own ripped project.
 
