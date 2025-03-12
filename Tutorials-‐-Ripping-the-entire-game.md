@@ -9,7 +9,7 @@ You can just create this file yourself in notepad or something, the file name do
 1. Go to `File > Open Folder` and select the game folder (e.g. `C:\Program Files (x86)\Steam\steamapps\common\Outer Wilds`)
 1. Go to `Export > Export All Files`, select a folder, and click `Export Unity Project`.
 1. Delete `Scripts`, `Plugins`, and `Editor` in `Assets`. Delete `Packages` in `ExportedProject`.
-1. From outer-wilds-unity-assets, put `Assembly-CSharp`, `Dlls`, `Plugins`, and `Editor` into `Assets`. Put `Packages` into `ExportedProject`.
+1. From [Outer Wilds Unity Assets](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Outer-Wilds-Unity-Assets-repository), put `Assembly-CSharp`, `Dlls`, `Plugins`, and `Editor` into `Assets`. Put `Packages` into `ExportedProject`.
 1. Create a backup of `Assets/Shader` and `Assets/Resources/shaders`, as script errors can lead to corruption of shaders.
 1. Open `ExportedProject` in [Unity 2019.4.39f1](https://unity.com/releases/editor/whats-new/2019.4.39). The `Scenes` folder has all the levels of the game. You'll probably want `SolarSystem`.
 1. If you want to see planets, you have 2 options:
