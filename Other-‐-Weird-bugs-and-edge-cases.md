@@ -1,4 +1,4 @@
-Modding and Unity are fickle things, so sometimes [outer-wilds-unity-assets](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki#outer-wilds-unity-assets) likes to be silly and break a little bit. This page is for documenting those bugs and how to fix them.
+Modding and Unity are fickle things, so sometimes [Outer Wilds Unity Assets](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Outer-Wilds-Unity-Assets-repository) likes to be silly and break a little bit. This page is for documenting those bugs and how to fix them.
 
 # Bad lighting
 Sometimes the YAML shaders we use to make the game look accurate in editor break when in unlit mode (the lightbulb icon in the top left of the Scene tab).\
