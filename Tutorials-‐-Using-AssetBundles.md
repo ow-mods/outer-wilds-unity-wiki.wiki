@@ -13,6 +13,6 @@ It's up to you how you want to organize your bundles, but all you really need to
 
 ![image](https://github.com/user-attachments/assets/efd6375e-a01a-4e82-96ea-7224d81a8895)
 
-# Importing prefab into NH
+# Importing prefab into New Horizons
 
 See the examples [here](https://nh.outerwildsmods.com/guides/details/#examples)
