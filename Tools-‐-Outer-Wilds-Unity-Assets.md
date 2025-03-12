@@ -1,4 +1,4 @@
-# What
+# What this is
 [Outer Wilds Unity Assets](https://github.com/ow-mods/outer-wilds-unity-assets) is a version of [the Outer Wilds Unity Template](https://github.com/ow-mods/outer-wilds-unity-template) that has a more features (e.g. full decompiled scripts).
 
 The goal of this repo is to contain harder-to-rip assets from base game, such as Trifid's nomai ruins kit, as well as tools that you can put in your own ripped project.
@@ -8,7 +8,7 @@ The only legal protection I have is that this is a private invite-only repositor
 
 Of course, feel free to use these in your own projects, just be careful that they aren't made public by accident.
 
-### Current features
+## Current features
 - Every script the game uses, including visualization gizmos
 - Full Nomai ruins architecture kit, courtesy of Trifid and Bird
 - YAML shaders taken straight from base game (so the graphics look identical to those in game)
@@ -23,6 +23,12 @@ Of course, feel free to use these in your own projects, just be careful that the
 - All the tools used when making [The Outsider](https://outerwildsmods.com/mods/theoutsider/), courtesy of [Streetlights Behind the Trees](https://www.youtube.com/user/Sapphire12367)!!!!
 
 # How to access
-## Why is it like this?
+1. Go to the [modding Discord](https://discord.gg/9vE5aHxcF9)
+1. Ask Pikpik, Wyrm, MegaPiggy, JohnCorby, or Bird for an invite.
+1. Give them your GitHub username and what you are going to do with the repository.
 
-# Why would I want this?
+## Why is it like this?
+As said above, this repository contains assets used by Outer Wilds. We make this repository private to give us a legal shield, as it makes sure we know who uses these and that they have a legitimate reason to need them.
+
+# Why would I need this?
+There are a 
