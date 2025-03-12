@@ -10,7 +10,7 @@ More specifically, the typical workflow usually goes like:
 1. [Ripping the game](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Ripping-the-entire-game)
 1. [Taking assets from your rip](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Taking-prefabs-from-your-game-rip)
 1. [Using scripts from your mod](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Using-custom-scripts)
-1. [Packaging your assets into bundles](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Using-asset-bundles)
+1. [Exporting your assets into AssetBundles](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Using-asset-bundles)
 
 ## Other Helpful Links
 - [OWML Docs](https://owml.outerwildsmods.com/)
