@@ -8,7 +8,7 @@ If you don't do these things, you can probably get by without getting access. Yo
 
 # How to access
 1. Go to the [modding Discord](https://discord.gg/9vE5aHxcF9)
-1. Ask Pikpik, Wyrm, MegaPiggy, JohnCorby, or Bird for an invite.
+1. Ask Pikpik, Wyrm, MegaPiggy, or JohnCorby for an invite.
 1. Give them your GitHub username and what you are going to do with the repository.
 
 ## Why is it like this?
