@@ -30,5 +30,7 @@ Of course, feel free to use these in your own projects, just be careful that the
 ## Why is it like this?
 As said above, this repository contains assets used by Outer Wilds. We make this repository private to give us a legal shield, as it makes sure we know who uses these and that they have a legitimate reason to need them.
 
+We could separate out the tools that don't rely on base game assets into a separate repository, but that makes maintenance and updating harder. It's much easier for us to just have one, even if it means there's an extra step for users.
+
 # Why would I need this?
 There are a 
