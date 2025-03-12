@@ -1,14 +1,14 @@
 # What this is
 [Outer Wilds Unity Assets](https://github.com/ow-mods/outer-wilds-unity-assets) is a version of [the Outer Wilds Unity Template](https://github.com/ow-mods/outer-wilds-unity-template) that has a more game assets (e.g. full decompiled scripts) and more tools (e.g. stick and align tool).
 
-The goal of this repo is:
-1. To contain harder-to-rip assets from base game, such as Trifid's nomai ruins kit.
+The goal of this repository is:
+1. To contain harder-to-rip assets from base game, such as the Nomai ruins building kit.
 2. To contain tools that make it easier to work in editor and to extract assets from Outer Wilds.
 
-Pretty much everything in here is very legally gray (especially some of the editor scripts, which came directly from Logan), so DO NOT SHARE THESE PUBLICLY.
+Pretty much everything in here is very legally gray (especially some of the editor scripts, which came directly from Mobius developer Logan), so DO NOT SHARE THESE PUBLICLY.\
 The only legal protection I have is that this is a private invite-only repository.
 
-Of course, feel free to use these in your own projects, just be careful that they aren't made public by accident.
+Of course, you can use these in your own projects (that is the point of the repository!), just be careful that they aren't made public by accident.
 
 ## Current features
 - Every script the game uses, including visualization gizmos for easier design
@@ -16,7 +16,7 @@ Of course, feel free to use these in your own projects, just be careful that the
 - YAML shaders taken straight from base game (so the graphics look identical to those in game)
 - Base game BDRF maps, and an editor tool to insert your own, recreated from [Mobius's Unity stream](https://www.youtube.com/watch?v=Ww12q6HsmJA)
 - A player reference with proper post processing and camera (good for design)
-- Custom editor windows for various things (like shader attributes, ambient lights, etc. See other wiki pages for tools and usage)
+- Various tools for various things (like shaders, ambient lights, etc. See other wiki pages for tools and usage)
 - A custom scene view draw mode for viewing vertex colors on meshes, recreated from Mobius's Unity stream
 - Input system actions from base game (to get OWInput working in editor)
 - A tool to view streamed assets in editor (useful for rips), courtesy of Nebula, and a tool to undo the process (see unstreamer wiki page)
