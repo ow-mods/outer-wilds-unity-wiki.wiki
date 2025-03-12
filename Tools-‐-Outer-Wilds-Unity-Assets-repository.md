@@ -1,27 +1,5 @@
-# What this is
-[Outer Wilds Unity Assets](https://github.com/ow-mods/outer-wilds-unity-assets) is a version of [the Outer Wilds Unity Template](https://github.com/ow-mods/outer-wilds-unity-template) that has more game assets (e.g. full decompiled scripts) and more tools (e.g. stick and align tool).
-
-The goal of this repository is:
-1. To contain harder-to-rip assets from base game, such as the Nomai ruins building kit.
-2. To contain tools that make it easier to work in editor and to extract assets from Outer Wilds.
-
-Pretty much everything in here is very legally gray (especially some of the editor scripts, which came directly from Mobius developer Logan), so DO NOT SHARE THESE PUBLICLY.\
-The only legal protection I have is that this is a private invite-only repository.
-
-Of course, you can use these in your own projects (that is the point of the repository!), just be careful that they aren't made public by accident.
-
-## Current features
-- Every script the game uses, including visualization gizmos for easier design
-- Full Nomai ruins architecture kit, courtesy of Trifid, Bird, and Etherpod
-- YAML shaders taken straight from base game (so the graphics look identical to those in game)
-- Base game BDRF maps, and an editor tool to insert your own, recreated from [Mobius's Unity stream](https://www.youtube.com/watch?v=Ww12q6HsmJA)
-- A player reference with proper post processing and camera (good for design)
-- Various tools for various things (like shaders, ambient lights, etc. See other wiki pages for tools and usage)
-- A custom scene view draw mode for viewing vertex colors on meshes, recreated from Mobius's Unity stream
-- Input system actions from base game (to get OWInput working in editor)
-- A tool to view streamed assets in editor (useful for rips), courtesy of Nebula, and a tool to undo the process (see unstreamer wiki page)
-- Prefab Editing Environment that has a light that is used when editing prefabs. You can move the light in that scene and it will change the light position in prefab mode (blue background).
-- All the tools used when making [The Outsider](https://outerwildsmods.com/mods/theoutsider/), courtesy of [Streetlights Behind the Trees](https://www.youtube.com/user/Sapphire12367)!!!!
+# Brief overview
+More info is on the [ReadMe](https://github.com/ow-mods/outer-wilds-unity-assets) (once you have access to the project)
 
 # How to access
 1. Go to the [modding Discord](https://discord.gg/9vE5aHxcF9)
