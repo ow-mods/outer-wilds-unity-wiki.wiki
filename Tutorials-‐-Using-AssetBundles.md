@@ -8,7 +8,7 @@
 1. Drag your prefab into the left side of the Configure window and create a bundle with it.\
 If there's already a bundle there, you can also click on the bundle and then drag the prefab into the right side to add the prefab to the bundle.\
 It's up to you how you want to organize your bundles, but all you really need to keep in mind is that you don't need to drag in every sub-prefab or material, because they will get added automatically (shown as greyed out)
-2. Go to Build tab, and change the Output Path to the desired location (this will either be a folder in your code project (the one with the .csproj file in it) or a folder in your mod folder (the one in OuterWildsModManager/OWML/Mods)
+2. Go to Build tab, and change the Output Path to the desired location (this will either be a folder in your code project (the one with the .csproj file in it) or a folder in your mod folder (the one in `OuterWildsModManager/OWML/Mods`)
 3. Click Build! That's it! It's easy.
 
 ![image](https://github.com/user-attachments/assets/efd6375e-a01a-4e82-96ea-7224d81a8895)
