@@ -6,7 +6,7 @@ This is a knowledge base for all Unity-related Outer Wilds things. It uses GitHu
 I would start by reading the pages starting with "Tutorials". GitHub requires you click on the Pages dropdown and then "Show more pages" to see all of the pages.
 
 More specifically, the typical workflow usually goes like:
-1. [Getting access to the Unity Assets repository](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Outer-Wilds-Unity-Assets)
+1. [Getting access to the Unity Assets repository](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Outer-Wilds-Unity-Assets-repository)
 1. [Ripping the game](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Ripping-the-entire-game)
 1. [Taking game assets from your rip](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Taking-prefabs-from-your-game-rip)
 1. [Using scripts from your mod](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Using-custom-scripts)
