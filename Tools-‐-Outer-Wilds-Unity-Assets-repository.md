@@ -1,6 +1,6 @@
 # Why would I need this?
 These are the main usages I see for needing Unity Assets:
-1. You want to make a game rip to extract assets into modeling software or other games
+1. You want to make a game rip to extract assets into modeling software (e.g. Blender) or other games (e.g. VRChat)
 1. You have a mod where you make prefabs in editor, and those prefabs use base game assets (e.g. Nomai props)
 1. You want editor tools like stick-and-align because they make working in editor easier
 
