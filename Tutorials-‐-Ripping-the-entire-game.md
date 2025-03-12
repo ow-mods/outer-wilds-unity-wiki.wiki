@@ -1,4 +1,4 @@
-Requires [outer-wilds-unity-assets](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki#outer-wilds-unity-assets) and 27.4 GB of free disk space
+Requires 27.4 GB of free disk space
 
 1. Download [the latest version of AssetRipper](https://github.com/AssetRipper/AssetRipper/releases/latest).\
 Scroll down on that page a bit to see the zip files under Assets. You probably want the `win_x64` one, assuming you're using Windows.
