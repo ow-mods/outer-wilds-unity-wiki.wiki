@@ -4,7 +4,7 @@ These are the main usages I see for needing Unity Assets:
 1. You have a mod where you make prefabs in editor, and those prefabs use base game assets (e.g. Nomai props)
 1. You want editor tools like stick-and-align because they make working in editor easier
 
-If you don't do these things, you can probably get by without getting access. You can make a mod entirely without these tools (e.g. only using NH, making your own Unity project, or using the older Outer Wilds Unity Template). You can even make a game rip without Unity Assets, you just don't get tools like the unstreamer which means more work on your end.
+If you don't do these things, you can probably get by without getting access. You can make a mod entirely without these tools (e.g. only using New Horizons, using the older Outer Wilds Unity Template, or making your own Unity project). You can even make a game rip without Unity Assets, you just don't get tools like the unstreamer which means more work on your end.
 
 # How to access
 1. Go to the [modding Discord](https://discord.gg/9vE5aHxcF9)
