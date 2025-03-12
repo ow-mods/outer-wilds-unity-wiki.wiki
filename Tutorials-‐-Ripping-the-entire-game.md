@@ -1,4 +1,5 @@
-Requires [Outer Wilds Unity Assets](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Outer-Wilds-Unity-Assets-repository) and 27.4 GB of free disk space. If you don't have Unity Assets, skip steps 6, 7, and 10.
+Requires [Outer Wilds Unity Assets](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Outer-Wilds-Unity-Assets-repository) and 27.4 GB of free disk space.\
+If you don't have Unity Assets, skip steps 6, 7, and 10.
 
 1. Download [the latest version of AssetRipper](https://github.com/AssetRipper/AssetRipper/releases/latest).\
 Scroll down on that page a bit to see the zip files under Assets. You probably want the `win_x64` one, assuming you're using Windows.
