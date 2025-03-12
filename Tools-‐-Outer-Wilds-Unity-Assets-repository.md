@@ -1,5 +1,5 @@
 # What this is
-[Outer Wilds Unity Assets](https://github.com/ow-mods/outer-wilds-unity-assets) is a version of [the Outer Wilds Unity Template](https://github.com/ow-mods/outer-wilds-unity-template) that has a more game assets (e.g. full decompiled scripts) and more tools (e.g. stick and align tool).
+[Outer Wilds Unity Assets](https://github.com/ow-mods/outer-wilds-unity-assets) is a version of [the Outer Wilds Unity Template](https://github.com/ow-mods/outer-wilds-unity-template) that has more game assets (e.g. full decompiled scripts) and more tools (e.g. stick and align tool).
 
 The goal of this repository is:
 1. To contain harder-to-rip assets from base game, such as the Nomai ruins building kit.
