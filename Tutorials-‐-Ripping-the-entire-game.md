@@ -12,7 +12,7 @@ You can just create this file yourself in notepad or something, the file name do
 1. Delete `Scripts`, `Plugins`, and `Editor` in `Assets`. Delete `Packages` in `ExportedProject`.
 1. From Outer Wilds Unity Assets, put `Assembly-CSharp`, `Dlls`, `Plugins`, and `Editor` into `Assets`. Put `Packages` into `ExportedProject`.
 1. Create a backup of `Assets/Shader` and `Assets/Resources/shaders`, as script errors can lead to corruption of shaders.
-1. Open `ExportedProject` in [Unity 2019.4.39f1](https://unity.com/releases/editor/whats-new/2019.4.39). The `Scenes` folder has all the levels of the game. You'll probably want `SolarSystem`.
+1. Open `ExportedProject` in [Unity 2019.4.39f1](https://unity.com/releases/editor/whats-new/2019.4.39). The first time opening will take a while (importing makes it take an hour). The `Scenes` folder has all the levels of the game. You'll probably want `SolarSystem`.
 1. If you want to see planets, you have 2 options:
     1. Go to `Tools > Load All Streaming Bundles` or `Tools > Streaming Mesh Manager`.\
 This will show high-quality meshes but not high-quality textures, and **does not persist** when reloading the scene.
