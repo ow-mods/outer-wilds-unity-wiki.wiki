@@ -24,14 +24,14 @@ I'm not sure what the best settings are here for something like blender. Someone
 ### Go time
 [unity docs reference](https://docs.unity3d.com/Manual/AssetPackagesCreate.html)
 
-![export package settings](https://docs.unity3d.com/uploads/Main/ExportPackageDialog.png)
+![export package settings](https://github.com/user-attachments/assets/093d062c-a1cd-4cad-9fb3-33b59ede4234)
 
 I don't think you have to do this, but you should look through all the dropdowns here. If any of them contain only .cs or .dll files then you don't need to include them.
 
 # Importing into another project (presumably your mod project)
 [unity docs reference](https://docs.unity3d.com/Manual/AssetPackagesImport.html)
 
-![import package settings](https://docs.unity3d.com/uploads/Main/CustomPackageInstallDialog.png)
+![import package settings](https://github.com/user-attachments/assets/6694e06e-5e23-4d33-b0b5-a6f18e2d7ae3)
 
 Just drag the .unitypackage file into your project and click `Import`.
 
