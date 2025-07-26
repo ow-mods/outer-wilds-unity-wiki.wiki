@@ -3,7 +3,7 @@ This page is to document any interesting media, articles, portfolios, etc you fi
 - [Unity tooling/art/design stream](https://www.youtube.com/watch?v=Ww12q6HsmJA)
 - [Logan newer tooling/art stream](https://www.youtube.com/watch?v=wpqGhCb_xGs)
 - [Logan older tooling/art stream for some school](https://www.youtube.com/watch?v=9hTGuoSKlJY)
-- [vertex painter tool, the one third party tool they used](https://discussions.unity.com/t/vertex-painter-for-unity-by-jason-booth-free/615964)
+- [vertex painter tool, the one third party tool they used. can do AO baking!](https://discussions.unity.com/t/vertex-painter-for-unity-by-jason-booth-free/615964)
 - [Alex new design talk](https://www.youtube.com/watch?v=z_wFM7eDvd0)
 - [Alex old design talk](https://www.youtube.com/watch?v=vGnce1Dp9BU)
 - [noclip design documentary](https://www.youtube.com/watch?v=LbY0mBXKKT0)
