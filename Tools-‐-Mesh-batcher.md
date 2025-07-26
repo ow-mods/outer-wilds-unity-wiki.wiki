@@ -1,3 +1,35 @@
-this tool is still a bit incomplete, so maybe don't use it yet.
+<img width="421" height="122" alt="image" src="https://github.com/user-attachments/assets/6cb5aec5-a962-4a44-895f-109fd9c1fb3c" />
 
-john will finish writing this one day
+# Usage
+
+Add the `Mesh Batch` script to an object. Clicking the button with batchthe GameObjects under it and place a new GameObject with the new renderers and colliders.
+
+You can also use `Tools > Batch All` to batch any MeshBatch scripts in the current editing environment.
+
+> [!WARNING]  
+> Any non-renderer or collider components will not be carried over to the batched GameObject. You must move these to another GameObject.
+
+> [!WARNING]  
+> GameObjects with a negative scale will have triangles that render inside-out. I do not know why this happens or how to fix it.
+> Negative scales doesn't play nicely with other parts of Unity (e.g. collision), so it probably should not be used.
+>
+> A few of the Nomai Ruins pieces have negative scale :( I do not want to fix it.
+
+## Git note
+
+You may have to run `git config core.longpaths true` to push the batched mesh files, as they have long names.  (The names are the way they are to ensure uniqueness across different prefabs)
+
+A good metric for if your batches are WAYYY too big (elaborated below) is if it doesn't fix into the GitHub file limit (100 mb).
+
+# Purpose
+
+Batching is primarily used to increase performance, at the cost of more memory usage for meshes.
+
+If you have a lot of individual renderers, Unity can struggle because it has to individually tell the GPU to draw each one (and the CPU to calculate bounds).
+
+**IF** you or others experience lag when looking at pieces of your world, consider batching. If you can, use the [profiler](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Using-the-unity-profiler) to see what parts are causing slowdown instead of blindly guessing.
+
+> [!WARNING]  
+> Batching literally everything into a single mesh is also bad for performance, because Unity will have to render the entire mesh even if only a small piece of it can be seen. A balance must be struck between how much is batched and how many batch meshes there are.
+> 
+> Base game tends to keep batch sizes moderate (e.g. single buildings, patches of grass, trees for an area).
