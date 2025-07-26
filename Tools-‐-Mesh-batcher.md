@@ -16,7 +16,7 @@ You can also use `Tools > Batch All` to batch any MeshBatch scripts in the curre
 > A few of the Nomai Ruins pieces have negative scale :( I do not want to fix it.
 
 > [!WARNING]  
-> Currently, the non-batched version of your stuff will *be built into your AssetBundle*, so you can unbatch if needed. Later, I will attempt to remove this when building bundles.
+> Currently, the non-batched version of your stuff will be inactive (so you can unbatch if needed), but still *built into your AssetBundle*. This is not a huge deal, but still something I would like to fix.
 
 ## Git note
 
