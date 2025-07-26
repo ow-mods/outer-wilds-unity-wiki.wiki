@@ -35,4 +35,4 @@ If you have a lot of individual renderers, Unity can struggle because it has to 
 > [!WARNING]  
 > Batching literally everything into a single mesh is also bad for performance, because Unity will have to render the entire mesh even if only a small piece of it can be seen. A balance must be struck between how much is batched and how many batch meshes there are.
 > 
-> Base game tends to keep batch sizes moderate (e.g. single buildings, patches of grass, trees for an area).
+> Base game tends to keep batch sizes moderate and spatially local (e.g. single buildings, patches of grass, trees for an area).
