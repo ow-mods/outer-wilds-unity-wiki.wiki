@@ -11,6 +11,7 @@ This page is to document any interesting media, articles, portfolios, etc you fi
 - [switch optimization talk](https://www.youtube.com/watch?v=F9dZHEcpj6M)
 - [Lara portfolio. talks about art processes](https://laracolson.artstation.com/projects/8l32Pw)
 - [Jon portfolio. shows kit pieces](https://www.artstation.com/artwork/8wkkZm)
+- look up outer wilds artstation on google, if you want more portfolios. most of them just show stuff, not much insight.
 - [blog post showing TH greyboxes](https://www.mobiusdigitalgames.com/news/archives/04-2018)
 - [blog post showing interloper BRDF process](https://www.mobiusdigitalgames.com/news/archives/07-2018)
 - [blog post showing GD ocean tessellation](https://www.mobiusdigitalgames.com/news/making-an-ocean)
