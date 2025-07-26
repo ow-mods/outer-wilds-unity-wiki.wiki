@@ -15,6 +15,9 @@ You can also use `Tools > Batch All` to batch any MeshBatch scripts in the curre
 >
 > A few of the Nomai Ruins pieces have negative scale :( I do not want to fix it.
 
+> [!WARNING]  
+> Currently, the non-batched version of your stuff will *be built into your AssetBundle*, so you can unbatch if needed. Later, I will attempt to remove this when building bundles.
+
 ## Git note
 
 You may have to run `git config core.longpaths true` to push the batched mesh files, as they have long names.  (The names are the way they are to ensure uniqueness across different prefabs)
