@@ -9,6 +9,7 @@ This page is to document any interesting media, articles, portfolios, etc you fi
 - [noclip design documentary](https://www.youtube.com/watch?v=LbY0mBXKKT0)
 - [noclip EOTE design podcast](https://www.youtube.com/watch?v=tz8Sw6X-knM)
 - [Loan design talk IN FRENCH](https://www.youtube.com/watch?v=2maKAZW5ByY)
+- [overview video on design. has some Alex talking sections](https://www.youtube.com/watch?v=a5bNYbNAsFc)
 - [Kelsey writing talk](https://www.youtube.com/watch?v=QaGu9tGCNbI)
 - [switch optimization talk](https://www.youtube.com/watch?v=F9dZHEcpj6M)
 - [Lara portfolio. talks about art processes](https://laracolson.artstation.com/projects/8l32Pw)
