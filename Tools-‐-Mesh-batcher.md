@@ -2,7 +2,7 @@
 
 # Usage
 
-Add the `Mesh Batch` script to an object. Clicking the button with batchthe GameObjects under it and place a new GameObject with the new renderers and colliders.
+Add the `Mesh Batch` script to an object. Clicking the button will batch the GameObjects under it and place a new GameObject with the new renderers and colliders.
 
 You can also use `Tools > Batch All` to batch any MeshBatch scripts in the current editing environment.
 
