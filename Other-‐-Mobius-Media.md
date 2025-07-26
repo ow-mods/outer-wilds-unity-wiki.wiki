@@ -6,6 +6,8 @@ This page is to document any interesting media, articles, portfolios, etc you fi
 - [vertex painter tool, the one third party tool they used](https://discussions.unity.com/t/vertex-painter-for-unity-by-jason-booth-free/615964)
 - [Alex new design talk](https://www.youtube.com/watch?v=z_wFM7eDvd0)
 - [Alex old design talk](https://www.youtube.com/watch?v=vGnce1Dp9BU)
+- [noclip design documentary](https://www.youtube.com/watch?v=LbY0mBXKKT0)
+- [noclip EOTE design podcast](https://www.youtube.com/watch?v=tz8Sw6X-knM)
 - [Loan design talk IN FRENCH](https://www.youtube.com/watch?v=2maKAZW5ByY)
 - [Kelsey writing talk](https://www.youtube.com/watch?v=QaGu9tGCNbI)
 - [switch optimization talk](https://www.youtube.com/watch?v=F9dZHEcpj6M)
