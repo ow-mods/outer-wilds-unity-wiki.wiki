@@ -26,7 +26,7 @@ A good metric for if your batches are WAYYY too big (elaborated below) is if it 
 
 # Purpose
 
-Batching is primarily used to increase performance, at the cost of bigger meshes (more memory and disk usage).
+Batching is used to increase performance, at the cost of bigger meshes (more memory and disk usage).
 
 If you have a lot of individual renderers, Unity can struggle because it has to individually tell the GPU to draw each one (and the CPU to calculate bounds). Packaging them up into a single mesh means Unity only has to do one bounds calculation and one draw. Even with the same amount of triangles, this is considerably faster.
 
