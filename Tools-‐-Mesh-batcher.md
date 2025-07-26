@@ -11,7 +11,7 @@ You can also use `Tools > Batch All` to batch any MeshBatch scripts in the curre
 
 > [!WARNING]  
 > GameObjects with a negative scale will have triangles that render inside-out. I do not know why this happens or how to fix it.
-> Negative scales doesn't play nicely with other parts of Unity (e.g. collision), so it probably should not be used.
+> Negative scaling sometimes doesn't play nicely with other parts of Unity (e.g. collision), so it probably should not be used.
 >
 > A few of the Nomai Ruins pieces have negative scale :( I do not want to fix it.
 
