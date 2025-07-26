@@ -28,7 +28,7 @@ A good metric for if your batches are WAYYY too big (elaborated below) is if it 
 
 Batching is primarily used to increase performance, at the cost of more memory usage for meshes.
 
-If you have a lot of individual renderers, Unity can struggle because it has to individually tell the GPU to draw each one (and the CPU to calculate bounds).
+If you have a lot of individual renderers, Unity can struggle because it has to individually tell the GPU to draw each one (and the CPU to calculate bounds). Packaging them up into a single mesh means Unity only has to do one bounds calculation and one GPU draw
 
 **IF** you or others experience lag when looking at pieces of your world, consider batching. If you can, use the [profiler](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Using-the-unity-profiler) to see what parts are causing slowdown instead of blindly guessing.
 
