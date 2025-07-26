@@ -20,3 +20,4 @@ This page is to document any interesting media, articles, portfolios, etc you fi
 - [blog post showing GD ocean tessellation](https://www.mobiusdigitalgames.com/news/making-an-ocean)
 - [blog post talking about Nomai building kit](https://www.mobiusdigitalgames.com/news/archives/05-2018)
 - [blog post showing old text-only version](https://www.mobiusdigitalgames.com/outer-wilds-text-adventure.html)
+- [article about alpha design. talks about setting emotional tone](https://www.gamedeveloper.com/design/road-to-the-igf-alex-beachum-s-i-outer-wilds-i-)
