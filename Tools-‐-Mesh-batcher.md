@@ -10,8 +10,7 @@ You can also use `Tools > Batch All` to batch any MeshBatch scripts in the curre
 > Any non-renderer or collider components will not be carried over to the batched GameObject. You must move these to another GameObject.
 
 > [!WARNING]  
-> GameObjects with a negative scale will have triangles that render inside-out. I do not know why this happens or how to fix it.
-> Negative scaling sometimes doesn't play nicely with other parts of Unity (e.g. collision), so it probably should not be used.
+> GameObjects with a negative scale will have triangles that render inside-out. This is because it flips the triangle winding order, which determines which triangle face is the front and the back. I don't know how to fix this.
 >
 > A few of the Nomai Ruins pieces have negative scale :( I do not want to fix it.
 
