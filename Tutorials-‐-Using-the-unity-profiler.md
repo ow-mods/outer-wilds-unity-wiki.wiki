@@ -1,5 +1,5 @@
 1. Create or open any [Unity 2019.4.39f1](https://unity.com/releases/editor/whats-new/2019.4.39) project
-2. Create a PC build with `Development Build`, `Autoconnect Profiler`, and `Deep Profiling Support` turned on
+2. Create a PC build with `Development Build`, `Autoconnect Profiler`, and (optionally) `Deep Profiling Support` turned on
 3. Copy `UnityPlayer.dll` and `WinPixEventRuntime.dll` from your build folder into the Outer Wilds folder
 4. Copy `boot.config` from your whatever_Data folder into `OuterWilds_Data`
 5. In editor, open the profiler (Window > Analysis > Profiler, or the keyboard shortcut Ctrl + 7). When you start the game, the profiler should automatically connect
