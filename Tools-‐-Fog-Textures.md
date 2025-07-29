@@ -1,5 +1,11 @@
 [video tutorial reference](https://www.youtube.com/watch?v=n9G7rHHhHGk&t=972s)
 
+# Fog Component
+
+<img width="433" height="374" alt="image" src="https://github.com/user-attachments/assets/0d4c3091-65a2-48ac-9a0c-2715f072dc45" />
+
+Add this to an empty GameObject. You assign the textures here. You might have to re-open the prefab/scene for it to actually be applied properly.
+
 # 3d Lookup Texture
 
 <img width="419" height="244" alt="image" src="https://github.com/user-attachments/assets/2db935cd-1d65-468a-8c2b-3a7a692d4e31" />
