@@ -20,4 +20,4 @@ Above is the fog ramp texture for Brittle Hollow.
 
 The x axis is "time of day" (left is away from sun, right is toward sun). You can see how it's darker on the night side.
 
-The y axis is distance to camera (bottom is close, top is far). This is combined with an alpha fade, so you don't need to specify alpha here, but you can. You can also see how it transitions from an orange up close to a blue far away.
+The y axis is distance to camera (bottom is close, top is far). This is combined with an alpha fade, so you don't need to specify alpha here, but you can. This is also multiplied with the fog tint. You can also see how it transitions from an orange up close to a blue far away.
