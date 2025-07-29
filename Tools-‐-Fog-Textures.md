@@ -8,7 +8,7 @@ Fog uses a 3d texture that stores density at varying altitudes. This texture can
 
 # 2d Ramp Texture
 
-<img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/2f3e5ceb-22c8-447c-8771-4efb2dd7393e" />
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/2f3e5ceb-22c8-447c-8771-4efb2dd7393e" />
 
 Above is the fog ramp texture for Brittle Hollow.
 
