@@ -10,6 +10,8 @@
 
 <img width="390" height="468" alt="image" src="https://github.com/user-attachments/assets/c419bb86-ad1d-4183-81dd-c21255d64773" />
 
+To get the extra controls, but a cookie texture on a point light.
+
 # Texture
 
 <img width="256" height="256" alt="Ocean_GD_AmbientLightLookup" src="https://github.com/user-attachments/assets/1ffd5a3a-3b39-4a7d-85cf-7cc1631a9061" />
@@ -21,3 +23,5 @@ The x axis is "time of day" (left is unused, middle is towards sun, right is awa
 The y axis is angle between the light and the surface (bottom if facing towards light, top if facing away from light). If you put an ambient light at the center of your planet, the floor will be the top, the wall will be the middle, and the ceiling will be the bottom. You can use this to approximate light from the sky (blue on the top for floors) and bounce lighting from the floor (floor color on the bottom for ceilings).
 
 The entire left half of the texture is unused. I'm not sure why they did it this way.
+
+The importing the texture, set `Texture Shape` to `Cube` and `Mapping` to `Cylindrical`.
