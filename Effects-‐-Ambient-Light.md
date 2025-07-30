@@ -28,3 +28,6 @@ The entire left half of the texture is unused. I'm not sure why they did it this
 
 > [!IMPORTANT]
 > When importing the texture, set `Texture Shape` to `Cube` and `Mapping` to `Cylindrical`.
+
+> [!IMPORTANT]
+> Uncheck `Advanced > Generate Mip Maps` to prevent weird pixelated edges.
