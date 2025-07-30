@@ -1,4 +1,4 @@
-[video tutorial reference](https://www.youtube.com/watch?v=n9G7rHHhHGk&t=665s
+[video tutorial reference](https://www.youtube.com/watch?v=n9G7rHHhHGk&t=665s)
 
 # The tool
 
