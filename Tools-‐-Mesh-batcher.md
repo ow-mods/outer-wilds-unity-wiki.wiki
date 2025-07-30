@@ -1,5 +1,3 @@
-<img width="421" height="122" alt="image" src="https://github.com/user-attachments/assets/6cb5aec5-a962-4a44-895f-109fd9c1fb3c" />
-
 # Purpose
 
 Batching is used to increase performance, at the cost of bigger meshes (more memory and disk usage).
@@ -16,6 +14,8 @@ Same thing goes for colliders: Unity is faster at single complex colliders VS ma
 > Base game tends to keep batch sizes moderate and spatially local (e.g. single buildings, patches of grass, trees for an area).
 
 # Usage
+
+<img width="421" height="122" alt="image" src="https://github.com/user-attachments/assets/6cb5aec5-a962-4a44-895f-109fd9c1fb3c" />
 
 Add the `Mesh Batch` script to an object. Clicking the button will batch the GameObjects under it and place a new GameObject with the new renderers and colliders.
 
