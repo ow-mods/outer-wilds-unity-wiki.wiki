@@ -8,11 +8,11 @@
 
 Above is a BRDF texture for the comet. The video goes over what parts of the texture correspond to what in an intuitive way, but I will briefly reiterate here.
 
-The x axis is the angle between the surface and the camera.
+The x axis is the angle between the surface and the camera (left is behind camera, middle is perpendicular, right is towards camera).
 
-The y axis is the angle between the surface and the light.
+The y axis is the angle between the surface and the light (left is towards light, middle is perpendicular, right is away from light).
 
-The entire left half of the texture is unused. I'm not sure why they did it this way.
+The entire left half of the texture is unused because you can't see stuff facing away from the camera. I'm not sure why they did it this way.
 
 > [!IMPORTANT]
 > Make sure `Advanced > Read/Write Enabled` is checked
