@@ -16,3 +16,9 @@ The entire left half of the texture is unused. I'm not sure why they did it this
 
 > [!IMPORTANT]
 > Make sure `Advanced > Read/Write Enabled` is checked
+
+# Usage
+
+In the BRDF folder, there is a registry. You assign the texture and specular color there and click the reload button there. You can also use `Visuals > Reload BRDFs`
+
+To actually use this registry, add the BRDF Manager component to any GameObject and assign the registry there before reloading. This GameObject can be also be loaded in game via a prefab to apply your BRDFs to the game.
