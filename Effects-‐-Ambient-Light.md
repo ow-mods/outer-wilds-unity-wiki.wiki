@@ -1,6 +1,6 @@
 [video tutorial reference](https://www.youtube.com/watch?v=n9G7rHHhHGk&t=464s)
 
-[nh docs](https://nh.outerwildsmods.com/schemas/body-schema/defs/ambientlightmodule/)
+[NH docs](https://nh.outerwildsmods.com/schemas/body-schema/defs/ambientlightmodule/)
 
 ---
 
