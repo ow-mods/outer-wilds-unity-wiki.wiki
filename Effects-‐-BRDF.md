@@ -19,6 +19,10 @@ The entire left half of the texture is unused. I'm not sure why they did it this
 
 # Usage
 
+<img width="396" height="161" alt="image" src="https://github.com/user-attachments/assets/4644dca7-5562-464b-92a5-64857f588336" />
+
 In the BRDF folder, there is a registry. You assign the texture and specular color there and click the reload button there. You can also use `Visuals > Reload BRDFs`
+
+<img width="401" height="85" alt="image" src="https://github.com/user-attachments/assets/e588460e-7661-4ec2-ac3b-348d487e0dc8" />
 
 To actually use this registry, add the BRDF Manager component to any GameObject and assign the registry there before reloading. This GameObject can be also be loaded in game via a prefab to apply your BRDFs to the game.
