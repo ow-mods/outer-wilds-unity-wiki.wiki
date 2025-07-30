@@ -38,6 +38,6 @@ Fog uses a 3d texture that stores density at varying altitudes (distance to cent
 
 Above is the 64x64 fog ramp texture for Brittle Hollow.
 
-The x axis is angle between surface and sun i.e. "time of day" (left is facing away from sun, right is facing toward sun). You can see how it's darker on the night side because less light gets there.
+The x axis is "time of day" (left is night side, right is day side). You can see how it's darker on the night side because less light gets there.
 
-The y axis is distance between surface and camera (bottom is close, top is far). This is combined with an alpha fade affected by density, so you don't need to specify alpha here, but you can. This is also multiplied with the fog tint. You can also see how it transitions from an orange up close to a blue far away.
+The y axis is distance to camera (bottom is stuff up close, top is stuff far away). This is combined with an alpha fade affected by density, so you don't need to specify alpha here, but you can. This is also multiplied with the fog tint. You can also see how it transitions from an orange up close to a blue far away.
