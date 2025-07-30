@@ -12,7 +12,7 @@ There are handles for the inner and outer radius of the light that you can drag.
 
 <img width="390" height="468" alt="image" src="https://github.com/user-attachments/assets/c419bb86-ad1d-4183-81dd-c21255d64773" />
 
-To get the extra controls, but a cookie texture on a point light.
+To get the extra controls (at the bottom), put a cookie texture on a point light.
 
 # Texture
 
