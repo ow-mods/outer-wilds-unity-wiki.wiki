@@ -26,4 +26,5 @@ The y axis is angle between the light and the surface (bottom if facing towards 
 
 The entire left half of the texture is unused. I'm not sure why they did it this way.
 
-The importing the texture, set `Texture Shape` to `Cube` and `Mapping` to `Cylindrical`.
+> [!IMPORTANT]
+> When importing the texture, set `Texture Shape` to `Cube` and `Mapping` to `Cylindrical`.
