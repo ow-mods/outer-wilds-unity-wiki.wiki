@@ -4,7 +4,7 @@
 
 ---
 
-Ambient Light is a special kind of light that is used to add color to planets in the absence of any other light (like the sun).
+Ambient Light is a special kind of point light that is used to add color to planets in the absence of any other light (like the sun).
 
 It is affected by occlusion, so SSAO post processing and materials with occlusion textures will darken it.
 
