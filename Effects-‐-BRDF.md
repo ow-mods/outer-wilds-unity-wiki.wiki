@@ -4,13 +4,15 @@
 
 # Texture 
 
-<img width="256" height="256" alt="Terrain_CO_Ice_BRDF" src="https://github.com/user-attachments/assets/a5206df6-286a-4e8a-94a4-010b46cd4a1c" />
+<img width="128" height="128" alt="Terrain_DB_Egg_BRDF" src="https://github.com/user-attachments/assets/eac2d529-02a8-48f7-aa68-90474445da80" />
 
-Above is the 128x128 BRDF texture for the comet. The video goes over what parts of the texture correspond to what in an intuitive way, but I will briefly reiterate here.
+Above is the 128x128 BRDF texture for the anglerfish eggs. The video goes over what parts of the texture correspond to what in an intuitive way, but I will reiterate here.
 
-The x axis is the angle between the surface and the camera (left is behind camera, middle is perpendicular, right is towards camera).
+The x axis is the angle between the surface and the camera (left is facing away from camera, middle is perpendicular, right is facing towards camera).
 
 The y axis is the angle between the surface and the light (left is towards light, middle is perpendicular, right is away from light).
+
+You can see how the bottom right has red in it to look like the light shines through only when you are looking head-on at the surface.
 
 The entire left half of the texture is unused because you can't see stuff facing away from the camera. I'm not sure why they did it this way.
 
