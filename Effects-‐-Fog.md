@@ -12,6 +12,12 @@ Add this to an empty GameObject. You assign the textures here.
 > [!WARNING]
 > Only one fog can render at a time. Fog Imposter is a custom shader and material used for when you are far away. It has similar properties to this component, so you can just make a material with that shader and copy the properties over.
 
+## Gizmos
+
+<img width="626" height="527" alt="image" src="https://github.com/user-attachments/assets/19ed2984-79fc-431b-8a3b-4f07dc44bc1b" />
+
+Gizmos show the fog radius and lod fade distance.
+
 # 3D Lookup Texture
 
 <img width="419" height="244" alt="image" src="https://github.com/user-attachments/assets/2db935cd-1d65-468a-8c2b-3a7a692d4e31" />
