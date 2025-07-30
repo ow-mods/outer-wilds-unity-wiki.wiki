@@ -19,7 +19,7 @@ Fog uses a 3d texture that stores density at varying altitudes (distance to cent
 
 <img width="256" height="256" alt="FogColorRamp_BH" src="https://github.com/user-attachments/assets/03f5ef8c-e400-4340-bfa6-26aa2c0255a7" />
 
-Above is the fog ramp texture for Brittle Hollow.
+Above is the 64x64 fog ramp texture for Brittle Hollow.
 
 The x axis is "time of day" (left is away from sun, right is toward sun). You can see how it's darker on the night side because less light gets there.
 
