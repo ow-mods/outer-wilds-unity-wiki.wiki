@@ -17,6 +17,9 @@ The entire left half of the texture is unused because you can't see stuff facing
 > [!IMPORTANT]
 > Make sure `Advanced > Read/Write Enabled` is checked
 
+> [!IMPORTANT]
+> The texture size needs to be 128x128 so it is the same size as the base game BRDF textures (although I guess you could also resize all of the base game ones too)
+
 # Usage
 
 <img width="396" height="161" alt="image" src="https://github.com/user-attachments/assets/4644dca7-5562-464b-92a5-64857f588336" />
