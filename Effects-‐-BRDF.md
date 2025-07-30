@@ -6,7 +6,7 @@
 
 <img width="256" height="256" alt="Terrain_CO_Ice_BRDF" src="https://github.com/user-attachments/assets/a5206df6-286a-4e8a-94a4-010b46cd4a1c" />
 
-Above is a BRDF texture for the comet. The video goes over what parts of the texture correspond to what in an intuitive way, but I will briefly reiterate here.
+Above is the 128x128 BRDF texture for the comet. The video goes over what parts of the texture correspond to what in an intuitive way, but I will briefly reiterate here.
 
 The x axis is the angle between the surface and the camera (left is behind camera, middle is perpendicular, right is towards camera).
 
