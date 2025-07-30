@@ -2,7 +2,7 @@
 
 Proxy shadows render farther away (1200m) compared to normal shadows (300m) for directional lights (the sun). In exchange, these shadows are lower quality and cost some performance.
 
-Generally, you want to put proxy shadows on proxy (lower resolution) meshes. I good candidate is ones you already use for SectorProxy. If it wasn't obviously, less meshes and less triangles is better, so it's good to be selective. Batching probably helps here, but I haven't tried it.
+Generally, you want to put proxy shadows on proxy (lower resolution) meshes. A good candidate is ones used for SectorProxy. If it wasn't obviously, less meshes and less triangles is better, so it's good to be selective. Batching probably helps here, but I haven't tried it.
 
 # Usage
 
