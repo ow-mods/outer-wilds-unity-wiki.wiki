@@ -4,7 +4,10 @@
 
 <img width="406" height="380" alt="image" src="https://github.com/user-attachments/assets/93481199-d610-4220-b3da-ad968fcb97ec" />
 
-Add this to an empty GameObject. You assign the textures here. You might have to re-open the prefab/scene for it to actually be applied properly.
+Add this to an empty GameObject. You assign the textures here. 
+
+> [!IMPORTANT]
+> You might have to re-open the prefab/scene for it to actually be applied properly.
 
 # 3D Lookup Texture
 
