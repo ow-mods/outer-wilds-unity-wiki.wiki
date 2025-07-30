@@ -10,6 +10,8 @@
 
 To get the extra controls (at the bottom), put a cookie texture on a point light.
 
+Check NH docs for more info
+
 ## Gizmos
 
 <img width="596" height="514" alt="image" src="https://github.com/user-attachments/assets/09ff3a25-079f-44b1-9425-da2d9b9e8de2" />
