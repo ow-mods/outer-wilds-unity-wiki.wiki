@@ -13,4 +13,4 @@ Place the component next to your renderer.
 You can also put a ProxyShadowCasterGroup on a parent GameObject and it will apply to all children.
 
 > [!WARNING]
-> Proxy shadow casters do NOT respect sector culling. They will cast shadows even if the Renderer is disabled. Keep this in when optimizing.
+> Proxy shadow casters do NOT respect sector culling. They will cast shadows even if the Renderer is disabled. Keep this in mind when optimizing.
