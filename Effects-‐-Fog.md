@@ -1,5 +1,7 @@
 [video tutorial reference](https://www.youtube.com/watch?v=n9G7rHHhHGk&t=972s)
 
+[NH docs](https://nh.outerwildsmods.com/schemas/body-schema/defs/atmospheremodule/#fogDensity)
+
 # Fog Component
 
 <img width="406" height="380" alt="image" src="https://github.com/user-attachments/assets/93481199-d610-4220-b3da-ad968fcb97ec" />
@@ -11,6 +13,8 @@ Add this to an empty GameObject. You assign the textures here.
 
 > [!WARNING]
 > Only one fog can render at a time. Fog Imposter is a custom shader and material used for when you are far away. It has similar properties to this component, so you can just make a material with that shader and copy the properties over.
+
+Check NH docs for more info.
 
 ## Gizmos
 
