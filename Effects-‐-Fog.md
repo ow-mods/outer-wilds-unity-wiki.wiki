@@ -10,7 +10,7 @@ Planetary Fog is a sphere of fog used to add depth to planets.
 
 <img width="406" height="380" alt="image" src="https://github.com/user-attachments/assets/93481199-d610-4220-b3da-ad968fcb97ec" />
 
-Add this to an empty GameObject. You assign the textures here. 
+You assign the textures here.
 
 > [!IMPORTANT]
 > You might have to re-open the prefab or scene for fog to actually be applied properly.
