@@ -18,7 +18,7 @@ To get the extra controls (at the bottom), put a cookie texture on a point light
 
 <img width="256" height="256" alt="Ocean_GD_AmbientLightLookup" src="https://github.com/user-attachments/assets/1ffd5a3a-3b39-4a7d-85cf-7cc1631a9061" />
 
-Above is the 64x64 ambient light for Giant's Deep.
+Above is the 128x128 ambient light for Giant's Deep.
 
 The x axis is "time of day" (left is unused, middle is towards sun, right is away from sun). You can see how it's darker on the night side because less light gets there.
 
