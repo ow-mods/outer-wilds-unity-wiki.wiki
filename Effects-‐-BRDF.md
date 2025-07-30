@@ -22,6 +22,9 @@ The entire left half of the texture is unused because you can't see stuff facing
 > Make sure `Advanced > Read/Write Enabled` is checked
 
 > [!IMPORTANT]
+> Uncheck `Advanced > Generate Mip Maps` to prevent weird pixelated edges.
+
+> [!IMPORTANT]
 > The texture size needs to be 128x128 so it is the same size as the base game BRDF textures (although I guess you could also resize all of the base game ones too)
 
 # Usage
