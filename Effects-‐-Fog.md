@@ -16,7 +16,9 @@ You assign the textures here.
 > You might have to re-open the prefab or scene for fog to actually be applied properly.
 
 > [!WARNING]
-> Only one fog can render at a time. Fog Imposter is a custom shader and material used for when you are far away. It has similar properties to this component, so you can just make a material with that shader and copy the properties over.
+> Only one fog can render at a time. Fog Imposter fixes this with a custom shader and material used for when you are far away. It has similar properties to this component, so you can just make a material with that shader and copy the properties over.
+> 
+> I do not know what this material or shader is called, so it is currently not in unity-assets. Someone else go fix that maybe. Just use NH for now.
 
 Check NH docs for more info.
 
