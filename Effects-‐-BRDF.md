@@ -2,6 +2,8 @@
 
 ---
 
+BRDF is a special material type that is used for crystal-like materials (glass, geodes, etc).
+
 # Texture 
 
 <img width="256" height="256" alt="Terrain_DB_Egg_BRDF" src="https://github.com/user-attachments/assets/eac2d529-02a8-48f7-aa68-90474445da80" />
