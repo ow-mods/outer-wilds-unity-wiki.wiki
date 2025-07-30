@@ -9,7 +9,7 @@
 Add this to an empty GameObject. You assign the textures here. 
 
 > [!IMPORTANT]
-> You might have to re-open the prefab/scene for it to actually be applied properly.
+> You might have to re-open the prefab or scene for fog to actually be applied properly.
 
 > [!WARNING]
 > Only one fog can render at a time. Fog Imposter is a custom shader and material used for when you are far away. It has similar properties to this component, so you can just make a material with that shader and copy the properties over.
