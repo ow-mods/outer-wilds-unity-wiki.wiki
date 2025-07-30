@@ -4,6 +4,10 @@
 
 ---
 
+Ambient Light is a special kind of light that is used to add color to planets in the absence of any other light (like the sun).
+
+It is affected by occlusion, so SSAO post processing and materials with occlusion textures will darken it.
+
 # Component
 
 <img width="390" height="468" alt="image" src="https://github.com/user-attachments/assets/c419bb86-ad1d-4183-81dd-c21255d64773" />
