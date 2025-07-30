@@ -4,7 +4,7 @@
 
 # Texture 
 
-<img width="128" height="128" alt="Terrain_DB_Egg_BRDF" src="https://github.com/user-attachments/assets/eac2d529-02a8-48f7-aa68-90474445da80" />
+<img width="256" height="256" alt="Terrain_DB_Egg_BRDF" src="https://github.com/user-attachments/assets/eac2d529-02a8-48f7-aa68-90474445da80" />
 
 Above is the 128x128 BRDF texture for the anglerfish eggs. The video goes over what parts of the texture correspond to what in an intuitive way, but I will reiterate here.
 
