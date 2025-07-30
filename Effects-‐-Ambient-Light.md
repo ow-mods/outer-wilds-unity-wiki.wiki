@@ -6,6 +6,8 @@
 
 <img width="596" height="514" alt="image" src="https://github.com/user-attachments/assets/09ff3a25-079f-44b1-9425-da2d9b9e8de2" />
 
+There are handles for the inner and outer radius of the light that you can drag.
+
 # Inspector
 
 <img width="390" height="468" alt="image" src="https://github.com/user-attachments/assets/c419bb86-ad1d-4183-81dd-c21255d64773" />
