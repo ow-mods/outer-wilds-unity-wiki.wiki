@@ -2,6 +2,10 @@
 
 [NH docs](https://nh.outerwildsmods.com/schemas/body-schema/defs/atmospheremodule/#fogDensity)
 
+---
+
+Planetary Fog is a sphere of fog used to add depth to planets.
+
 # Fog Component
 
 <img width="406" height="380" alt="image" src="https://github.com/user-attachments/assets/93481199-d610-4220-b3da-ad968fcb97ec" />
