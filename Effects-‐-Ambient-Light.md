@@ -30,7 +30,7 @@ Above is the 128x128 ambient light for Giant's Deep.
 
 The x axis is "time of day" (left is unused, middle is day side, right is night side). You can see how it's darker on the night side because less light gets there.
 
-The y axis is surface direction (bottom is facing towards light, middle is perpendicular to the light, top is facing away from light). If you put an ambient light at the center of your planet, the floor will be the top, the wall will be the middle, and the ceiling will be the bottom. You can use this to approximate sky lighting (atmosphere color on the top for floors) and bounce lighting from the floor (floor color on the bottom for ceilings). You can see this is done above.
+The y axis is surface direction (top is facing away from light, middle is perpendicular to the light, bottom is facing towards light). If you put an ambient light at the center of your planet, the floor will be the top, the wall will be the middle, and the ceiling will be the bottom. You can use this to approximate sky lighting (atmosphere color on the top for floors) and bounce lighting from the floor (floor color on the bottom for ceilings). You can see this is done above.
 
 The entire left half of the texture is unused. I'm not sure why they did it this way.
 
