@@ -12,7 +12,7 @@ Above is the 128x128 BRDF texture for the anglerfish eggs. The video goes over w
 
 The x axis is the angle between the surface and the camera (left is facing away from camera, middle is perpendicular to camera, right is facing towards camera).
 
-The y axis is the angle between the surface and the light (left is facing towards light, middle is perpendicular to light, right is facing away from light).
+The y axis is the angle between the surface and the light (top is facing towards light, middle is perpendicular to light, bottom is facing away from light).
 
 You can see how the bottom right has red in it to look like the light shines through only when you are looking head-on at the surface. You can also see how there's a spot in the middle that only shows when the surface is perpendicular to both the light and the camera.
 
