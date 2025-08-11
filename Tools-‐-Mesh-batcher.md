@@ -36,4 +36,4 @@ You can also use `Tools > Batch All` to batch any MeshBatch scripts in the curre
 
 You may have to run `git config core.longpaths true` to commit the batched mesh files, as they have long names. (The names are that way to ensure uniqueness across different prefabs.)
 
-A good metric for if your batches are WAYYY too big (elaborated below) is if it doesn't fit into the GitHub file limit (100 mb).
+A good metric for if your batches are WAYYY too big is if it doesn't fit into the GitHub file limit (100 mb).
