@@ -8,6 +8,7 @@ This page is to document any interesting media, articles, portfolios, etc you fi
 - [Alex old design talk](https://www.youtube.com/watch?v=vGnce1Dp9BU)
 - [noclip design documentary](https://www.youtube.com/watch?v=LbY0mBXKKT0)
 - [noclip EOTE design podcast](https://www.youtube.com/watch?v=tz8Sw6X-knM)
+- [Alex prototypes/design podcast](https://www.youtube.com/watch?v=9p6N3MNt-YM)
 - [Loan design talk (in french)](https://www.youtube.com/watch?v=2maKAZW5ByY)
 - [overview video on design. has some Alex talking sections](https://www.youtube.com/watch?v=a5bNYbNAsFc)
 - [Kelsey writing talk](https://www.youtube.com/watch?v=QaGu9tGCNbI)
