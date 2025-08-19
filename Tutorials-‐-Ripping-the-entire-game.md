@@ -5,7 +5,7 @@ If you don't have access to Unity Assets, skip steps 6, 7, and 10.
 Scroll down on that page a bit to see the zip files under Assets. You probably want the `win_x64` one, assuming you're using Windows.
 1. In `View > Settings`, change `Shader Export Format` to `Yaml Asset`. Leave all other settings at defaults.\
 Click `Save` at the bottom to save the settings. You can save the settings to disk if you don't want to have to change this every time you open AssetRipper.
-1. In `View > Configuration Files`, go to `EngineResourceData` and use [this file](https://github.com/user-attachments/files/21846424/engine resource data.txt).
+1. In `View > Configuration Files`, go to `EngineResourceData` and use [this file](https://github.com/user-attachments/files/21846440/EngineResourceData.txt).
 1. Go to `File > Open Folder` and select the game folder (e.g. `C:\Program Files (x86)\Steam\steamapps\common\Outer Wilds`)
 1. Go to `Export > Export All Files`, select a folder, and click `Export Unity Project`.
 1. Delete `Scripts`, `Plugins`, and `Editor` in `Assets`. Delete `Packages` in `ExportedProject`.
