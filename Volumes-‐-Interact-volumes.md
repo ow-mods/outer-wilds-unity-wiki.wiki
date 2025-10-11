@@ -1,4 +1,4 @@
-Creating a custom interactable object in Unity is pretty easy. First of all, create a new empty GameObject as a child of the object you want to be interactable. Give the new object the following components:
+Creating a custom interactable object in Unity is pretty easy. First of all, create a new empty GameObject as a child of the object you want to be interactable. Place the object in the Interactible layer. Give the new object the following components:
 
 - Any base Unity 3D Collider (BoxCollider, SphereCollider, MeshCollider, etc.)
 - An InteractReceiver
