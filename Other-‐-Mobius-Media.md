@@ -11,6 +11,7 @@ This page is to document any interesting media, articles, portfolios, etc you fi
 - [Alex prototypes/design podcast](https://www.youtube.com/watch?v=9p6N3MNt-YM)
 - [Loan design talk (in french)](https://www.youtube.com/watch?v=2maKAZW5ByY)
 - [video about player retention. has Alex insights](https://www.youtube.com/watch?v=msABa06aiT0)
+- [video about TOTK. Alex compares OW to Skyward Sword and BOTW here](https://www.youtube.com/watch?v=WpO6AlNP070)
 - [overview video on design. has some Alex talking sections](https://www.youtube.com/watch?v=a5bNYbNAsFc)
 - [Kelsey writing talk](https://www.youtube.com/watch?v=QaGu9tGCNbI)
 - [switch optimization talk](https://www.youtube.com/watch?v=F9dZHEcpj6M)
