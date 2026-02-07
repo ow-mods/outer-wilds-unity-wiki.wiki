@@ -6,6 +6,7 @@ This page is to document any interesting media, articles, portfolios, etc you fi
 - [vertex painter tool, the one third party tool they used. can do AO baking!](https://discussions.unity.com/t/vertex-painter-for-unity-by-jason-booth-free/615964)
 - [Alex new design talk](https://www.youtube.com/watch?v=z_wFM7eDvd0)
 - [Alex old design talk](https://www.youtube.com/watch?v=vGnce1Dp9BU)
+- [another Alex interview](https://medium.com/@claire.boeck.172/interview-with-alex-beachum-ba7e21ee5d17)
 - [noclip design documentary](https://www.youtube.com/watch?v=LbY0mBXKKT0)
 - [noclip EOTE design podcast](https://www.youtube.com/watch?v=tz8Sw6X-knM)
 - [Alex prototypes/design podcast](https://www.youtube.com/watch?v=9p6N3MNt-YM)
