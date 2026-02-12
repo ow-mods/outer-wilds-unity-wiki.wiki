@@ -12,7 +12,8 @@ You should prefer this over manually copying files because it'll automatically i
 First, drag the desired GameObject from the `Hierarchy` tab to the `Project` tab to make it into a prefab. This is what you'll ultimately be exporting (most of the time, sometimes you may just want a single material or something). Double click the created prefab file to further edit it.
 
 You'll probably want to [unstream](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Unstreamer), as well as doing `Streetlights/Enable Colliders Under Selected` because many things in the rip have disabled colliders for some reason.\
-You should also move the stuff in your rip to a **uniquely named folder**. So the structure will be e.g. `Assets/JohnCorbyGameRip/Materials` instead of `Assets/Materials`. This way you won't conflict as much with other peoples' rips (since they'll have the same assets with different IDs, which can be overwritten and break things)
+
+If you're moving stuff from your rip into a shared project, you should also make a **uniquely named folder** that all of the assets in your rip will go into. The path to the materials in your rip might look something like `Assets/JohnCorbyGameRip/Materials` instead of `Assets/Materials`. This way, when you're importing assets into the shared project, they'll be placed under your own folder instead of a shared folder, where conflicts could be caused by somebody importing the exact same asset.
 > [!WARNING]
 > Move the stuff to a uniquely named folder AFTER unstreaming, and move it back temporarily if you need to unstream again.\
 > The unstreamer currently breaks if the assets are not in the location it expects. I'm planning on fixing this eventually.
