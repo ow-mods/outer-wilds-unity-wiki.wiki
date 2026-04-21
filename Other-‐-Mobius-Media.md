@@ -17,7 +17,6 @@ This page is to document any interesting media, articles, portfolios, etc you fi
 - [overview video on design. has some Alex talking sections](https://www.youtube.com/watch?v=a5bNYbNAsFc)
 - [Kelsey writing talk](https://www.youtube.com/watch?v=QaGu9tGCNbI)
 - [Kelsey writing video](https://www.youtube.com/watch?v=3UBbtWJzu8k)
-  - [and podcast](https://www.podpage.com/the-examined-game/writing-outer-wilds-joy-grief-and-letting-go-kelsey-beachum-outer-wilds-avowed-outer-worlds/)
 - [switch optimization talk](https://www.youtube.com/watch?v=F9dZHEcpj6M)
 - [Lara portfolio. talks about art processes](https://laracolson.artstation.com/projects/8l32Pw)
 - [Jon portfolio. shows kit pieces](https://www.artstation.com/artwork/8wkkZm)
