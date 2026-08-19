@@ -16,7 +16,7 @@ maybe put the note about the buoyancy here? otherwise put it in the fluid volume
 ## The volume
 This uses the standard effect volume system for the fluid and audio.
 
-The effect ruleset assigns a material to a small inverted sphere renderer that is around the player camera (EffectRuleset > RulesetDetector > UnderwaterEffectBubbleController)
+The effect ruleset assigns a material to a small inverted sphere renderer surrounding the camera (EffectRuleset > RulesetDetector > UnderwaterEffectBubbleController)
 
 ## The surface
 This is a normal renderer with a normal material/shader, except it also writes to the stencil TODO
