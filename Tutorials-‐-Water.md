@@ -28,6 +28,8 @@ This is a normal renderer with a normal material/shader, except it also writes t
 ## The stencil renderer
 TODO
 
+show shader stuff or talk about it idk
+
 
 
 show pictures of how the stencil works
