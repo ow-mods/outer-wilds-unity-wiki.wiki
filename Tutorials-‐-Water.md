@@ -20,13 +20,17 @@ This uses the standard effect volume system for the fluid and audio.
 
 See also [the NH Docs](https://nh.outerwildsmods.com/schemas/body-schema/defs/fluidvolumeinfo/) and [the wiki page](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Volumes-%E2%80%90-Effect-volumes#fluids)
 
-The effect ruleset assigns a material to a small inverted sphere renderer surrounding the camera (EffectRuleset > RulesetDetector > UnderwaterEffectBubbleController)
+The effect ruleset assigns a material to a small inverted sphere renderer surrounding the camera (EffectRuleset > RulesetDetector > UnderwaterEffectBubbleController). This sphere reads from the stencil to know whether to draw.
 
 ## The surface
-This is a normal renderer with a normal material/shader, except it also writes to the stencil TODO
+This is a normal renderer with a normal material/shader. It also reads the stencil for some reason that I do not understand.
 
 ## The stencil renderer
-Shader details:
+Writes to stencil
+
+## Stencil mechanics
+The stencil buffer is a screen-sized image that stores bits instead of colors for each pixel. Shaders can write to it and read from it to determine whether to draw.
+
 - Shader "Outer Wilds/Utility/Underwater Stencil" inverts bit 5
   - no ztest, no zwrite, no backface culling. so always draws even with things in front of it
 - Shader "Outer Wilds/Environment/Water" is on the water surface renderer. it reads bits 5 and 6 and draws if only bit 5 is set. i think this is for the underside of the water, but idk
