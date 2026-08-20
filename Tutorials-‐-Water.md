@@ -6,11 +6,11 @@ Water is made up of 3 parts:
 3. The stencil renderer. This is a volume that roughly matches the shape of the space you put the water in. It allows the distortion effect to function.
 
 # Setup
-show pictures of the setup here
+TODO show pictures of the setup here
 
-make sure to include specific setup details like the priority and uh render queue
+TODO make sure to include specific setup details like the priority and uh render queue
 
-maybe put the note about the buoyancy here? otherwise put it in the fluid volume page
+TODO maybe put the note about the buoyancy here? otherwise put it in the fluid volume page
 
 > [!NOTE]
 > NH does the effect ruleset setup for you using the GD underwater distortion material. Only make your own if you want something different. Make sure you have surfaceSize or soiOverride set. Code is [here](https://github.com/Outer-Wilds-New-Horizons/new-horizons/blob/main/NewHorizons/Builder/Atmosphere/VolumesBuilder.cs#L56-L59)
@@ -29,8 +29,12 @@ This is a normal renderer with a normal material/shader. It also reads the stenc
 ## The stencil renderer
 Writes to stencil
 
+TODO show shaders and materials in editor
+
 ## Stencil mechanics
 The stencil buffer is a screen-sized image that stores bits instead of colors for each pixel. Shaders can write to it and read from it to determine whether to draw.
+
+
 
 - Shader "Outer Wilds/Utility/Underwater Stencil" inverts bit 5
   - no ztest, no zwrite, no backface culling. so always draws even with things in front of it
@@ -44,10 +48,12 @@ Since the bits are inverted, being outside of the mesh means it inverts twice (o
 
 <img width="800" height="317" alt="image" src="https://github.com/user-attachments/assets/2019fd1a-d410-4aa2-917f-71b94ad78b6a" />
 
-show shaders and materials in editor
-
 # Special water
 
 ## Giant's Deep
 
+TODO someone look into this. should be fairly similar mechanics, with a water surface shader, a stencil writing shader, and a stencil reading shader
+
 ## Ring World
+
+TODO someone look into this. should be fairly similar mechanics, with a water surface shader, a stencil writing shader, and a stencil reading shader
