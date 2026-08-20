@@ -45,3 +45,9 @@ Since the bits are inverted, being outside of the mesh means it inverts twice (o
 <img width="800" height="317" alt="image" src="https://github.com/user-attachments/assets/2019fd1a-d410-4aa2-917f-71b94ad78b6a" />
 
 show shaders and materials in editor
+
+# Special water
+
+## Giant's Deep
+
+## Ring World
