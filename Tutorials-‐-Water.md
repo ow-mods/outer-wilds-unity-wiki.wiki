@@ -12,7 +12,8 @@ make sure to include specific setup details like the priority and uh render queu
 
 maybe put the note about the buoyancy here? otherwise put it in the fluid volume page
 
-NH does the effect ruleset setup for you using the GD underwater distortion material. Only make your own if you want something different. Make sure you have surfaceSize or soiOverride set. Code is [here](https://github.com/Outer-Wilds-New-Horizons/new-horizons/blob/main/NewHorizons/Builder/Atmosphere/VolumesBuilder.cs#L56-L59)
+> [!NOTE]
+> NH does the effect ruleset setup for you using the GD underwater distortion material. Only make your own if you want something different. Make sure you have surfaceSize or soiOverride set. Code is [here](https://github.com/Outer-Wilds-New-Horizons/new-horizons/blob/main/NewHorizons/Builder/Atmosphere/VolumesBuilder.cs#L56-L59)
 
 # How it works
 ## The volume
