@@ -6,18 +6,24 @@ Water is made up of 3 parts:
 3. The stencil renderer. This is a volume that roughly matches the shape of the space you put the water in. It allows the distortion effect to function.
 
 # Setup
+## The volume
+The effect ruleset should have type Underwater
+
+> [!NOTE]
+> NH does the effect ruleset setup for you using the GD distortion underwater material. Only make your own if you want something different. Make sure you have surfaceSize or soiOverride set. Code is [here](https://github.com/Outer-Wilds-New-Horizons/new-horizons/blob/main/NewHorizons/Builder/Atmosphere/VolumesBuilder.cs#L56-L59)
+
+## The water surface
+
+## The stencil render
+The stencil volume should match up closely with the water surface so that the underwater effect matches with the surface
+
+You can test that the stencil works in editor by making a sphere underwater with the effect ruleset material and moving your camera inside of it.
+
 TODO show pictures of the setup here
 
 TODO make sure to include specific setup details like the priority and uh render queue
 
 TODO maybe put the note about the buoyancy here? otherwise put it in the fluid volume page
-
-The stencil volume should match up closely with the water surface so that the underwater effect matches with the surface
-
-The effect ruleset should have type Underwater
-
-> [!NOTE]
-> NH does the effect ruleset setup for you using the GD distortion underwater material. Only make your own if you want something different. Make sure you have surfaceSize or soiOverride set. Code is [here](https://github.com/Outer-Wilds-New-Horizons/new-horizons/blob/main/NewHorizons/Builder/Atmosphere/VolumesBuilder.cs#L56-L59)
 
 # How it works
 ## The volume
@@ -27,7 +33,7 @@ See also [the NH Docs](https://nh.outerwildsmods.com/schemas/body-schema/defs/fl
 
 The effect ruleset assigns a material to a small inverted sphere renderer surrounding the camera (EffectRuleset > RulesetDetector > UnderwaterEffectBubbleController). This sphere reads from the stencil to know whether to draw.
 
-## The surface
+## The water surface
 This is a normal renderer with a normal material/shader. It also reads the stencil for some reason that I do not understand.
 
 ## The stencil renderer
