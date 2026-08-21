@@ -50,13 +50,15 @@ The stencil buffer is a screen-sized image that stores bits instead of colors fo
   - i think this is for the underside of the water, but idk
 - Shader "Outer Wilds/Effects/Effect Bubble/Distort"\
   Material VFX_UnderwaterEffectBubble_mat\
-  BONUS: Shader "Outer Wilds/Effects/Effect Bubble/Distort and Fog (Ringworld)"\
-  BONUS: Shader "Outer Wilds/Environment/Giant's Deep/Ocean Fog"
+  Shader "Outer Wilds/Effects/Effect Bubble/Distort and Fog (Ringworld)"\
+  Material Effects_IP_UnderwaterFogEffectBubble\
+  Shader "Outer Wilds/Environment/Giant's Deep/Ocean Fog"
   - the sphere around the player camera
   - reads bits 5 and 6 and draws if only bit 5 is set
   - no ztest, no zwrite, no backface culling. so always draws even with things in front of it
-- BONUS: Shader "Outer Wilds/Utility/Ship Interior Stencil"\
-  BONUS: Shader "Outer Wilds/Utility/Ship Viewport Stencil"
+- BONUS:
+  Shader "Outer Wilds/Utility/Ship Interior Stencil"\
+  Shader "Outer Wilds/Utility/Ship Viewport Stencil"
   - this makes you not see underwater when you're inside the ship. also used for the sunken probe module
   - inverts bit 6
   - no ztest, no zwrite, no backface culling. so always draws even with things in front of it
