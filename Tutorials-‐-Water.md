@@ -36,12 +36,22 @@ The stencil buffer is a screen-sized image that stores bits instead of colors fo
 
 
 
-- Shader "Outer Wilds/Utility/Water Stencil" inverts bit 5
+- Shader "Outer Wilds/Utility/Water Stencil"
+  - inverts bit 5
   - no ztest, no zwrite, no backface culling. so always draws even with things in front of it
-- Shader "Outer Wilds/Environment/Water" is on the water surface renderer. it reads bits 5 and 6 and draws if only bit 5 is set. i think this is for the underside of the water, but idk
-- Shader "Outer Wilds/Effects/Effect Bubble/Distort" is the sphere around the player camera. it reads bits 5 and 6 and draws if only bit 5 is set
+- Shader "Outer Wilds/Environment/Water"
+  - the water surface renderer
+  - reads bits 5 and 6 and draws if only bit 5 is set
+  - i think this is for the underside of the water, but idk
+- Shader "Outer Wilds/Effects/Effect Bubble/Distort" 
+  - the sphere around the player camera
+  - reads bits 5 and 6 and draws if only bit 5 is set
   - no ztest, no zwrite, no backface culling. so always draws even with things in front of it
-- BONUS: Shader "Outer Wilds/Utility/Ship Interior Stencil" and "Viewport Stencil" inverts bit 6. this makes you not see underwater when you're inside the ship. also used for the sunken probe module
+- BONUS: Shader "Outer Wilds/Utility/Ship Interior Stencil"\
+  BONUS: Shader "Outer Wilds/Utility/Ship Viewport Stencil"
+  - inverts bit 6
+  - this makes you not see underwater when you're inside the ship
+  - also used for the sunken probe module
   - no ztest, no zwrite, no backface culling. so always draws even with things in front of it
 
 Since the bits are inverted, being outside of the mesh means it inverts twice (one for front face and one for backface), the bit stays 0. being inside the shape only inverts once, so you see the distortion effect or whatever else
