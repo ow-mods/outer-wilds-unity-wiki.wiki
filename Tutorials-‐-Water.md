@@ -48,7 +48,7 @@ The stencil buffer is a screen-sized image that stores bits instead of colors fo
   - reads bits 5 and 6 and draws if only bit 5 is set
   - no ztest, no zwrite, no backface culling. so always draws even with things in front of it
 - BONUS: Shader "Outer Wilds/Utility/Ship Interior Stencil"\
-  BONUS: Shader "Outer Wilds/Utility/Ship Viewport Stencil"
+  Shader "Outer Wilds/Utility/Ship Viewport Stencil"
   - inverts bit 6
   - this makes you not see underwater when you're inside the ship
   - also used for the sunken probe module
