@@ -19,6 +19,9 @@ The stencil volume should match up closely with the water surface so that the un
 
 You can test that the stencil works in editor by making a sphere underwater with the effect ruleset material and moving your camera inside of it.
 
+> [!WARNING]
+> If you have any holes in your stencil mesh, the underwater effect with "leak" through it! This actually happens in base game in some places on Timber Hearth
+
 TODO show pictures of the setup here
 
 TODO make sure to include specific setup details like the priority and uh render queue
