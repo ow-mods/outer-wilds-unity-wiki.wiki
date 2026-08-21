@@ -34,17 +34,17 @@ TODO show shaders and materials in editor
 ## Stencil mechanics
 The stencil buffer is a screen-sized image that stores bits instead of colors for each pixel. Shaders can write to it and read from it to determine whether to draw.
 
-- Shader "Outer Wilds/Utility/Water Stencil"
+- Shader "Outer Wilds/Utility/Water Stencil"\
   Shader "Outer Wilds/Utility/Underwater Stencil"
   - the stencil renderer
   - inverts bit 5
   - no ztest, no zwrite, no backface culling. so always draws even with things in front of it
-- Shader "Outer Wilds/Environment/Water"
+- Shader "Outer Wilds/Environment/Water"\
   Material Terrain_TH_Water_v2_mat
   - the water surface renderer
   - reads bits 5 and 6 and draws if only bit 5 is set
   - i think this is for the underside of the water, but idk
-- Shader "Outer Wilds/Effects/Effect Bubble/Distort" 
+- Shader "Outer Wilds/Effects/Effect Bubble/Distort"\
   Material VFX_UnderwaterEffectBubble_mat
   - the sphere around the player camera
   - reads bits 5 and 6 and draws if only bit 5 is set
