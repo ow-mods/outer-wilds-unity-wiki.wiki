@@ -49,8 +49,9 @@ The stencil buffer is a screen-sized image that stores bits instead of colors fo
   - reads bits 5 and 6 and draws if only bit 5 is set
   - i think this is for the underside of the water, but idk
 - Shader "Outer Wilds/Effects/Effect Bubble/Distort"\
-  Material VFX_UnderwaterEffectBubble_mat
-  BONUS: Shader "Outer Wilds/Effects/Effect Bubble/Distort and Fog (Ringworld)"
+  Material VFX_UnderwaterEffectBubble_mat\
+  BONUS: Shader "Outer Wilds/Effects/Effect Bubble/Distort and Fog (Ringworld)"\
+  BONUS: Shader "Outer Wilds/Environment/Giant's Deep/Ocean Fog"
   - the sphere around the player camera
   - reads bits 5 and 6 and draws if only bit 5 is set
   - no ztest, no zwrite, no backface culling. so always draws even with things in front of it
