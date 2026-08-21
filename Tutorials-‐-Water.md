@@ -34,7 +34,7 @@ TODO show shaders and materials in editor
 ## Stencil mechanics
 The stencil buffer is a screen-sized image that stores bits instead of colors for each pixel. Shaders can write to it and read from it to determine whether to draw.
 
-
+Look for materials with these shaders for examples.
 
 - Shader "Outer Wilds/Utility/Water Stencil"
   Shader "Outer Wilds/Utility/Underwater Stencil"
