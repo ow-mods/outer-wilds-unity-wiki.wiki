@@ -6,6 +6,8 @@ Water is made up of 3 parts:
 3. The stencil renderer. This is a volume that roughly matches the shape of the space you put the water in. It allows the distortion effect to function.
 
 # Setup
+If you want materials and shaders to steal from, look below
+
 ## The volume
 The effect ruleset should have type Underwater
 
