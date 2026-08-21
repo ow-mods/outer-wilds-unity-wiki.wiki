@@ -12,6 +12,8 @@ TODO make sure to include specific setup details like the priority and uh render
 
 TODO maybe put the note about the buoyancy here? otherwise put it in the fluid volume page
 
+The stencil volume should match up closely with the water surface so that the underwater effect matches with the surface
+
 The effect ruleset should have type Underwater
 
 > [!NOTE]
