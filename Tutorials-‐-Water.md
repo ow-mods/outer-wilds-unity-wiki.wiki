@@ -17,7 +17,7 @@ The stencil volume should match up closely with the water surface so that the un
 The effect ruleset should have type Underwater
 
 > [!NOTE]
-> NH does the effect ruleset setup for you using the GD underwater material. Only make your own if you want something different. Make sure you have surfaceSize or soiOverride set. Code is [here](https://github.com/Outer-Wilds-New-Horizons/new-horizons/blob/main/NewHorizons/Builder/Atmosphere/VolumesBuilder.cs#L56-L59)
+> NH does the effect ruleset setup for you using the GD distortion underwater material. Only make your own if you want something different. Make sure you have surfaceSize or soiOverride set. Code is [here](https://github.com/Outer-Wilds-New-Horizons/new-horizons/blob/main/NewHorizons/Builder/Atmosphere/VolumesBuilder.cs#L56-L59)
 
 # How it works
 ## The volume
