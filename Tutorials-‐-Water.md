@@ -37,6 +37,8 @@ The stencil buffer is a screen-sized image that stores bits instead of colors fo
 
 
 - Shader "Outer Wilds/Utility/Water Stencil"
+  Shader "Outer Wilds/Utility/Underwater Stencil"
+  - the stencil renderer
   - inverts bit 5
   - no ztest, no zwrite, no backface culling. so always draws even with things in front of it
 - Shader "Outer Wilds/Environment/Water"
