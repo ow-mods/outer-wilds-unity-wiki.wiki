@@ -3,14 +3,20 @@
 This is a knowledge base for all Unity-related Outer Wilds things. It uses GitHub wikis instead of its own site to make it as low-maintenance and easy to contribute to as possible.
 
 # Getting Started
-I would start by reading the pages starting with "Tutorials". GitHub requires you click on the Pages dropdown and then "Show more pages" to see all of the pages.
-
-More specifically, the typical workflow usually goes like:
+This teaches you how to go from having nothing to having an assetbundle that you can load in game
 1. [Getting access to the Unity Assets repository](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Outer-Wilds-Unity-Assets-repository)
 1. [Ripping the game](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Ripping-the-entire-game)
 1. [Taking game assets from your rip](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Taking-prefabs-from-your-game-rip)
 1. [Using scripts from your mod](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Using-custom-scripts)
 1. [Exporting your mod assets into AssetBundles](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Using-AssetBundles)
+
+# Page Categories
+GitHub requires you click on the Pages dropdown and then "Show more pages" to see all of the pages.
+Tutorials - various workflows and setup guides
+Tools - tutorials and usage of all the editor tools unity-assets provides
+Volumes - tutorials and usage of Outer Wilds's volume system. Start with the [trigger volumes page](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Volumes-%E2%80%90-Trigger-volumes)
+Effects - tutorials and usage of Outer Wilds's special vfx
+Kits - tutorials and usage of building kits for nomai and inhabitants
 
 ## Other Helpful Links
 - [OWML Docs](https://owml.outerwildsmods.com/)
