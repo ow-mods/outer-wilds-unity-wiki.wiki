@@ -6,11 +6,12 @@ These are the main usages I see for needing Unity Assets:
 
 If you don't do these things, you can probably get by without having access. You can make a mod entirely without the repository (e.g. only using New Horizons, using the older Outer Wilds Unity Template, or making your own Unity project). You can even make a game rip without Unity Assets, you just don't get tools like the unstreamer which means more work on your end.
 
-# How to access
+# How to access and use
 1. Go to the [modding Discord](https://discord.gg/9vE5aHxcF9)
 1. Ping the `@Outer Wilds Unity Assets Invite` role with your GitHub username and what you are going to do with the repository.
 1. Once you have access, download and extract [the zip of the repository](https://github.com/ow-mods/outer-wilds-unity-assets/archive/refs/heads/main.zip)
 1. Assuming you have Unity Hub installed, go to Projects > Add and add the folder you extracted, and then open that project
+1. You can use git or a git client like SourceTree to make the project into a repository, so you can track changes you make. Also good for working in teams (you can make a private repository on Github and all work together)
 
 ## Why is it like this?
 This repository contains assets used by Outer Wilds. We make this repository private to give us a legal shield, as it makes sure we know who uses it and that they have a legitimate reason to need it.
