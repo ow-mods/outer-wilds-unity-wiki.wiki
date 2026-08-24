@@ -12,6 +12,7 @@ Make sure to grab the latest version of unity-assets when you start a new projec
 1. (if using a game rip) [Taking game assets from your rip](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Taking-prefabs-from-your-game-rip)
 1. [Using scripts from your mod in editor](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Using-custom-scripts)
 1. [Exporting your mod assets into AssetBundles](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Using-AssetBundles)
+1. [Using Git/GitHub with your project (good for collaboration)](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Git-Usage)
 
 Check out [this page](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Other-%E2%80%90-Weird-bugs-and-edge-cases) for common problems and their solutions
 
