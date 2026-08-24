@@ -22,7 +22,7 @@ GitHub requires you click on the Pages dropdown and then "Show more pages" to se
 - Kits - tutorials and usage of building kits for nomai and inhabitants
 - Other - anything else
 
-# Other Helpful Links
+## Other Helpful Links
 - [OWML Docs](https://owml.outerwildsmods.com/)
 - [NH Docs](https://nh.outerwildsmods.com/)
 ---
