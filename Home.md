@@ -3,7 +3,10 @@
 This is a knowledge base for all Unity-related Outer Wilds things. It uses GitHub wikis instead of its own site to make it as low-maintenance and easy to contribute to as possible.
 
 # Getting Started
-This teaches you how to go from having nothing to having an assetbundle that you can load in game
+This teaches you how to go from having nothing to having an assetbundle that you can load in game.
+
+Make sure to grab the latest version of unity-assets when you start a new project, as updates can fix bugs!
+
 1. [Getting access to the Unity Assets repository](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Outer-Wilds-Unity-Assets-repository)
 1. [Ripping the game](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Ripping-the-entire-game)
 1. [Taking game assets from your rip](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Taking-prefabs-from-your-game-rip)
@@ -19,7 +22,7 @@ GitHub requires you click on the Pages dropdown and then "Show more pages" to se
 - Kits - tutorials and usage of building kits for nomai and inhabitants
 - Other - anything else
 
-## Other Helpful Links
+# Other Helpful Links
 - [OWML Docs](https://owml.outerwildsmods.com/)
 - [NH Docs](https://nh.outerwildsmods.com/)
 ---
