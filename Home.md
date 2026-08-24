@@ -12,11 +12,12 @@ This teaches you how to go from having nothing to having an assetbundle that you
 
 # Page Categories
 GitHub requires you click on the Pages dropdown and then "Show more pages" to see all of the pages.
-Tutorials - various workflows and setup guides
-Tools - tutorials and usage of all the editor tools unity-assets provides
-Volumes - tutorials and usage of Outer Wilds's volume system. Start with the [trigger volumes page](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Volumes-%E2%80%90-Trigger-volumes)
-Effects - tutorials and usage of Outer Wilds's special vfx
-Kits - tutorials and usage of building kits for nomai and inhabitants
+- Tutorials - various workflows and setup guides
+- Tools - tutorials and usage of all the editor tools unity-assets provides
+- Volumes - tutorials and usage of Outer Wilds's volume system. Start with the [trigger volumes page](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Volumes-%E2%80%90-Trigger-volumes)
+- Effects - tutorials and usage of Outer Wilds's special vfx
+- Kits - tutorials and usage of building kits for nomai and inhabitants
+- Other - anything else
 
 ## Other Helpful Links
 - [OWML Docs](https://owml.outerwildsmods.com/)
