@@ -16,3 +16,11 @@ It's up to you how you want to organize your bundles, but all you really need to
 # Importing prefab into New Horizons
 
 See the examples [here](https://nh.outerwildsmods.com/guides/details/#examples)
+
+# Important Github note
+
+Individual files can not be larger than 100mb. Github will not let you commit them.
+
+Either remove and gitignore your bundles if they get too big, or split up the bundles into multiple smaller ones (e.g. moving texture to its own bundle) by dragging the assets out.
+
+Using NH, you need to [preload](https://nh.outerwildsmods.com/schemas/addon-manifest-schema/#preloadAssetBundles) these other bundles before loading the bundle with the prefabs as normal
