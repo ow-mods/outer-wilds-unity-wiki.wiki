@@ -9,7 +9,8 @@ If you don't do these things, you can probably get by without having access. You
 # How to access
 1. Go to the [modding Discord](https://discord.gg/9vE5aHxcF9)
 1. Ping the `@Outer Wilds Unity Assets Invite` role with your GitHub username and what you are going to do with the repository.
-1. Once you have access, go to [the repository](https://github.com/ow-mods/outer-wilds-unity-assets) and clone it
+1. Once you have access, download and extract [the zip of the repository](https://github.com/ow-mods/outer-wilds-unity-assets/archive/refs/heads/main.zip)
+1. Assuming you have Unity Hub installed, go to Projects > Add and add the folder you extracted, and then open that project
 
 ## Why is it like this?
 This repository contains assets used by Outer Wilds. We make this repository private to give us a legal shield, as it makes sure we know who uses it and that they have a legitimate reason to need it.
