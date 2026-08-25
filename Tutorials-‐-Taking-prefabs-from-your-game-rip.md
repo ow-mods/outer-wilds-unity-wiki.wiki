@@ -6,6 +6,13 @@ This is how you bring content from unity project to unity project (e.g. from you
 
 You should prefer this over manually copying files because it'll automatically include dependencies (e.g. exporting a Material will include any textures used).
 
+# Collaboration note
+When working with other people, it's important to keep in mind that each person will have their own version of the assets. If multiple people import the same prefab into one project, the resource files (e.g. textures) will conflict and one version of the prefab will break and need to be corrected (will usually be invisible or magenta)
+
+For this reason, you should either
+1. Have one person do transfer all the ripped assets
+2. Communicate clearly who is transferring what to minimize overlap and lessen the number of conflicts to correct
+
 # Exporting from one project (presumably your game rip)
 
 ## Preparation
@@ -13,11 +20,12 @@ First, drag the desired GameObject from the `Hierarchy` tab to the `Project` tab
 
 You'll probably want to [unstream](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Unstreamer), as well as doing `Streetlights/Enable Colliders Under Selected` because many things in the rip have disabled colliders for some reason.\
 
-As a side note, unstreaming can help with modelling software, because then you can [export to an fbx file](https://docs.unity3d.com/Packages/com.unity.formats.fbx@5.1/manual/export-gameobjects.html) straight from the game.\
+> [!NOTE]
+Unstreaming can also help with modelling software, because then you can [export to an fbx file](https://docs.unity3d.com/Packages/com.unity.formats.fbx@5.1/manual/export-gameobjects.html) straight from the game.\
 ![fbx export settings](https://docs.unity3d.com/Packages/com.unity.formats.fbx@5.1/manual/images/FBXExporter_ExportOptionsWindow.png)\
 I'm not sure what the best settings are here for something like blender. Someone more knowledgeable will have to update this page for those.
 
-## Go time
+## Exporting
 [unity docs reference](https://docs.unity3d.com/Manual/AssetPackagesCreate.html)
 
 ![export package settings](https://github.com/user-attachments/assets/093d062c-a1cd-4cad-9fb3-33b59ede4234)
