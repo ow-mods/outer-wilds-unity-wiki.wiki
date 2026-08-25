@@ -7,7 +7,7 @@ For this reason, I recommend [SourceTree](https://www.sourcetreeapp.com/). It ha
 Please follow [this tutorial](https://www.youtube.com/watch?v=EQB-N-ClO9g) to set up unity to work with SourceTree. The gist is
 1. Tell SourceTree to use UnityYAMLMerge when merging
 2. Tell UnityYAMLMerge to use Meld for anything it can't figure out
-3. Continue to pull and merge as normal, and it will use Unity's tools to make your files work better
+3. Continue to pull and merge as normal, and it will use Unity's tools to make handling conflicts much easier
 
 # Other tips
 When working in teams, it's a good idea to split up your main planet prefabs into smaller subprefabs. This way, multiple people are editing different files, leading to less merge conflicts.
