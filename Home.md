@@ -10,7 +10,7 @@ Make sure to grab the latest version of unity-assets when you start a new projec
 1. [Getting access and using the Unity Assets repository](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Outer-Wilds-Unity-Assets-repository)
 1. [Using Git/GitHub with your project (good for collaboration)](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Git-Usage)
 1. (if using a game rip) [Ripping the game](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Ripping-the-entire-game)
-1. (if using a game rip) [Taking game assets from your rip](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Taking-prefabs-from-your-game-rip)
+1. (if using a game rip) [Transferring game assets from your rip to your project](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Taking-prefabs-from-your-game-rip)
 1. [Using scripts from your mod in editor](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Using-custom-scripts)
 1. [Exporting your mod assets into AssetBundles](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Using-AssetBundles)
 
