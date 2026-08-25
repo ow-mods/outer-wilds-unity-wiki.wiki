@@ -5,7 +5,7 @@ This is a knowledge base for all Unity-related Outer Wilds things. It uses GitHu
 # Getting Started
 This teaches you how to go from having nothing to having an assetbundle that you can load in game.
 
-Make sure to grab the latest version of unity-assets when you start a new project, as updates can fix bugs!
+Make sure to grab the latest version of unity-assets when you start a new project, as updates fix bugs and improve tools!
 
 1. [Getting access and using the Unity Assets repository](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Outer-Wilds-Unity-Assets-repository)
 1. (if using a game rip) [Ripping the game](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Ripping-the-entire-game)
