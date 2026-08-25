@@ -1,11 +1,15 @@
-Talk about SourceTree here
+If you are new, you may be used to using Github Desktop for your git needs. However, Unity has some of their own special tools that makes working in git a lot easier. Unfortunately, Github Desktop does not easily integrate with these tools, meaning you need to use the command line (scary for beginners).
 
-and UnityYamlMerge
+For this reason, I recommend [SourceTree](https://www.sourcetreeapp.com/). It has plenty of tutorials, and the workflow of tracking and pushing changes is fairly similar to github desktop. For this reason, I will not go over it comprehensively here.
 
-https://www.youtube.com/watch?v=EQB-N-ClO9g
+# SourceTree and Unity
 
-look up how to use sourcetree and git otherwise, this is just for unity-specific things
+Please follow [this tutorial](https://www.youtube.com/watch?v=EQB-N-ClO9g) to set up unity to work with SourceTree. The gist is
+1. Tell SourceTree to use UnityYAMLMerge when merging
+2. Tell UnityYAMLMerge to use Meld for anything it can't figure out
+3. Continue to pull and merge as normal, and it will use Unity's tools to make your files work better
 
-also talk about splitting up prefabs to make collaboration easier
+# Other tips
+When working in teams, it's a good idea to split up your main planet prefabs into smaller subprefabs. This way, multiple people are editing different files, leading to less merge conflicts.
 
-also maybe talk about multiple people with game rips?
+Proceed with caution when multiple people are collaborating with multiple game rips. I elaborate on this point [here](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Taking-prefabs-from-your-game-rip#collaboration-note)
