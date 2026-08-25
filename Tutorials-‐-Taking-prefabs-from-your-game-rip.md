@@ -18,7 +18,7 @@ For this reason, you should either
 ## Preparation
 First, drag the desired GameObject from the `Hierarchy` tab to the `Project` tab to make it into a prefab. This is what you'll ultimately be exporting (most of the time, sometimes you may just want a single material or something). Double click the created prefab file to further edit it.
 
-You'll probably want to [unstream](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Unstreamer), as well as doing `Streetlights/Enable Colliders Under Selected` because many things in the rip have disabled colliders for some reason.\
+You'll probably want to [unstream](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Unstreamer), as well as doing `Streetlights/Enable Colliders Under Selected` because many things in the rip have disabled colliders for some reason.
 
 > [!NOTE]
 Unstreaming can also help with modelling software, because then you can [export to an fbx file](https://docs.unity3d.com/Packages/com.unity.formats.fbx@5.1/manual/export-gameobjects.html) straight from the game.\
