@@ -1,4 +1,4 @@
-Requires [outer-wilds-unity-assets](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki#outer-wilds-unity-assets)
+Requires [outer-wilds-unity-assets](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Outer-Wilds-Unity-Assets-repository)
 
 # [Old-ish features video](https://www.youtube.com/watch?v=n9G7rHHhHGk)
 ## Points missed in video:
