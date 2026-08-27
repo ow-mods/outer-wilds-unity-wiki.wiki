@@ -10,7 +10,7 @@ Please follow [this tutorial](https://www.youtube.com/watch?v=EQB-N-ClO9g) to se
 3. Continue to pull and merge as normal, and it will use Unity's tools to make handling conflicts much easier
 
 # Other tips
-Pull before you work, and commit + push regularly to minimize conflicts with others (it also it easier when can roll back small amounts of change)
+Pull before you work, and commit + push regularly to minimize conflicts with others (it also is easier when can roll back small amounts of change)
 
 When working in teams, it's a good idea to split up your main planet prefabs into smaller subprefabs. This way, multiple people are editing different files, leading to less merge conflicts.
 
