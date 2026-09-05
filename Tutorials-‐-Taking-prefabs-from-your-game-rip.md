@@ -7,7 +7,7 @@ This is how you bring content from unity project to unity project (e.g. from you
 You should prefer this over manually copying files because it'll automatically include dependencies (e.g. exporting a Material will include any textures used).
 
 # Collaboration note
-When working with other people, it's important to keep in mind that each person will have their own version of the assets. If multiple people import the same prefab into one project, the resource files (e.g. textures) will conflict and **one version of the prefab will break and need to be corrected** (will usually be invisible or magenta)
+When working with other people, it's important to keep in mind that each person will have their own version of the rip assets. If multiple people import the same prefab into one project, the resource files (e.g. textures) will conflict and **one version of the prefab will break and need to be corrected** (will usually be invisible or magenta)
 
 For this reason, you should either
 1. Have one person do the transferring of the ripped assets into your project
