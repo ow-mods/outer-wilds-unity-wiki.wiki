@@ -9,7 +9,7 @@ If you don't do these things, you can probably get by without having access. You
 # How to access and use
 1. Go to the [modding Discord](https://discord.gg/9vE5aHxcF9)
 1. Ping the `@Outer Wilds Unity Assets Invite` role with your GitHub username and what you are going to do with the repository.
-1. Once you have access, download and extract [the zip of the repository](https://github.com/ow-mods/outer-wilds-unity-assets/archive/refs/heads/main.zip)
+1. Once you have access, download and extract [the zip of the repository](https://github.com/ow-mods/outer-wilds-unity-assets/archive/refs/heads/main.zip). You should now have a folder with `Assets`, `Packages`, etc. in it
 1. Assuming you have Unity Hub installed, go to Projects > Add and add the folder you extracted, and then open that project
 1. You can use git or a git client like SourceTree to make the project into a repository, so you can track and rollback changes you make. Also good for working in teams (you can make a private repository on Github and all work together)\
 See [this page](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tutorials-%E2%80%90-Git-Usage) for my recommended git setup
