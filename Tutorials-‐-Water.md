@@ -38,7 +38,7 @@ This uses the standard effect volume system for the fluid and audio.
 
 See also [the NH Docs](https://nh.outerwildsmods.com/schemas/body-schema/defs/fluidvolumeinfo/) and [the wiki page](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Volumes-%E2%80%90-Effect-volumes#fluids)
 
-The effect ruleset assigns a material to a small inverted sphere renderer surrounding the camera (EffectRuleset > RulesetDetector > UnderwaterEffectBubbleController). This sphere reads from the stencil to know whether to draw.
+The effect ruleset assigns a material to a small inverted sphere renderer surrounding the camera (code path is EffectRuleset > RulesetDetector > UnderwaterEffectBubbleController). This sphere reads from the stencil to know whether to draw.
 
 ## The water surface
 This is a normal renderer with a normal material/shader. It also reads the stencil for some reason that I do not understand.
