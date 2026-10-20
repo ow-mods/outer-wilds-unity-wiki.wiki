@@ -1,3 +1,5 @@
+TODO reference [this conversation](https://discord.com/channels/929708786027999262/929787137895854100/1539754319233024021) to account for the details
+
 # Overview
 
 Water is made up of 3 parts:
