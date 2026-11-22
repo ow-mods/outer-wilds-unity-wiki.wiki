@@ -32,7 +32,8 @@ Toggle on the *Stick* tool and move your object toward the reference object unti
 
 <img width="567" height="309" alt="ezgif-3e6080b9e096dde5" src="https://github.com/user-attachments/assets/ab721d56-48d3-4760-82d9-1b76ad5377e4" />
 
-### Step 5: Make sure *Stick* is still enabled and toggle on the *Align* tool. This will allow you to move your object along the surface of a sphere or planet.
+### Step 5:
+Make sure *Stick* is still enabled and toggle on the *Align* tool. This will allow you to move your object along the surface of a sphere or planet.
 
 <img width="563" height="305" alt="ezgif-30ab9aacb4679275" src="https://github.com/user-attachments/assets/1a2497d7-6bf6-4ead-af9b-3b23560fcc4b" />
 
