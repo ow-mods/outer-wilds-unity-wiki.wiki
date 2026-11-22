@@ -105,7 +105,7 @@ https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/26f0a341-c76f
 Here is a chart of each image and its corresponding index.
 
 ### Small
-![Decal_DW_GhostPortraits_d](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/792cbed6-ee48-4229-a288-0bf1d55be3eb)
+![Decal_DW_GhostPortraits_d](https://github.com/user-attachments/assets/c37beee2-af9c-40d4-b4ef-3b013760c00f)
 
 ### Large
 ![Decal_DW_TallPictures_d](https://github.com/ow-mods/outer-wilds-unity-wiki/assets/100093626/675296a6-9ad4-4688-8c30-4d398b6b1b42)
