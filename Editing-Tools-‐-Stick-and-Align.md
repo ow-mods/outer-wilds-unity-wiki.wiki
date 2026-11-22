@@ -14,15 +14,15 @@ To properly use the Stick and Align tools, you will need a GameObject to serve a
 **Align** alters the object's *rotation*. If you enable the **Align** key, your object's rotation will then *align to the volume's surface*, making planet detailing much less of a hassle in Unity.
 
 ## Detailing with Stick and Align
-### Step 1 
+### Step 1:
 Create a new GameObject.
 
-### Step 2
+### Step 2:
 Set that object as a reference.
 
 <img width="427" height="482" alt="image" src="https://github.com/user-attachments/assets/3ed0ecc7-9203-4851-8801-0acc9356f5c1" />
 
-### Step 3
+### Step 3:
 Set the mode to *Radius*.
 
 <img width="471" height="108" alt="image" src="https://github.com/user-attachments/assets/520b7251-15c1-4924-a2d5-874ab5833f74" />
