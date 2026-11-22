@@ -6,7 +6,7 @@ The **Stick** and **Align** tools are transformation tools that when combined, m
 
 To properly use the Stick and Align tools, you will need a GameObject to serve as a reference. Any GameObject works, but typically we would use a planet or its volumes.
 
-You can also align the Unity Editor camera to a GameObject in a similar fashion. ![See this page](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Camera-Align) if you want to learn how to do so.
+You can also align the Unity Editor camera to a GameObject in a similar fashion. You can [read this page](https://github.com/ow-mods/outer-wilds-unity-wiki/wiki/Tools-%E2%80%90-Camera-Align/_edit) if you want to learn how to do so.
 
 ## How the Tools Work
 ### Stick
